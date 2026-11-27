@@ -77,7 +77,8 @@ Make sure these requirements are met.
 - Game's graphics must be set to standard
 
 For steam version:
-- Monitor resolution must be 1920x1080
+- Monitor resolution must be 1920x1080 or larger (e.g. 2560x1440, 3840x2160, ultrawide 3440x1440). Larger screens are scaled down to 1080p internally; ultrawide screens assume the game shows a centered 16:9 picture with black bars on the sides
+- Windows display scaling should be 100%
 - The game should be in fullscreen and on your primary monitor
 
 Emulator without ADB:

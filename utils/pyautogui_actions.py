@@ -192,7 +192,9 @@ def screenshot(region_xywh : tuple[int, int, int, int] = None, force_save=False)
     screenshot = screenshot[y:y1, x:x1]
     debug_window(screenshot, save_name="pyautogui_screenshot", force_save=force_save)
     if CONVERSION_PARAMS is not None:
-      screenshot = scale_screenshot(screenshot, CONVERSION_PARAMS["scale"])
+      # resize to exactly the requested 1080p-space size, scaling by a factor can be off by a pixel due to rounding
+      if (screenshot.shape[1], screenshot.shape[0]) != (w, h) and w > 0 and h > 0:
+        screenshot = cv2.resize(screenshot, (w, h), interpolation=cv2.INTER_AREA)
       debug_window(screenshot, save_name="pyautogui_screenshot_scaled", force_save=force_save)
   #debug_window(screenshot, save_name=f"pyautogui_screenshot_{x}_{y}_{w}_{h}")
   return screenshot
