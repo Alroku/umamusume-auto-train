@@ -1,4 +1,94 @@
 {
+    "108701": {
+        "id": "108701",
+        "name": "Aston Machan (Original)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1087_108701.png",
+        "implemented": "2026-08-25",
+        "Wrapped and Remembered": [
+            "Power +20",
+            "Speed +20"
+        ],
+        "Call Me Machan": [
+            "Stamina +10, Wit +10",
+            "Guts +20"
+        ],
+        "Cooking up Memories": [
+            "Stamina +20, (random) Get Charming ○ status",
+            "Power +20, (random) Get Charming ○ status"
+        ],
+        "Tell Machan": [
+            "Speed +20, Guts +20, Skill points +30, Shifting Gears hint +2"
+        ],
+        "Say It to Machan, Too": [
+            "Power +20, Wit +20, Skill points +30, Productive Plan hint +2"
+        ],
+        "An Urban Legend?": [
+            "Speed +5, Power +5",
+            "Wit +10"
+        ],
+        "Let's Make the Most of Every Moment": [
+            "Power +10",
+            "Wit +10"
+        ],
+        "Unraveling the Mystery of the SSB!": [
+            "Speed +5, Wit +10",
+            "Light as a Feather hint +1"
+        ],
+        "All Sorts of Yumminess": [
+            "Randomly either Energy -10, Speed +10, Front Runner Savvy ○ hint +1 or Mood +1, Speed +25, Front Runner Savvy ○ hint +3",
+            "Energy +10, Wit +10"
+        ],
+        "Speaking of Crowns…": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Speed +10",
+            "Wit +10"
+        ],
+        "New Year's Resolutions": [
+            "Speed +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "A Lesson from the Sea Mascots": [
+            "Power +10",
+            "Speed +10"
+        ],
+        "Where's Your Lens Pointing?": [
+            "Stamina +5, Wit +5",
+            "Guts +10"
+        ],
+        "Even When I Make It Big Someday": [
+            "Stamina +10",
+            "Speed +10",
+            "Wit +10"
+        ],
+        "Toby the Kid and the Stolen Ham Cutlet": [
+            "Wit +10",
+            "Power +10"
+        ],
+        "Machan Wants to Forget": [
+            "Guts +10",
+            "Wit +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
     "101902": {
         "id": "101902",
         "name": "Agnes Digital (Halloween)",
