@@ -8,6 +8,20 @@ import { TrainingStrategySchema } from "./training-strategy.type";
 import { MinimumAcceptableScoresSchema } from "./game-state.type";
 import { FunctionFallbacksSchema } from "./function-fallbacks.type";
 
+export const GrandLiveSchema = z.object({
+  do_lessons: z.boolean(),
+  fill_hype_with_any_song: z.boolean(),
+  songs_before_live: z.object({
+    promo_live_1: z.array(z.string()),
+    promo_live_2: z.array(z.string()),
+    promo_live_3: z.array(z.string()),
+    promo_live_4: z.array(z.string()),
+    grand_live: z.array(z.string()),
+  }),
+});
+
+export type GrandLiveConfig = z.infer<typeof GrandLiveSchema>;
+
 export const ConfigSchema = z.object({
   config_name: z.string(),
   theme: z.string().default("Default"),
@@ -26,6 +40,8 @@ export const ConfigSchema = z.object({
   rainbow_support_weight_addition: z.number(),
   non_max_support_weight: z.number(),
   scenario_gimmick_weight: z.number(),
+  // optional so presets saved before Grand Live settings existed still load
+  grandlive: GrandLiveSchema.optional(),
   race_turn_threshold: z.number(),
   do_mission_races_if_possible: z.boolean(),
   prioritize_missions_over_g1: z.boolean(),

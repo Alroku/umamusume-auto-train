@@ -8,7 +8,8 @@ import {
   Calendar,
   Star,
   Flag,
-  Calculator
+  Calculator,
+  Music
 } from "lucide-react";
 import { Badge } from "./badge";
 
@@ -25,6 +26,7 @@ const navItems = [
   { id: "set-up", label: "Set-Up", icon: Cog },
   { id: "general", label: "General", icon: Settings },
   { id: "training", label: "Training", icon: Dumbbell },
+  { id: "grandlive", label: "Grand Concert", icon: Music },
   { id: "skills", label: "Skills", icon: Star },
   { id: "schedule", label: "Race Schedule", icon: Flag },
   { id: "events", label: "Events", icon: Calendar },

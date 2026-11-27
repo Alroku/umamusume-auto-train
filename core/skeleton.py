@@ -224,7 +224,7 @@ def career_lobby(dry_run_turn=False):
 
       # Grand Live lessons don't use up the turn, buy them before deciding what to do.
       if constants.SCENARIO_NAME == "grandlive" and state_obj["turn"] != "Race Day":
-        if grandlive.do_lessons(state_obj.get("energy_level")):
+        if grandlive.do_lessons(state_obj.get("energy_level"), state_obj.get("year")):
           state_obj = collect_main_state()
           if not validate_turn(state_obj):
             continue

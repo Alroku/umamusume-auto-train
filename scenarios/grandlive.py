@@ -12,6 +12,10 @@
 # Every flow here backs out to the home screen if an expected screen does not show up,
 # so a layout difference can only cost a little time, never the turn.
 
+import json
+from PIL import Image
+from rapidfuzz import fuzz
+
 import core.config as config
 import utils.constants as constants
 import utils.device_action_wrapper as device_action
@@ -44,8 +48,69 @@ ICON_TO_BUTTON_MAX_DISTANCE = 220
 # Number of lesson screens saved to logs/images per bot start, to help tune the templates.
 DEBUG_SAVES_LEFT = 3
 
-if not hasattr(config, "GRANDLIVE_DO_LESSONS"):
-  config.GRANDLIVE_DO_LESSONS = True
+# Dates of the 4 Promotional Lives. Lessons done on a live's own turn still count for that live.
+PROMO_LIVE_DATES = ["Junior Year Late Dec", "Classic Year Late Jun", "Classic Year Late Dec", "Senior Year Late Jun"]
+LIVE_KEYS = ["promo_live_1", "promo_live_2", "promo_live_3", "promo_live_4", "grand_live"]
+SONGS_FOR_FULL_HYPE = 3
+SONG_MATCH_MIN_SCORE = 80
+
+with open("data/grandlive_songs.json", "r", encoding="utf-8") as _f:
+  SONG_NAMES = [song["name"] for song in json.load(_f)]
+
+# Progress inside the current live period, reset when the next live comes up.
+_current_live_index = 0
+_songs_this_period = 0
+
+
+def _settings():
+  return getattr(config, "GRANDLIVE", None) or {}
+
+
+def live_index_for_year(year):
+  """0-3 = before Promotional Live 1-4, 4 = before the Grand Live. None if the date can't be placed."""
+  if not year:
+    return None
+  if year not in constants.TIMELINE:
+    # Finale turns and anything after the timeline come after the last Promotional Live.
+    return 4 if "Finale" in year else None
+  idx = constants.TIMELINE.index(year)
+  return sum(1 for d in PROMO_LIVE_DATES if constants.TIMELINE.index(d) < idx)
+
+
+def _update_period(year):
+  global _current_live_index, _songs_this_period
+  live_index = live_index_for_year(year)
+  if live_index is not None and live_index != _current_live_index:
+    debug(f"Grand Live: now before {LIVE_KEYS[live_index]}, resetting song count ({_songs_this_period} songs last period).")
+    _current_live_index = live_index
+    _songs_this_period = 0
+
+
+def _song_priority_list():
+  lists = _settings().get("songs_before_live", {}) or {}
+  return list(lists.get(LIVE_KEYS[_current_live_index], []) or [])
+
+
+def _identify_song(screenshot, band_ltrb):
+  """Reads the song title on a lesson card with OCR and matches it to a known song name."""
+  from core.ocr import extract_text
+  left, top, right, bottom = band_ltrb
+  crop = screenshot[top:bottom, left:right]
+  if crop.size == 0:
+    return None
+  img = Image.fromarray(crop)
+  img = img.resize((img.width * 2, img.height * 2))
+  text = extract_text(img, allowlist="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-!.,'?& ")
+  if not text:
+    return None
+  text_l = text.lower()
+  best, best_score = None, 0
+  for name in SONG_NAMES:
+    score = fuzz.partial_ratio(name.lower(), text_l)
+    if score > best_score or (score == best_score and best and len(name) > len(best)):
+      best, best_score = name, score
+  debug(f"Grand Live lesson OCR: {text!r} -> {best} ({best_score:.0f})")
+  return best if best_score >= SONG_MATCH_MIN_SCORE else None
 
 
 def _back_to_home():
@@ -83,9 +148,16 @@ def _classify_lessons(screenshot, learn_buttons):
   return lessons
 
 
-def _lesson_score(kinds, energy_level):
+def _lesson_score(kinds, energy_level, song_name=None):
+  """Returns (score, label). Lessons with a score below 0 are never learned."""
   if not kinds:
-    return 100, "song"
+    priority_songs = _song_priority_list()
+    if song_name and song_name in priority_songs:
+      return 200 - priority_songs.index(song_name), f"song: {song_name} (#{priority_songs.index(song_name) + 1} on list)"
+    label = f"song: {song_name or 'unknown'} (not on list)"
+    if _settings().get("fill_hype_with_any_song", True) and _songs_this_period < SONGS_FOR_FULL_HYPE:
+      return 90, label + ", taken to fill Hype"
+    return -1, label
   priority = list(getattr(config, "PRIORITY_STAT", []))
   best_score, best_kind = 0, None
   for kind in kinds:
@@ -102,7 +174,7 @@ def _lesson_score(kinds, energy_level):
       score = 10
     if score > best_score:
       best_score, best_kind = score, kind
-  return best_score, best_kind
+  return best_score, f"technique: {best_kind}"
 
 
 def _confirm_lesson():
@@ -115,10 +187,22 @@ def _confirm_lesson():
   return False
 
 
-def do_lessons(energy_level=None):
+def _card_bands(learn_buttons, screen_width):
+  """Area of each lesson card left of / above its Learn button, not overlapping the card above."""
+  bands = []
+  prev_bottom = 0
+  for (x, y, w, h) in learn_buttons:
+    top = max(y - ICON_TO_BUTTON_MAX_DISTANCE, prev_bottom + 5)
+    bands.append((0, top, min(x + w, screen_width), y + h))
+    prev_bottom = y + h
+  return bands
+
+
+def do_lessons(energy_level=None, year=None):
   """Buys every affordable lesson, best first. Returns the number of lessons learned."""
-  global DEBUG_SAVES_LEFT
-  if not config.GRANDLIVE_DO_LESSONS:
+  global DEBUG_SAVES_LEFT, _songs_this_period
+  _update_period(year)
+  if not _settings().get("do_lessons", True):
     return 0
 
   device_action.flush_screenshot_cache()
@@ -129,6 +213,7 @@ def do_lessons(energy_level=None):
     debug("Grand Live: Lessons button not found on the home screen.")
     return 0
   sleep(1.5)
+  info(f"Grand Live: lessons before {LIVE_KEYS[_current_live_index]}, {_songs_this_period}/{SONGS_FOR_FULL_HYPE} songs learned so far.")
 
   learned = 0
   saved_this_visit = False
@@ -146,23 +231,34 @@ def do_lessons(energy_level=None):
       break
 
     lessons = _classify_lessons(screenshot, learn_buttons)
-    scored = [(_lesson_score(kinds, energy_level), btn) for btn, kinds in lessons]
-    scored.sort(key=lambda s: s[0][0], reverse=True)
-    (score, kind), (x, y, w, h) = scored[0]
-    debug(f"Grand Live lessons: {[(s[0], s[1][:2]) for s in scored]}")
+    bands = _card_bands(learn_buttons, screenshot.shape[1])
+    scored = []
+    for (btn, kinds), band in zip(lessons, bands):
+      song_name = _identify_song(screenshot, band) if not kinds else None
+      (score, label) = _lesson_score(kinds, energy_level, song_name)
+      scored.append((score, label, btn, not kinds))
+    scored.sort(key=lambda s: s[0], reverse=True)
+    debug(f"Grand Live lessons: {[(sc, lb) for sc, lb, _, _ in scored]}")
+
+    score, label, (x, y, w, h), is_song = scored[0]
+    if score < 0:
+      info("Grand Live: only songs that aren't on the list are affordable and Hype is already full, skipping.")
+      break
 
     region = constants.GAME_WINDOW_BBOX
     target = (x + w // 2 + region[0], y + h // 2 + region[1])
-    info(f"Grand Live: learning {kind} lesson.")
-    device_action.click(target=target, text=f"Grand Live: Learn ({kind})")
+    info(f"Grand Live: learning {label}.")
+    device_action.click(target=target, text=f"Grand Live: Learn ({label})")
     sleep(0.5)
     _confirm_lesson()
     learned += 1
+    if is_song:
+      _songs_this_period += 1
     sleep(1.5)
 
   _back_to_home()
   if learned:
-    info(f"Grand Live: learned {learned} lesson(s) this turn.")
+    info(f"Grand Live: learned {learned} lesson(s) this turn, {_songs_this_period} song(s) before this live.")
   return learned
 
 
@@ -170,14 +266,14 @@ def is_live_day():
   return device_action.locate(CONCERT_BTN, min_search_time=get_secs(1), region_ltrb=constants.SCREEN_BOTTOM_BBOX) is not None
 
 
-def handle_live_day(energy_level=None):
+def handle_live_day(energy_level=None, year=None):
   """Runs a Promotional Live / the Grand Live if this turn is one. Returns True if the live was started."""
   if not is_live_day():
     return False
   info("Grand Live: live day detected.")
 
   # Last minute lessons can still raise the Hype gauge before going on stage.
-  do_lessons(energy_level)
+  do_lessons(energy_level, year)
 
   if not device_action.locate_and_click(CONCERT_BTN, min_search_time=get_secs(3), region_ltrb=constants.SCREEN_BOTTOM_BBOX):
     warning("Grand Live: Concert button disappeared, continuing with a normal turn.")

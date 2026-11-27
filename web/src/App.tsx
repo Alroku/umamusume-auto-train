@@ -26,6 +26,7 @@ import EnergySection from "./components/training/EnergySection";
 import MoodSection from "./components/training/MoodSection";
 import TimelineSection from "./components/skeleton/TimelineSection";
 import FunctionModsSection from "./components/function-mods/FunctionModsSection";
+import GrandLiveSection from "./components/grandlive/GrandLiveSection";
 import Tooltips from "@/components/_c/Tooltips";
 
 interface Theme {
@@ -323,6 +324,7 @@ function App() {
       case "set-up": return <SetUpSection {...props} />;
       case "general": return <><EventSection {...props} /><RaceScheduleSection {...props} /><SkillSection {...props} /></>;
       case "training": return <><EnergySection {...props} /><MoodSection {...props} /><TrainingSection {...props} /></>;
+      case "grandlive": return <GrandLiveSection {...props} />;
       case "skills": return <SkillListSection {...props} />;
       case "schedule": return <RaceListSection {...props} />;
       case "events": return <EventListSection {...props} />;

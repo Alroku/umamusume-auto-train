@@ -12546,6 +12546,7 @@ const hint_hunting_weights = { "spd": 0.5, "sta": 0.5, "pwr": 0.5, "guts": 0.5, 
 const stop_at_turns = ["Finale Underway Finals"];
 const use_skip_claw_machine = false;
 const scenario_gimmick_weight = 1;
+const grandlive = { "do_lessons": true, "fill_hype_with_any_song": true, "songs_before_live": { "promo_live_1": ["Zero Is Where the Center Stands!", "Believe in Miracles!", "Go This Way", "Full Speed Ahead! Umadol Power☆", "Ring Ring Diary", "Run n' Run!", "Here Comes Our Time", "Getaway! Fallin' Love"], "promo_live_2": ["Our Blue Bird Days", "Zero Is Where the Center Stands!", "Believe in Miracles!", "Go This Way", "Run for Our Dream!", "Full Speed Ahead! Umadol Power☆", "Ring Ring Diary", "Run n' Run!", "Here Comes Our Time", "Hey, Guess What!", "Getaway! Fallin' Love"], "promo_live_3": ["Our Blue Bird Days", "Sunbeam Cheer", "Seven Colors Scenery", "Zero Is Where the Center Stands!", "Grow Up and Shine!", "Believe in Miracles!", "Go This Way", "Hoppity Sunny Days♪", "Run for Our Dream!", "Full Speed Ahead! Umadol Power☆", "Ring Ring Diary", "Run n' Run!", "Here Comes Our Time", "Hey, Guess What!", "Getaway! Fallin' Love"], "promo_live_4": ["Precious Treasure Box", "Our Blue Bird Days", "Sunbeam Cheer", "Seven Colors Scenery", "Fanfare for the Future!", "Dream Sky", "Full Speed Ahead! Umadol Power☆", "Present March♪", "Grow Up and Shine!", "Zero Is Where the Center Stands!", "Believe in Miracles!", "Go This Way", "The World's at Our Whim", "Run n' Run!", "Here Comes Our Time", "Hoppity Sunny Days♪", "Run for Our Dream!", "Ring Ring Diary", "Sky-Blue Spring", "Hey, Guess What!", "Getaway! Fallin' Love"], "grand_live": ["Precious Treasure Box", "Fanfare for the Future!", "Full Speed Ahead! Umadol Power☆", "Dream Sky", "Present March♪", "Run n' Run!", "Here Comes Our Time", "The World's at Our Whim", "Sky-Blue Spring", "Our Blue Bird Days", "Sunbeam Cheer", "Seven Colors Scenery", "Grow Up and Shine!", "Zero Is Where the Center Stands!", "Believe in Miracles!", "Go This Way", "Hoppity Sunny Days♪", "Run for Our Dream!", "Ring Ring Diary", "Hey, Guess What!", "Getaway! Fallin' Love"] } };
 const race_schedule = [{ "name": "Satsuki Sho", "year": "Classic Year", "date": "Early Apr" }, { "name": "Tokyo Yushun Japanese Derby", "year": "Classic Year", "date": "Late May" }, { "name": "Kikuka Sho", "year": "Classic Year", "date": "Late Oct" }, { "name": "Hopeful Stakes", "date": "Late Dec", "year": "Junior Year" }, { "name": "Arima Kinen", "date": "Late Dec", "year": "Classic Year" }, { "name": "Osaka Hai", "date": "Late Mar", "year": "Senior Year" }, { "name": "Tenno Sho Spring", "date": "Late Apr", "year": "Senior Year" }, { "name": "Takarazuka Kinen", "date": "Late Jun", "year": "Senior Year" }, { "name": "Tenno Sho Autumn", "date": "Late Oct", "year": "Senior Year" }, { "name": "Japan Cup", "date": "Late Nov", "year": "Senior Year" }, { "name": "Arima Kinen", "date": "Late Dec", "year": "Senior Year" }, { "name": "Hanshin Juvenile Fillies", "date": "Early Dec", "year": "Junior Year" }, { "name": "Oka Sho", "date": "Early Apr", "year": "Classic Year" }, { "name": "NHK Mile Cup", "date": "Early May", "year": "Classic Year" }, { "name": "Yasuda Kinen", "date": "Early Jun", "year": "Classic Year" }, { "name": "Mile Championship", "date": "Late Nov", "year": "Classic Year" }, { "name": "Victoria Mile", "date": "Early May", "year": "Senior Year" }, { "name": "Yasuda Kinen", "date": "Early Jun", "year": "Senior Year" }, { "name": "Mile Championship", "date": "Late Nov", "year": "Senior Year" }];
 const skill = { "is_auto_buy_skill": false, "skill_check_turns": 10, "check_skill_before_races": false, "skill_pts_check": 400, "skill_list": ["Homestretch Haste", "Go with the Flow", "Focus", "Concentration", "Red Shift/LP1211-M", "U=ma2", "Professor of Curvature", "Swinging Maestro"] };
 const event = { "use_optimal_event_choice": true, "event_choices": [{ "character_name": "Unity Cup", "event_name": "Tutorial", "chosen": 2 }] };
@@ -12596,6 +12597,7 @@ const rawConfig = {
   stop_at_turns,
   use_skip_claw_machine,
   scenario_gimmick_weight,
+  grandlive,
   race_schedule,
   skill,
   event,
@@ -17164,6 +17166,17 @@ const FunctionFallbacksBase = object({
 const FunctionFallbacksSchema = FunctionFallbacksBase.default(
   FunctionFallbacksBase.parse({})
 );
+const GrandLiveSchema = object({
+  do_lessons: boolean(),
+  fill_hype_with_any_song: boolean(),
+  songs_before_live: object({
+    promo_live_1: array(string()),
+    promo_live_2: array(string()),
+    promo_live_3: array(string()),
+    promo_live_4: array(string()),
+    grand_live: array(string())
+  })
+});
 const ConfigSchema = object({
   config_name: string(),
   theme: string().default("Default"),
@@ -17182,6 +17195,8 @@ const ConfigSchema = object({
   rainbow_support_weight_addition: number(),
   non_max_support_weight: number(),
   scenario_gimmick_weight: number(),
+  // optional so presets saved before Grand Live settings existed still load
+  grandlive: GrandLiveSchema.optional(),
   race_turn_threshold: number(),
   do_mission_races_if_possible: boolean(),
   prioritize_missions_over_g1: boolean(),
@@ -17368,7 +17383,17 @@ const createLucideIcon = (iconName, iconNode) => {
   Component.displayName = toPascalCase(iconName);
   return Component;
 };
-const __iconNode$I = [
+const __iconNode$M = [
+  ["path", { d: "M12 5v14", key: "s699le" }],
+  ["path", { d: "m19 12-7 7-7-7", key: "1idqje" }]
+];
+const ArrowDown = createLucideIcon("arrow-down", __iconNode$M);
+const __iconNode$L = [
+  ["path", { d: "m5 12 7-7 7 7", key: "hav0vg" }],
+  ["path", { d: "M12 19V5", key: "x0mq9r" }]
+];
+const ArrowUp = createLucideIcon("arrow-up", __iconNode$L);
+const __iconNode$K = [
   [
     "path",
     {
@@ -17389,8 +17414,8 @@ const __iconNode$I = [
   ["circle", { cx: "20", cy: "21", r: ".5", key: "yhc1fs" }],
   ["circle", { cx: "20", cy: "8", r: ".5", key: "1e43v0" }]
 ];
-const BrainCircuit = createLucideIcon("brain-circuit", __iconNode$I);
-const __iconNode$H = [
+const BrainCircuit = createLucideIcon("brain-circuit", __iconNode$K);
+const __iconNode$J = [
   ["rect", { width: "16", height: "20", x: "4", y: "2", rx: "2", key: "1nb95v" }],
   ["line", { x1: "8", x2: "16", y1: "6", y2: "6", key: "x4nwl0" }],
   ["line", { x1: "16", x2: "16", y1: "14", y2: "18", key: "wjye3r" }],
@@ -17402,8 +17427,8 @@ const __iconNode$H = [
   ["path", { d: "M12 18h.01", key: "mhygvu" }],
   ["path", { d: "M8 18h.01", key: "lrp35t" }]
 ];
-const Calculator = createLucideIcon("calculator", __iconNode$H);
-const __iconNode$G = [
+const Calculator = createLucideIcon("calculator", __iconNode$J);
+const __iconNode$I = [
   ["rect", { width: "18", height: "18", x: "3", y: "4", rx: "2", key: "1hopcy" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["path", { d: "M3 10h18", key: "8toen8" }],
@@ -17413,40 +17438,40 @@ const __iconNode$G = [
   ["path", { d: "M7 14h.01", key: "1qa3f1" }],
   ["path", { d: "M17 18h.01", key: "1bdyru" }]
 ];
-const CalendarRange = createLucideIcon("calendar-range", __iconNode$G);
-const __iconNode$F = [
+const CalendarRange = createLucideIcon("calendar-range", __iconNode$I);
+const __iconNode$H = [
   ["path", { d: "M8 2v4", key: "1cmpym" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["rect", { width: "18", height: "18", x: "3", y: "4", rx: "2", key: "1hopcy" }],
   ["path", { d: "M3 10h18", key: "8toen8" }]
 ];
-const Calendar = createLucideIcon("calendar", __iconNode$F);
-const __iconNode$E = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
-const Check = createLucideIcon("check", __iconNode$E);
-const __iconNode$D = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
-const ChevronDown = createLucideIcon("chevron-down", __iconNode$D);
-const __iconNode$C = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
-const ChevronUp = createLucideIcon("chevron-up", __iconNode$C);
-const __iconNode$B = [
+const Calendar = createLucideIcon("calendar", __iconNode$H);
+const __iconNode$G = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
+const Check = createLucideIcon("check", __iconNode$G);
+const __iconNode$F = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
+const ChevronDown = createLucideIcon("chevron-down", __iconNode$F);
+const __iconNode$E = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
+const ChevronUp = createLucideIcon("chevron-up", __iconNode$E);
+const __iconNode$D = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["line", { x1: "12", x2: "12", y1: "8", y2: "12", key: "1pkeuh" }],
   ["line", { x1: "12", x2: "12.01", y1: "16", y2: "16", key: "4dfq90" }]
 ];
-const CircleAlert = createLucideIcon("circle-alert", __iconNode$B);
-const __iconNode$A = [
+const CircleAlert = createLucideIcon("circle-alert", __iconNode$D);
+const __iconNode$C = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const CircleCheck = createLucideIcon("circle-check", __iconNode$A);
-const __iconNode$z = [
+const CircleCheck = createLucideIcon("circle-check", __iconNode$C);
+const __iconNode$B = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3", key: "1u773s" }],
   ["path", { d: "M12 17h.01", key: "p32p05" }]
 ];
-const CircleQuestionMark = createLucideIcon("circle-question-mark", __iconNode$z);
-const __iconNode$y = [["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]];
-const Circle = createLucideIcon("circle", __iconNode$y);
-const __iconNode$x = [
+const CircleQuestionMark = createLucideIcon("circle-question-mark", __iconNode$B);
+const __iconNode$A = [["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]];
+const Circle = createLucideIcon("circle", __iconNode$A);
+const __iconNode$z = [
   ["path", { d: "M11 10.27 7 3.34", key: "16pf9h" }],
   ["path", { d: "m11 13.73-4 6.93", key: "794ttg" }],
   ["path", { d: "M12 22v-2", key: "1osdcq" }],
@@ -17462,13 +17487,13 @@ const __iconNode$x = [
   ["circle", { cx: "12", cy: "12", r: "2", key: "1c9p78" }],
   ["circle", { cx: "12", cy: "12", r: "8", key: "46899m" }]
 ];
-const Cog = createLucideIcon("cog", __iconNode$x);
-const __iconNode$w = [
+const Cog = createLucideIcon("cog", __iconNode$z);
+const __iconNode$y = [
   ["rect", { width: "14", height: "14", x: "8", y: "8", rx: "2", ry: "2", key: "17jyea" }],
   ["path", { d: "M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2", key: "zix9uf" }]
 ];
-const Copy = createLucideIcon("copy", __iconNode$w);
-const __iconNode$v = [
+const Copy = createLucideIcon("copy", __iconNode$y);
+const __iconNode$x = [
   [
     "path",
     {
@@ -17487,8 +17512,8 @@ const __iconNode$v = [
   ],
   ["path", { d: "m9.6 14.4 4.8-4.8", key: "6umqxw" }]
 ];
-const Dumbbell = createLucideIcon("dumbbell", __iconNode$v);
-const __iconNode$u = [
+const Dumbbell = createLucideIcon("dumbbell", __iconNode$x);
+const __iconNode$w = [
   [
     "path",
     {
@@ -17497,8 +17522,8 @@ const __iconNode$u = [
     }
   ]
 ];
-const Flag = createLucideIcon("flag", __iconNode$u);
-const __iconNode$t = [
+const Flag = createLucideIcon("flag", __iconNode$w);
+const __iconNode$v = [
   [
     "path",
     {
@@ -17509,8 +17534,8 @@ const __iconNode$t = [
   ["path", { d: "M12 10v6", key: "1bos4e" }],
   ["path", { d: "m15 13-3 3-3-3", key: "6j2sf0" }]
 ];
-const FolderDown = createLucideIcon("folder-down", __iconNode$t);
-const __iconNode$s = [
+const FolderDown = createLucideIcon("folder-down", __iconNode$v);
+const __iconNode$u = [
   [
     "path",
     {
@@ -17521,8 +17546,8 @@ const __iconNode$s = [
   ["path", { d: "M12 10v6", key: "1bos4e" }],
   ["path", { d: "m9 13 3-3 3 3", key: "1pxg3c" }]
 ];
-const FolderUp = createLucideIcon("folder-up", __iconNode$s);
-const __iconNode$r = [
+const FolderUp = createLucideIcon("folder-up", __iconNode$u);
+const __iconNode$t = [
   [
     "path",
     {
@@ -17531,8 +17556,8 @@ const __iconNode$r = [
     }
   ]
 ];
-const Funnel = createLucideIcon("funnel", __iconNode$r);
-const __iconNode$q = [
+const Funnel = createLucideIcon("funnel", __iconNode$t);
+const __iconNode$s = [
   ["circle", { cx: "12", cy: "5", r: "1", key: "gxeob9" }],
   ["circle", { cx: "19", cy: "5", r: "1", key: "w8mnmm" }],
   ["circle", { cx: "5", cy: "5", r: "1", key: "lttvr7" }],
@@ -17543,8 +17568,8 @@ const __iconNode$q = [
   ["circle", { cx: "19", cy: "19", r: "1", key: "shf9b7" }],
   ["circle", { cx: "5", cy: "19", r: "1", key: "bfqh0e" }]
 ];
-const Grip = createLucideIcon("grip", __iconNode$q);
-const __iconNode$p = [
+const Grip = createLucideIcon("grip", __iconNode$s);
+const __iconNode$r = [
   ["circle", { cx: "9", cy: "12", r: "1", key: "1vctgf" }],
   ["circle", { cx: "9", cy: "5", r: "1", key: "hp0tcf" }],
   ["circle", { cx: "9", cy: "19", r: "1", key: "fkjjf6" }],
@@ -17552,8 +17577,8 @@ const __iconNode$p = [
   ["circle", { cx: "15", cy: "5", r: "1", key: "19l28e" }],
   ["circle", { cx: "15", cy: "19", r: "1", key: "f4zoj3" }]
 ];
-const GripVertical = createLucideIcon("grip-vertical", __iconNode$p);
-const __iconNode$o = [
+const GripVertical = createLucideIcon("grip-vertical", __iconNode$r);
+const __iconNode$q = [
   [
     "path",
     {
@@ -17562,16 +17587,16 @@ const __iconNode$o = [
     }
   ]
 ];
-const Heart = createLucideIcon("heart", __iconNode$o);
-const __iconNode$n = [
+const Heart = createLucideIcon("heart", __iconNode$q);
+const __iconNode$p = [
   ["rect", { x: "3", y: "5", width: "6", height: "6", rx: "1", key: "1defrl" }],
   ["path", { d: "m3 17 2 2 4-4", key: "1jhpwq" }],
   ["path", { d: "M13 6h8", key: "15sg57" }],
   ["path", { d: "M13 12h8", key: "h98zly" }],
   ["path", { d: "M13 18h8", key: "oe0vm4" }]
 ];
-const ListTodo = createLucideIcon("list-todo", __iconNode$n);
-const __iconNode$m = [
+const ListTodo = createLucideIcon("list-todo", __iconNode$p);
+const __iconNode$o = [
   [
     "path",
     {
@@ -17582,10 +17607,10 @@ const __iconNode$m = [
   ["path", { d: "M15 5.764v15", key: "1pn4in" }],
   ["path", { d: "M9 3.236v15", key: "1uimfh" }]
 ];
-const Map$1 = createLucideIcon("map", __iconNode$m);
-const __iconNode$l = [["path", { d: "M5 12h14", key: "1ays0h" }]];
-const Minus = createLucideIcon("minus", __iconNode$l);
-const __iconNode$k = [
+const Map$1 = createLucideIcon("map", __iconNode$o);
+const __iconNode$n = [["path", { d: "M5 12h14", key: "1ays0h" }]];
+const Minus = createLucideIcon("minus", __iconNode$n);
+const __iconNode$m = [
   [
     "path",
     {
@@ -17594,16 +17619,22 @@ const __iconNode$k = [
     }
   ]
 ];
-const Moon = createLucideIcon("moon", __iconNode$k);
-const __iconNode$j = [["path", { d: "m8 3 4 8 5-5 5 15H2L8 3z", key: "otkl63" }]];
-const Mountain = createLucideIcon("mountain", __iconNode$j);
-const __iconNode$i = [
+const Moon = createLucideIcon("moon", __iconNode$m);
+const __iconNode$l = [["path", { d: "m8 3 4 8 5-5 5 15H2L8 3z", key: "otkl63" }]];
+const Mountain = createLucideIcon("mountain", __iconNode$l);
+const __iconNode$k = [
+  ["path", { d: "M9 18V5l12-2v13", key: "1jmyc2" }],
+  ["circle", { cx: "6", cy: "18", r: "3", key: "fqmcym" }],
+  ["circle", { cx: "18", cy: "16", r: "3", key: "1hluhg" }]
+];
+const Music = createLucideIcon("music", __iconNode$k);
+const __iconNode$j = [
   ["rect", { width: "18", height: "18", x: "3", y: "3", rx: "2", key: "afitv7" }],
   ["path", { d: "M3 9h18", key: "1pudct" }],
   ["path", { d: "M9 21V9", key: "1oto5p" }]
 ];
-const PanelsTopLeft = createLucideIcon("panels-top-left", __iconNode$i);
-const __iconNode$h = [
+const PanelsTopLeft = createLucideIcon("panels-top-left", __iconNode$j);
+const __iconNode$i = [
   [
     "path",
     {
@@ -17613,12 +17644,17 @@ const __iconNode$h = [
   ],
   ["path", { d: "m15 5 4 4", key: "1mk7zo" }]
 ];
-const Pencil = createLucideIcon("pencil", __iconNode$h);
-const __iconNode$g = [
+const Pencil = createLucideIcon("pencil", __iconNode$i);
+const __iconNode$h = [
   ["path", { d: "M5 12h14", key: "1ays0h" }],
   ["path", { d: "M12 5v14", key: "s699le" }]
 ];
-const Plus = createLucideIcon("plus", __iconNode$g);
+const Plus = createLucideIcon("plus", __iconNode$h);
+const __iconNode$g = [
+  ["path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8", key: "1357e3" }],
+  ["path", { d: "M3 3v5h5", key: "1xhq8a" }]
+];
+const RotateCcw = createLucideIcon("rotate-ccw", __iconNode$g);
 const __iconNode$f = [
   [
     "path",
@@ -21041,6 +21077,7 @@ const navItems = [
   { id: "set-up", label: "Set-Up", icon: Cog },
   { id: "general", label: "General", icon: Settings },
   { id: "training", label: "Training", icon: Dumbbell },
+  { id: "grandlive", label: "Grand Concert", icon: Music },
   { id: "skills", label: "Skills", icon: Star },
   { id: "schedule", label: "Race Schedule", icon: Flag },
   { id: "events", label: "Events", icon: Calendar },
@@ -40469,6 +40506,419 @@ function FunctionModsSection({ config: config2, updateConfig }) {
     ] })
   ] });
 }
+const songsData = [
+  {
+    name: "Believe in Miracles!",
+    name_jp: "Kiseki wo Shinjite!",
+    effect_1: "Training Wit Gain +1",
+    effect_2: "Specialty Priority +5",
+    costs: {
+      da: 0,
+      pa: 21,
+      vo: 0,
+      vi: 0,
+      me: 21
+    },
+    promo_req: 0
+  },
+  {
+    name: "Zero Is Where the Center Stands!",
+    name_jp: "Tachiichi zero-ban! Juni wa Ichiban!",
+    effect_1: "Training Speed Gain +1",
+    effect_2: "Support Chain Event Frequency Lvl +1",
+    costs: {
+      da: 21,
+      pa: 0,
+      vo: 0,
+      vi: 21,
+      me: 0
+    },
+    promo_req: 0
+  },
+  {
+    name: "Getaway! Fallin' Love",
+    name_jp: "Nigekiri! Fallin' Love",
+    effect_1: "Training Guts Gain +1",
+    effect_2: "Support Chain Event Frequency Lvl +1",
+    costs: {
+      da: 21,
+      pa: 0,
+      vo: 0,
+      vi: 21,
+      me: 0
+    },
+    promo_req: 0
+  },
+  {
+    name: "Go This Way",
+    name_jp: "Go This Way",
+    effect_1: "Training Power Gain +1",
+    effect_2: "Support Chain Event Frequency Lvl +1",
+    costs: {
+      da: 0,
+      pa: 0,
+      vo: 21,
+      vi: 0,
+      me: 21
+    },
+    promo_req: 0
+  },
+  {
+    name: "Ring Ring Diary",
+    name_jp: "Ring Ring Diary",
+    effect_1: "Training Stamina Gain +1",
+    effect_2: "Support Chain Event Frequency Lvl +1",
+    costs: {
+      da: 0,
+      pa: 21,
+      vo: 0,
+      vi: 21,
+      me: 0
+    },
+    promo_req: 0
+  },
+  {
+    name: "Here Comes Our Time",
+    name_jp: "Seishun ga Matteru",
+    effect_1: "Power +22",
+    effect_2: "Friendship Training Effectiveness +5%",
+    costs: {
+      da: 0,
+      pa: 0,
+      vo: 32,
+      vi: 0,
+      me: 12
+    },
+    promo_req: 0
+  },
+  {
+    name: "Run n' Run!",
+    name_jp: "RUN×RUN!",
+    effect_1: "Skill Pt +22",
+    effect_2: "Friendship Training Effectiveness +5%",
+    costs: {
+      da: 14,
+      pa: 0,
+      vo: 0,
+      vi: 16,
+      me: 14
+    },
+    promo_req: 0
+  },
+  {
+    name: "Full Speed Ahead! Umadol Power☆",
+    name_jp: "Zensoku! Zenshin! Umadol Power☆",
+    effect_1: "Speed +22",
+    effect_2: "Friendship Training Effectiveness +5%",
+    costs: {
+      da: 32,
+      pa: 0,
+      vo: 0,
+      vi: 12,
+      me: 0
+    },
+    promo_req: 0
+  },
+  {
+    name: "Run for Our Dream!",
+    name_jp: "Yume wo Kakeru!",
+    effect_1: "Training Skill Pt Gain +2",
+    effect_2: "Specialty Priority +5",
+    costs: {
+      da: 0,
+      pa: 21,
+      vo: 0,
+      vi: 21,
+      me: 0
+    },
+    promo_req: 1
+  },
+  {
+    name: "Hey, Guess What!",
+    name_jp: "A・NO・NE",
+    effect_1: "Training Guts Gain +2",
+    effect_2: "Specialty Priority +5",
+    costs: {
+      da: 42,
+      pa: 0,
+      vo: 0,
+      vi: 21,
+      me: 0
+    },
+    promo_req: 1
+  },
+  {
+    name: "Our Blue Bird Days",
+    name_jp: "Bokura no Bluebird Days",
+    effect_1: "Training Speed Gain +2",
+    effect_2: "Specialty Priority +5",
+    costs: {
+      da: 21,
+      pa: 0,
+      vo: 0,
+      vi: 42,
+      me: 0
+    },
+    promo_req: 1
+  },
+  {
+    name: "Grow Up and Shine!",
+    name_jp: "Grow Up, Shine!",
+    effect_1: "Training Skill Pt Gain +3",
+    effect_2: "Support Chain Event Frequency Lvl +1",
+    costs: {
+      da: 21,
+      pa: 0,
+      vo: 21,
+      vi: 0,
+      me: 21
+    },
+    promo_req: 2
+  },
+  {
+    name: "Sunbeam Cheer",
+    name_jp: "Komorebi no Yell",
+    effect_1: "Training Wit Gain +2",
+    effect_2: "Support Chain Event Frequency Lvl +1",
+    costs: {
+      da: 0,
+      pa: 42,
+      vo: 0,
+      vi: 0,
+      me: 21
+    },
+    promo_req: 2
+  },
+  {
+    name: "Hoppity Sunny Days♪",
+    name_jp: "Pyoitto ♪ Hallelujah!",
+    effect_1: "Training Stamina Gain +2",
+    effect_2: "Specialty Priority +5",
+    costs: {
+      da: 0,
+      pa: 42,
+      vo: 21,
+      vi: 0,
+      me: 0
+    },
+    promo_req: 2
+  },
+  {
+    name: "Seven Colors Scenery",
+    name_jp: "Nanairo no Keshiki",
+    effect_1: "Training Power Gain +2",
+    effect_2: "Specialty Priority +5",
+    costs: {
+      da: 0,
+      pa: 0,
+      vo: 21,
+      vi: 0,
+      me: 42
+    },
+    promo_req: 2
+  },
+  {
+    name: "Dream Sky",
+    name_jp: "Yumezora",
+    effect_1: "Wit +22",
+    effect_2: "Friendship Training Effectiveness +5%",
+    costs: {
+      da: 0,
+      pa: 22,
+      vo: 0,
+      vi: 0,
+      me: 22
+    },
+    promo_req: 3
+  },
+  {
+    name: "Present March♪",
+    name_jp: "PRESENT MARCH♪",
+    effect_1: "Power +22",
+    effect_2: "Friendship Training Effectiveness +5%",
+    costs: {
+      da: 0,
+      pa: 0,
+      vo: 22,
+      vi: 0,
+      me: 22
+    },
+    promo_req: 3
+  },
+  {
+    name: "Precious Treasure Box",
+    name_jp: "Daisuki no Takarabako",
+    effect_1: "Speed +26",
+    effect_2: "Friendship Training Effectiveness +10%",
+    costs: {
+      da: 42,
+      pa: 0,
+      vo: 0,
+      vi: 26,
+      me: 0
+    },
+    promo_req: 3
+  },
+  {
+    name: "The World's at Our Whim",
+    name_jp: "Sekai wa Bokura no Iinari Sa",
+    effect_1: "Stamina +22",
+    effect_2: "Friendship Training Effectiveness +5%",
+    costs: {
+      da: 0,
+      pa: 32,
+      vo: 12,
+      vi: 0,
+      me: 0
+    },
+    promo_req: 3
+  },
+  {
+    name: "Sky-Blue Spring",
+    name_jp: "Harusora BLUE",
+    effect_1: "Guts +22",
+    effect_2: "Friendship Training Effectiveness +5%",
+    costs: {
+      da: 12,
+      pa: 0,
+      vo: 0,
+      vi: 32,
+      me: 0
+    },
+    promo_req: 3
+  },
+  {
+    name: "Fanfare for the Future!",
+    name_jp: "Fanfare for Future!",
+    effect_1: "Guts +26",
+    effect_2: "Friendship Training Effectiveness +10%",
+    costs: {
+      da: 26,
+      pa: 0,
+      vo: 0,
+      vi: 42,
+      me: 0
+    },
+    promo_req: 3
+  }
+];
+const SONGS = songsData;
+const SONG_BY_NAME = new Map(SONGS.map((s) => [s.name, s]));
+const RECOMMENDED = rawConfig.grandlive;
+const LIVES = [
+  { key: "promo_live_1", title: "Promo Live 1", date: "Junior Year Late Dec", unlocked: 0 },
+  { key: "promo_live_2", title: "Promo Live 2", date: "Classic Year Late Jun", unlocked: 1 },
+  { key: "promo_live_3", title: "Promo Live 3", date: "Classic Year Late Dec", unlocked: 2 },
+  { key: "promo_live_4", title: "Promo Live 4", date: "Senior Year Late Jun", unlocked: 3 },
+  { key: "grand_live", title: "Grand Live", date: "End of Senior Year", unlocked: 3 }
+];
+const TOKEN_LABELS = { da: "Da", pa: "Pa", vo: "Vo", vi: "Vi", me: "Me" };
+function costText(song) {
+  return Object.entries(song.costs).filter(([, v]) => v > 0).map(([k2, v]) => `${TOKEN_LABELS[k2] ?? k2} ${v}`).join(" · ");
+}
+function GrandLiveSection({ config: config2, updateConfig }) {
+  const grandlive2 = config2.grandlive ?? RECOMMENDED;
+  const setGrandLive = (next) => updateConfig("grandlive", next);
+  const setList = (key, list) => setGrandLive({ ...grandlive2, songs_before_live: { ...grandlive2.songs_before_live, [key]: list } });
+  const move = (key, index2, delta) => {
+    const list = [...grandlive2.songs_before_live[key]];
+    const target = index2 + delta;
+    if (target < 0 || target >= list.length) return;
+    [list[index2], list[target]] = [list[target], list[index2]];
+    setList(key, list);
+  };
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "section-card", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("h2", { className: "text-3xl font-semibold mb-6 flex items-center gap-3", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx(Music, { className: "text-primary" }),
+      "Grand Concert"
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-col lg:flex-row gap-4 lg:gap-10 mb-6", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("label", { className: "uma-label", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx(
+          Checkbox,
+          {
+            checked: grandlive2.do_lessons,
+            onCheckedChange: () => setGrandLive({ ...grandlive2, do_lessons: !grandlive2.do_lessons })
+          }
+        ),
+        "Do Lessons",
+        /* @__PURE__ */ jsxRuntimeExports.jsx(Tooltips, { children: "Spend performance tokens on lessons every turn (lessons don't use up the turn). Songs are picked by the lists below, technique lessons follow your Priority Stat order, and energy is taken first when energy is under 50." })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("label", { className: `uma-label ${grandlive2.do_lessons ? "" : "disabled"}`, children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx(
+          Checkbox,
+          {
+            disabled: !grandlive2.do_lessons,
+            checked: grandlive2.fill_hype_with_any_song,
+            onCheckedChange: () => setGrandLive({ ...grandlive2, fill_hype_with_any_song: !grandlive2.fill_hype_with_any_song })
+          }
+        ),
+        "Take any song until Hype is full",
+        /* @__PURE__ */ jsxRuntimeExports.jsx(Tooltips, { children: "Three songs before a live fill the Hype gauge and guarantee a Great Success, which raises stat caps. When enabled, songs that aren't on the list are still learned until three songs have been learned for that live." })
+      ] })
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-sm text-muted-foreground mb-4", children: "Song priority before each live, top first. The game offers songs at random, so the bot takes the highest one on the list that it can afford. Songs unlock after each Promo Live; no new songs are added after the 3rd." }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: `grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-4 ${grandlive2.do_lessons ? "" : "opacity-50 pointer-events-none"}`, children: LIVES.map((live) => {
+      const list = grandlive2.songs_before_live[live.key] ?? [];
+      const available = SONGS.filter((s) => s.promo_req <= live.unlocked && !list.includes(s.name));
+      return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rounded-xl border border-border p-4 flex flex-col gap-3 min-w-0", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-start justify-between gap-2", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "min-w-0", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("h3", { className: "text-lg font-semibold", children: [
+              "Before ",
+              live.title
+            ] }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-xs text-muted-foreground", children: live.date })
+          ] }),
+          /* @__PURE__ */ jsxRuntimeExports.jsxs(
+            Button,
+            {
+              variant: "outline",
+              size: "sm",
+              title: "Reset to recommended",
+              onClick: () => setList(live.key, [...RECOMMENDED.songs_before_live[live.key]]),
+              children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx(RotateCcw, { className: "size-4" }),
+                "Recommended"
+              ]
+            }
+          )
+        ] }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("ol", { className: "flex flex-col gap-1 max-h-96 overflow-y-auto pr-1", children: [
+          list.length === 0 && /* @__PURE__ */ jsxRuntimeExports.jsx("li", { className: "text-sm text-muted-foreground", children: "No songs, only Hype filling applies." }),
+          list.map((name, i) => {
+            const song = SONG_BY_NAME.get(name);
+            return /* @__PURE__ */ jsxRuntimeExports.jsxs("li", { className: "flex items-center gap-2 rounded-md border border-border px-2 py-1.5", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "w-6 text-right text-sm font-semibold text-muted-foreground shrink-0", children: i + 1 }),
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex-1 min-w-0", children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-sm font-medium truncate", title: name, children: name }),
+                song && /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "text-xs text-muted-foreground truncate", title: `${song.effect_1}, ${song.effect_2} · ${costText(song)}`, children: [
+                  song.effect_1,
+                  " · ",
+                  costText(song)
+                ] })
+              ] }),
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex shrink-0", children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx(Button, { variant: "ghost", size: "icon", className: "size-7", "aria-label": "Move up", disabled: i === 0, onClick: () => move(live.key, i, -1), children: /* @__PURE__ */ jsxRuntimeExports.jsx(ArrowUp, { className: "size-4" }) }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(Button, { variant: "ghost", size: "icon", className: "size-7", "aria-label": "Move down", disabled: i === list.length - 1, onClick: () => move(live.key, i, 1), children: /* @__PURE__ */ jsxRuntimeExports.jsx(ArrowDown, { className: "size-4" }) }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(Button, { variant: "ghost", size: "icon", className: "size-7", "aria-label": "Remove", onClick: () => setList(live.key, list.filter((n) => n !== name)), children: /* @__PURE__ */ jsxRuntimeExports.jsx(X$1, { className: "size-4" }) })
+              ] })
+            ] }, name);
+          })
+        ] }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs(Select, { value: "", onValueChange: (name) => setList(live.key, [...list, name]), disabled: available.length === 0, children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SelectTrigger, { className: "w-full", children: /* @__PURE__ */ jsxRuntimeExports.jsx(SelectValue, { placeholder: available.length ? "Add song..." : "All available songs added" }) }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SelectContent, { children: available.map((s) => /* @__PURE__ */ jsxRuntimeExports.jsxs(SelectItem, { value: s.name, children: [
+            s.name,
+            " (",
+            s.effect_1,
+            ")"
+          ] }, s.name)) })
+        ] })
+      ] }, live.key);
+    }) })
+  ] });
+}
 const SETUP_KEYS = [
   "sleep_time_multiplier",
   "use_adb",
@@ -40723,6 +41173,8 @@ function App() {
           /* @__PURE__ */ jsxRuntimeExports.jsx(TrainingSection, { ...props }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TrainingSection$2, { ...props })
         ] });
+      case "grandlive":
+        return /* @__PURE__ */ jsxRuntimeExports.jsx(GrandLiveSection, { ...props });
       case "skills":
         return /* @__PURE__ */ jsxRuntimeExports.jsx(SkillSection, { ...props });
       case "schedule":
