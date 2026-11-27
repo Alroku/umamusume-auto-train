@@ -12,6 +12,7 @@ from typing import List, Dict
 from difflib import SequenceMatcher
 import bisect
 import requests
+from bs4 import BeautifulSoup, Tag
 
 IS_DELTA = True
 DELTA_BACKLOG_COUNT = 5
@@ -34,6 +35,100 @@ AFTER_RACE_EVENT_PATTERNS = [
     "Etsuko's Exhaustive Coverage (G2/G3)",
     "Etsuko's Exhaustive Coverage (Pre/OP)",
 ]
+
+
+# Training events shared by every character/card (or copied separately), never scraped per item.
+EVENT_IGNORE_PREFIXES = (
+    "Failed training",
+    "Extra Training",
+    "Acupuncture",
+    "Victory!",
+    "Solid Showing",
+    "Defeat",
+    "Etsuko's Elated Coverage",
+    "Etsuko's Exhaustive Coverage",
+)
+# Event groups on the page that are not scraped.
+EVENT_SKIP_GROUPS = ("Events Without Choices", "After a Race")
+
+
+def _normalize_text(text: str) -> str:
+    return " ".join(text.split())
+
+
+def _child_divs(element) -> list:
+    return [c for c in element.children if isinstance(c, Tag) and c.name == "div"]
+
+
+def _event_option_text(outcome_div) -> str:
+    """Joins the outcome lines of one event choice into a single string."""
+    fragments = [_normalize_text(d.get_text(" ")) for d in outcome_div.find_all("div") if not d.find("div")]
+    fragments = [f for f in fragments if f]
+
+    # Handle events where it offers random outcomes.
+    if fragments and fragments[0] == "Randomly either":
+        groups, current_group = [], []
+        for fragment in fragments[1:]:
+            if fragment == "or":
+                groups.append(current_group)
+                current_group = []
+            else:
+                current_group.append(fragment)
+        if current_group:
+            groups.append(current_group)
+        option_text = "Randomly either " + " or ".join(", ".join(g) for g in groups)
+    else:
+        option_text = ", ".join(fragments)
+
+    return option_text.replace("Wisdom", "Wit")
+
+
+def parse_training_events(html: str) -> Dict[str, List[str]]:
+    """Parses the "Training Events" section of a GameTora character/support page.
+
+    Layout: group header <div> followed by a <div> of <section>s. Each section is
+    section > div > [title block with <h3>, content block > [conditions?, choices]],
+    and choices > div > rows, where each row is [label (Top/Mid/Bot)?, outcomes].
+
+    Returns:
+        A dictionary of event names to their options.
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    heading = soup.find("h2", string=lambda s: s and s.strip() == "Training Events")
+    if heading is None:
+        logging.warning("No \"Training Events\" section found on the page.")
+        return {}
+
+    events: Dict[str, List[str]] = {}
+    for section in heading.parent.find_all("section"):
+        title_tag = section.find("h3")
+        if title_tag is None:
+            continue
+
+        grid = section.find_parent("div")
+        header = grid.find_previous_sibling("div") if grid else None
+        if header is not None and _normalize_text(header.get_text(" ")) in EVENT_SKIP_GROUPS:
+            continue
+
+        title = _normalize_text(title_tag.get_text(" "))
+        for bad in ["(❯) ", "(❯❯) ", "(❯❯❯) ", "(❯❯❯❯) ", "(❯❯❯❯❯) "]:
+            title = title.replace(bad, "")
+        if title.endswith("Dating starts"):
+            title = title[:-len("Dating starts")].rstrip()
+
+        wrapper = _child_divs(section)
+        parts = _child_divs(wrapper[0]) if wrapper else []
+        if len(parts) < 2:
+            continue
+        blocks = _child_divs(parts[-1])
+        if not blocks:
+            continue
+        rows = [row for group in _child_divs(blocks[-1]) for row in _child_divs(group)]
+        options = [_event_option_text(_child_divs(row)[-1]) for row in rows if _child_divs(row)]
+        options = [o for o in options if o]
+        if options and title not in events:
+            events[title] = options
+    return events
 
 
 def load_after_race_events() -> Dict[str, List[str]]:
@@ -314,49 +409,24 @@ class BaseScraper:
         else:
             return True
 
-    def extract_training_event_options(self, tooltip_rows: List[WebElement]):
-        """Extracts the training event options from the tooltip rows.
-
-        Args:
-            tooltip_rows (List[WebElement]): The tooltip rows.
-
-        Returns:
-            The training event options.
-        """
-        options = []
-        for tooltip_row in tooltip_rows:
-            event_option_div = tooltip_row.find_element(By.XPATH, ".//div[contains(@class, 'sc-') and contains(@class, '-2 ')]")
-            event_result_divs = event_option_div.find_elements(By.XPATH, ".//div[not(descendant::div) and normalize-space()]")
-            text_fragments = [div.text.strip() for div in event_result_divs]
-
-            # Handle events where it offers random outcomes.
-            if text_fragments and text_fragments[0] == "Randomly either":
-                option_text = "Randomly either "
-
-                groups = []
-                current_group = []
-
-                for frag in text_fragments[1:]:
-                    if frag == "or":
-                        groups.append(current_group)
-                        current_group = []
-                    else:
-                        current_group.append(frag)
-
-                if current_group:
-                    groups.append(current_group)
-
-                option_text += " or ".join([", ".join(g) for g in groups])
-
-            else:
-                option_text = ", ".join(text_fragments)
-
-            option_text = option_text.replace("Wisdom", "Wit")
-            options.append(option_text)
-        return options
+    def show_common_events(self, driver: uc.Chrome):
+        """Ticks the "Show common events" checkbox on a character/support page, if present."""
+        try:
+            checkbox = driver.find_element(By.XPATH, "//label[.//span[normalize-space()='Show common events']]//input[@type='checkbox']")
+            if not checkbox.is_selected():
+                label = checkbox.find_element(By.XPATH, "./ancestor::label[1]")
+                driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", label)
+                driver.execute_script("arguments[0].click();", label)
+                time.sleep(1.5)
+        except NoSuchElementException:
+            logging.info("No \"Show common events\" toggle found.")
 
     def process_training_events(self, driver: uc.Chrome, item_name: str, data_dict: Dict[str, List[str]], include_after_race_events: bool = False):
         """Processes the training events for the given item.
+
+        GameTora shows every training event inline as a <section> (title in <h3>, one row per choice),
+        grouped under headers such as "Events With Choices". The page is parsed from its HTML so the
+        scraper does not depend on the site's generated CSS class names.
 
         Args:
             driver (uc.Chrome): The Chrome driver.
@@ -364,120 +434,24 @@ class BaseScraper:
             data_dict (Dict[str, List[str]]): The data dictionary to modify.
             include_after_race_events (bool): Whether to include 'After a Race' events (only for characters).
         """
-        # Find all training events first.
-        all_training_events_unfiltered = driver.find_elements(By.XPATH, "//button[contains(@class, 'sc-') and contains(@class, '-0 ')]")
-        logging.info(f"Found {len(all_training_events_unfiltered)} unfiltered training events for {item_name}.")
+        self.show_common_events(driver)
+        events = parse_training_events(driver.page_source)
+        logging.info(f"Found {len(events)} training events with outcomes for {item_name}.")
 
-        # Find the "Events Without Choices" section header and exclude events from its following grid.
-        # The section header is a div with class 'sc-*-0' containing the text "Events Without Choices".
-        # The grid following it (sc-*-2) contains training events we want to exclude.
-        events_to_exclude = set()
-        try:
-            # Find the div containing "Events Without Choices" text.
-            no_choices_header = driver.find_element(
-                By.XPATH,
-                "//div[contains(@class, 'sc-') and contains(@class, '-0 ') and contains(text(), 'Events Without Choices')]"
-            )
-            # Find the next sibling div which should be the grid containing events without choices.
-            no_choices_grid = no_choices_header.find_element(By.XPATH, "./following-sibling::div[contains(@class, 'sc-') and contains(@class, '-2 ')][1]")
-            # Get all training event buttons within this grid.
-            events_without_choices = no_choices_grid.find_elements(By.XPATH, ".//button[contains(@class, 'sc-') and contains(@class, '-0 ')]")
-            events_to_exclude = set(events_without_choices)
-            logging.info(f"Found {len(events_to_exclude)} events without choices to exclude for {item_name}.")
-        except NoSuchElementException:
-            logging.info(f"No \"Events Without Choices\" section found for {item_name}. Including all events.")
-
-        # Filter out the events without choices.
-        all_training_events = [event for event in all_training_events_unfiltered if event not in events_to_exclude]
-        logging.info(f"Found {len(all_training_events)} training events (after filtering) for {item_name}.")
-
-        # Find the "After a Race" section and exclude its events from scraping.
-        # These events are identical across all characters, so we copy them from characters.json.
         if include_after_race_events:
-            after_race_events = set()
-            try:
-                after_race_header = driver.find_element(
-                    By.XPATH,
-                    "//div[contains(@class, 'sc-') and contains(@class, '-0 ') and contains(text(), 'After a Race')]"
-                )
-                after_race_grid = after_race_header.find_element(By.XPATH, "./following-sibling::div[contains(@class, 'sc-') and contains(@class, '-2 ')][1]")
-                after_race_buttons = after_race_grid.find_elements(By.XPATH, ".//button[contains(@class, 'sc-') and contains(@class, '-0 ')]")
-                after_race_events = set(after_race_buttons)
-                logging.info(f"Found {len(after_race_events)} \"After a Race\" events to copy for {item_name}.")
-            except NoSuchElementException:
-                logging.info(f"No \"After a Race\" section found for {item_name}.")
-
-            # Filter out the "After a Race" events from the list to scrape.
-            all_training_events = [event for event in all_training_events if event not in after_race_events]
-            logging.info(f"Found {len(all_training_events)} training events (after excluding \"After a Race\") for {item_name}.")
-
-            # Copy the "After a Race" events from the preloaded cache.
+            # These events are identical across all characters, so we copy them from characters.json.
             data_dict.update(self.after_race_events)
             logging.info(f"Copied {len(self.after_race_events)} \"After a Race\" events for {item_name}.")
 
-        ad_banner_closed = False
-
-        events_ignore = [
-            "Failed training (Get Well Soon!)",
-            "Failed training (Don't Overdo It!)",
-            "Extra Training",
-            "Acupuncture (Just an Acupuncturist, No Worries! ☆)",
-            "Victory! (G1)\n1st",
-            "Victory! (G2/G3)\n1st",
-            "Victory! (Pre/OP)\n1st",
-            "Solid Showing (G1)\n2nd-5th",
-            "Solid Showing (G2/G3)\n2nd-5th",
-            "Solid Showing (Pre/OP)\n2nd-5th",
-            "Defeat (G1)\n6th or worse",
-            "Defeat (G2/G3)\n6th or worse",
-            "Defeat (Pre/OP)\n6th or worse",
-            "Etsuko's Elated Coverage (G1)",
-            "Etsuko's Elated Coverage (G2/G3)",
-            "Etsuko's Elated Coverage (Pre/OP)",
-            "Etsuko's Exhaustive Coverage (G1)",
-            "Etsuko's Exhaustive Coverage (G2/G3)",
-            "Etsuko's Exhaustive Coverage (Pre/OP)",
-        ]
-
-        for j, training_event in enumerate(all_training_events):
-            self.safe_click(driver, training_event)
-            time.sleep(1)
-
-            tooltip = driver.find_element(By.XPATH, "//div[@data-tippy-root]")
-            try:
-                ## TODO: Every time the code is run, the hexadecimals between sc- and -2 need to be updated right now, below comment doesn't work perfectly as well
-                # tooltip_title = tooltip.find_element(By.XPATH, ".//div[contains(@class, 'sc-') and contains(@class, '-2 ')]").text
-                tooltip_title = " ".join(tooltip.find_element(By.XPATH, "//div[contains(@class,'sc-cdc1be45-2')]").get_attribute("textContent").split())
-
-                unwanted = ["(❯) ", "(❯❯) ", "(❯❯❯) ", "(❯❯❯❯) ", "(❯❯❯❯❯) "]
-                for bad in unwanted:
-                    tooltip_title = tooltip_title.replace(bad, "")
-
-                if tooltip_title.endswith("Dating starts"):
-                    tooltip_title = tooltip_title[:-len("Dating starts")].rstrip()
-
-                if tooltip_title in events_ignore:
-                    logging.info(f"Training event {tooltip_title} ({j + 1}/{len(all_training_events)}) was ignore. Skipping this...")
-                    continue
-                else: 
-                    tooltip_title = tooltip_title.split("\n", 1)[0]
-                    if tooltip_title in data_dict:
-                        logging.info(f"Training event {tooltip_title} ({j + 1}/{len(all_training_events)}) was already scraped. Skipping this...")
-                        continue
-            except NoSuchElementException:
-                logging.warning(f"No tooltip title found for training event ({j + 1}/{len(all_training_events)}).")
+        for j, (title, options) in enumerate(events.items()):
+            if title.startswith(EVENT_IGNORE_PREFIXES):
+                logging.info(f"Training event {title} ({j + 1}/{len(events)}) is ignored. Skipping this...")
                 continue
-
-            tooltip_rows = tooltip.find_elements(By.XPATH, ".//div[contains(@class, 'sc-') and contains(@class, '-0 ')]")
-            if len(tooltip_rows) == 0:
-                logging.warning(f"No options found for training event {tooltip_title} ({j + 1}/{len(all_training_events)}).")
+            if title in data_dict:
+                logging.info(f"Training event {title} ({j + 1}/{len(events)}) was already scraped. Skipping this...")
                 continue
-
-            logging.info(f"Found {len(tooltip_rows)} options for training event {tooltip_title} ({j + 1}/{len(all_training_events)}).")
-            options = self.extract_training_event_options(tooltip_rows)
-            data_dict[tooltip_title] = options
-
-            ad_banner_closed = self.handle_ad_banner(driver, ad_banner_closed)
+            logging.info(f"Found {len(options)} options for training event {title} ({j + 1}/{len(events)}).")
+            data_dict[title] = options
 
     def _sort_by_value(self, driver: uc.Chrome, value_key: str):
         """Sorts the list elements by the given value key.
@@ -488,10 +462,7 @@ class BaseScraper:
         """
         # Click on the "Sort by" dropdown and select the value key.
         #print(driver.page_source)
-        sort_by_dropdown = driver.find_element(
-                                                By.XPATH,
-                                                "//span[normalize-space()='Sort by:']/following::select[1]"
-                                              )
+        sort_by_dropdown = driver.find_element(By.XPATH, f"//select[option[@value='{value_key}']]")
         #sort_by_dropdown = driver.find_element(By.XPATH, "//select[contains(@id, ':r')]")
         sort_by_dropdown.click()
         time.sleep(0.5)
@@ -532,8 +503,10 @@ class CharacterScraper(BaseScraper):
             logging.info(f"buildId not found")
 
         # Get all character links.
-        character_grid = driver.find_element(By.XPATH, "//div[contains(@class, 'sc-dc9ce0a6-0')]")
-        all_character_items = character_grid.find_elements(By.CSS_SELECTOR, "a.sc-df8b554e-1")
+        all_character_items = [
+            a for a in driver.find_elements(By.CSS_SELECTOR, "main a[href^='/umamusume/characters/']")
+            if re.search(r"/umamusume/characters/\d+-", a.get_attribute("href") or "")
+        ]
         # Filter out hidden elements using Selenium's is_displayed() method.
         # character_items = [item for item in all_character_items if item.is_displayed()]
 
@@ -680,8 +653,10 @@ class SupportCardScraper(BaseScraper):
             logging.info(f"buildId not found")
 
         # Get all support card links.
-        support_card_grid = driver.find_element(By.XPATH, "//div[contains(@class, 'sc-dc9ce0a6-0')]")
-        all_support_card_items = support_card_grid.find_elements(By.CSS_SELECTOR, "a.sc-df8b554e-1")
+        all_support_card_items = [
+            a for a in driver.find_elements(By.CSS_SELECTOR, "main a[href^='/umamusume/supports/']")
+            if re.search(r"/umamusume/supports/\d+-", a.get_attribute("href") or "")
+        ]
         # Filter out hidden elements using Selenium's is_displayed() method.
         # filtered_support_card_items = [item for item in all_support_card_items if item.is_displayed()]
 
