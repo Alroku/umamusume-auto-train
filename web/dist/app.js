@@ -17399,17 +17399,17 @@ const createLucideIcon = (iconName, iconNode) => {
   Component.displayName = toPascalCase(iconName);
   return Component;
 };
-const __iconNode$N = [
+const __iconNode$P = [
   ["path", { d: "M12 5v14", key: "s699le" }],
   ["path", { d: "m19 12-7 7-7-7", key: "1idqje" }]
 ];
-const ArrowDown = createLucideIcon("arrow-down", __iconNode$N);
-const __iconNode$M = [
+const ArrowDown = createLucideIcon("arrow-down", __iconNode$P);
+const __iconNode$O = [
   ["path", { d: "m5 12 7-7 7 7", key: "hav0vg" }],
   ["path", { d: "M12 19V5", key: "x0mq9r" }]
 ];
-const ArrowUp = createLucideIcon("arrow-up", __iconNode$M);
-const __iconNode$L = [
+const ArrowUp = createLucideIcon("arrow-up", __iconNode$O);
+const __iconNode$N = [
   [
     "path",
     {
@@ -17430,8 +17430,8 @@ const __iconNode$L = [
   ["circle", { cx: "20", cy: "21", r: ".5", key: "yhc1fs" }],
   ["circle", { cx: "20", cy: "8", r: ".5", key: "1e43v0" }]
 ];
-const BrainCircuit = createLucideIcon("brain-circuit", __iconNode$L);
-const __iconNode$K = [
+const BrainCircuit = createLucideIcon("brain-circuit", __iconNode$N);
+const __iconNode$M = [
   ["rect", { width: "16", height: "20", x: "4", y: "2", rx: "2", key: "1nb95v" }],
   ["line", { x1: "8", x2: "16", y1: "6", y2: "6", key: "x4nwl0" }],
   ["line", { x1: "16", x2: "16", y1: "14", y2: "18", key: "wjye3r" }],
@@ -17443,8 +17443,8 @@ const __iconNode$K = [
   ["path", { d: "M12 18h.01", key: "mhygvu" }],
   ["path", { d: "M8 18h.01", key: "lrp35t" }]
 ];
-const Calculator = createLucideIcon("calculator", __iconNode$K);
-const __iconNode$J = [
+const Calculator = createLucideIcon("calculator", __iconNode$M);
+const __iconNode$L = [
   ["rect", { width: "18", height: "18", x: "3", y: "4", rx: "2", key: "1hopcy" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["path", { d: "M3 10h18", key: "8toen8" }],
@@ -17454,40 +17454,40 @@ const __iconNode$J = [
   ["path", { d: "M7 14h.01", key: "1qa3f1" }],
   ["path", { d: "M17 18h.01", key: "1bdyru" }]
 ];
-const CalendarRange = createLucideIcon("calendar-range", __iconNode$J);
-const __iconNode$I = [
+const CalendarRange = createLucideIcon("calendar-range", __iconNode$L);
+const __iconNode$K = [
   ["path", { d: "M8 2v4", key: "1cmpym" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["rect", { width: "18", height: "18", x: "3", y: "4", rx: "2", key: "1hopcy" }],
   ["path", { d: "M3 10h18", key: "8toen8" }]
 ];
-const Calendar = createLucideIcon("calendar", __iconNode$I);
-const __iconNode$H = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
-const Check = createLucideIcon("check", __iconNode$H);
-const __iconNode$G = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
-const ChevronDown = createLucideIcon("chevron-down", __iconNode$G);
-const __iconNode$F = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
-const ChevronUp = createLucideIcon("chevron-up", __iconNode$F);
-const __iconNode$E = [
+const Calendar = createLucideIcon("calendar", __iconNode$K);
+const __iconNode$J = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
+const Check = createLucideIcon("check", __iconNode$J);
+const __iconNode$I = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
+const ChevronDown = createLucideIcon("chevron-down", __iconNode$I);
+const __iconNode$H = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
+const ChevronUp = createLucideIcon("chevron-up", __iconNode$H);
+const __iconNode$G = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["line", { x1: "12", x2: "12", y1: "8", y2: "12", key: "1pkeuh" }],
   ["line", { x1: "12", x2: "12.01", y1: "16", y2: "16", key: "4dfq90" }]
 ];
-const CircleAlert = createLucideIcon("circle-alert", __iconNode$E);
-const __iconNode$D = [
+const CircleAlert = createLucideIcon("circle-alert", __iconNode$G);
+const __iconNode$F = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const CircleCheck = createLucideIcon("circle-check", __iconNode$D);
-const __iconNode$C = [
+const CircleCheck = createLucideIcon("circle-check", __iconNode$F);
+const __iconNode$E = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3", key: "1u773s" }],
   ["path", { d: "M12 17h.01", key: "p32p05" }]
 ];
-const CircleQuestionMark = createLucideIcon("circle-question-mark", __iconNode$C);
-const __iconNode$B = [["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]];
-const Circle = createLucideIcon("circle", __iconNode$B);
-const __iconNode$A = [
+const CircleQuestionMark = createLucideIcon("circle-question-mark", __iconNode$E);
+const __iconNode$D = [["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]];
+const Circle = createLucideIcon("circle", __iconNode$D);
+const __iconNode$C = [
   ["path", { d: "M11 10.27 7 3.34", key: "16pf9h" }],
   ["path", { d: "m11 13.73-4 6.93", key: "794ttg" }],
   ["path", { d: "M12 22v-2", key: "1osdcq" }],
@@ -17503,13 +17503,13 @@ const __iconNode$A = [
   ["circle", { cx: "12", cy: "12", r: "2", key: "1c9p78" }],
   ["circle", { cx: "12", cy: "12", r: "8", key: "46899m" }]
 ];
-const Cog = createLucideIcon("cog", __iconNode$A);
-const __iconNode$z = [
+const Cog = createLucideIcon("cog", __iconNode$C);
+const __iconNode$B = [
   ["rect", { width: "14", height: "14", x: "8", y: "8", rx: "2", ry: "2", key: "17jyea" }],
   ["path", { d: "M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2", key: "zix9uf" }]
 ];
-const Copy = createLucideIcon("copy", __iconNode$z);
-const __iconNode$y = [
+const Copy = createLucideIcon("copy", __iconNode$B);
+const __iconNode$A = [
   [
     "path",
     {
@@ -17528,8 +17528,8 @@ const __iconNode$y = [
   ],
   ["path", { d: "m9.6 14.4 4.8-4.8", key: "6umqxw" }]
 ];
-const Dumbbell = createLucideIcon("dumbbell", __iconNode$y);
-const __iconNode$x = [
+const Dumbbell = createLucideIcon("dumbbell", __iconNode$A);
+const __iconNode$z = [
   [
     "path",
     {
@@ -17538,8 +17538,8 @@ const __iconNode$x = [
     }
   ]
 ];
-const Flag = createLucideIcon("flag", __iconNode$x);
-const __iconNode$w = [
+const Flag = createLucideIcon("flag", __iconNode$z);
+const __iconNode$y = [
   [
     "path",
     {
@@ -17550,8 +17550,8 @@ const __iconNode$w = [
   ["path", { d: "M12 10v6", key: "1bos4e" }],
   ["path", { d: "m15 13-3 3-3-3", key: "6j2sf0" }]
 ];
-const FolderDown = createLucideIcon("folder-down", __iconNode$w);
-const __iconNode$v = [
+const FolderDown = createLucideIcon("folder-down", __iconNode$y);
+const __iconNode$x = [
   [
     "path",
     {
@@ -17562,8 +17562,8 @@ const __iconNode$v = [
   ["path", { d: "M12 10v6", key: "1bos4e" }],
   ["path", { d: "m9 13 3-3 3 3", key: "1pxg3c" }]
 ];
-const FolderUp = createLucideIcon("folder-up", __iconNode$v);
-const __iconNode$u = [
+const FolderUp = createLucideIcon("folder-up", __iconNode$x);
+const __iconNode$w = [
   [
     "path",
     {
@@ -17572,8 +17572,15 @@ const __iconNode$u = [
     }
   ]
 ];
-const Funnel = createLucideIcon("funnel", __iconNode$u);
-const __iconNode$t = [
+const Funnel = createLucideIcon("funnel", __iconNode$w);
+const __iconNode$v = [
+  ["line", { x1: "6", x2: "6", y1: "3", y2: "15", key: "17qcm7" }],
+  ["circle", { cx: "18", cy: "6", r: "3", key: "1h7g24" }],
+  ["circle", { cx: "6", cy: "18", r: "3", key: "fqmcym" }],
+  ["path", { d: "M18 9a9 9 0 0 1-9 9", key: "n2h4wq" }]
+];
+const GitBranch = createLucideIcon("git-branch", __iconNode$v);
+const __iconNode$u = [
   ["circle", { cx: "12", cy: "5", r: "1", key: "gxeob9" }],
   ["circle", { cx: "19", cy: "5", r: "1", key: "w8mnmm" }],
   ["circle", { cx: "5", cy: "5", r: "1", key: "lttvr7" }],
@@ -17584,8 +17591,8 @@ const __iconNode$t = [
   ["circle", { cx: "19", cy: "19", r: "1", key: "shf9b7" }],
   ["circle", { cx: "5", cy: "19", r: "1", key: "bfqh0e" }]
 ];
-const Grip = createLucideIcon("grip", __iconNode$t);
-const __iconNode$s = [
+const Grip = createLucideIcon("grip", __iconNode$u);
+const __iconNode$t = [
   ["circle", { cx: "9", cy: "12", r: "1", key: "1vctgf" }],
   ["circle", { cx: "9", cy: "5", r: "1", key: "hp0tcf" }],
   ["circle", { cx: "9", cy: "19", r: "1", key: "fkjjf6" }],
@@ -17593,8 +17600,8 @@ const __iconNode$s = [
   ["circle", { cx: "15", cy: "5", r: "1", key: "19l28e" }],
   ["circle", { cx: "15", cy: "19", r: "1", key: "f4zoj3" }]
 ];
-const GripVertical = createLucideIcon("grip-vertical", __iconNode$s);
-const __iconNode$r = [
+const GripVertical = createLucideIcon("grip-vertical", __iconNode$t);
+const __iconNode$s = [
   [
     "path",
     {
@@ -17603,23 +17610,23 @@ const __iconNode$r = [
     }
   ]
 ];
-const Heart = createLucideIcon("heart", __iconNode$r);
-const __iconNode$q = [
+const Heart = createLucideIcon("heart", __iconNode$s);
+const __iconNode$r = [
   ["path", { d: "m16 6 4 14", key: "ji33uf" }],
   ["path", { d: "M12 6v14", key: "1n7gus" }],
   ["path", { d: "M8 8v12", key: "1gg7y9" }],
   ["path", { d: "M4 4v16", key: "6qkkli" }]
 ];
-const Library = createLucideIcon("library", __iconNode$q);
-const __iconNode$p = [
+const Library = createLucideIcon("library", __iconNode$r);
+const __iconNode$q = [
   ["rect", { x: "3", y: "5", width: "6", height: "6", rx: "1", key: "1defrl" }],
   ["path", { d: "m3 17 2 2 4-4", key: "1jhpwq" }],
   ["path", { d: "M13 6h8", key: "15sg57" }],
   ["path", { d: "M13 12h8", key: "h98zly" }],
   ["path", { d: "M13 18h8", key: "oe0vm4" }]
 ];
-const ListTodo = createLucideIcon("list-todo", __iconNode$p);
-const __iconNode$o = [
+const ListTodo = createLucideIcon("list-todo", __iconNode$q);
+const __iconNode$p = [
   [
     "path",
     {
@@ -17630,10 +17637,10 @@ const __iconNode$o = [
   ["path", { d: "M15 5.764v15", key: "1pn4in" }],
   ["path", { d: "M9 3.236v15", key: "1uimfh" }]
 ];
-const Map$1 = createLucideIcon("map", __iconNode$o);
-const __iconNode$n = [["path", { d: "M5 12h14", key: "1ays0h" }]];
-const Minus = createLucideIcon("minus", __iconNode$n);
-const __iconNode$m = [
+const Map$1 = createLucideIcon("map", __iconNode$p);
+const __iconNode$o = [["path", { d: "M5 12h14", key: "1ays0h" }]];
+const Minus = createLucideIcon("minus", __iconNode$o);
+const __iconNode$n = [
   [
     "path",
     {
@@ -17642,22 +17649,22 @@ const __iconNode$m = [
     }
   ]
 ];
-const Moon = createLucideIcon("moon", __iconNode$m);
-const __iconNode$l = [["path", { d: "m8 3 4 8 5-5 5 15H2L8 3z", key: "otkl63" }]];
-const Mountain = createLucideIcon("mountain", __iconNode$l);
-const __iconNode$k = [
+const Moon = createLucideIcon("moon", __iconNode$n);
+const __iconNode$m = [["path", { d: "m8 3 4 8 5-5 5 15H2L8 3z", key: "otkl63" }]];
+const Mountain = createLucideIcon("mountain", __iconNode$m);
+const __iconNode$l = [
   ["path", { d: "M9 18V5l12-2v13", key: "1jmyc2" }],
   ["circle", { cx: "6", cy: "18", r: "3", key: "fqmcym" }],
   ["circle", { cx: "18", cy: "16", r: "3", key: "1hluhg" }]
 ];
-const Music = createLucideIcon("music", __iconNode$k);
-const __iconNode$j = [
+const Music = createLucideIcon("music", __iconNode$l);
+const __iconNode$k = [
   ["rect", { width: "18", height: "18", x: "3", y: "3", rx: "2", key: "afitv7" }],
   ["path", { d: "M3 9h18", key: "1pudct" }],
   ["path", { d: "M9 21V9", key: "1oto5p" }]
 ];
-const PanelsTopLeft = createLucideIcon("panels-top-left", __iconNode$j);
-const __iconNode$i = [
+const PanelsTopLeft = createLucideIcon("panels-top-left", __iconNode$k);
+const __iconNode$j = [
   [
     "path",
     {
@@ -17667,18 +17674,18 @@ const __iconNode$i = [
   ],
   ["path", { d: "m15 5 4 4", key: "1mk7zo" }]
 ];
-const Pencil = createLucideIcon("pencil", __iconNode$i);
-const __iconNode$h = [
+const Pencil = createLucideIcon("pencil", __iconNode$j);
+const __iconNode$i = [
   ["path", { d: "M5 12h14", key: "1ays0h" }],
   ["path", { d: "M12 5v14", key: "s699le" }]
 ];
-const Plus = createLucideIcon("plus", __iconNode$h);
-const __iconNode$g = [
+const Plus = createLucideIcon("plus", __iconNode$i);
+const __iconNode$h = [
   ["path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8", key: "1357e3" }],
   ["path", { d: "M3 3v5h5", key: "1xhq8a" }]
 ];
-const RotateCcw = createLucideIcon("rotate-ccw", __iconNode$g);
-const __iconNode$f = [
+const RotateCcw = createLucideIcon("rotate-ccw", __iconNode$h);
+const __iconNode$g = [
   [
     "path",
     {
@@ -17691,20 +17698,20 @@ const __iconNode$f = [
   ["path", { d: "m8.5 6.5 2-2", key: "vc6u1g" }],
   ["path", { d: "m17.5 15.5 2-2", key: "wo5hmg" }]
 ];
-const Ruler = createLucideIcon("ruler", __iconNode$f);
-const __iconNode$e = [
+const Ruler = createLucideIcon("ruler", __iconNode$g);
+const __iconNode$f = [
   ["path", { d: "m21 21-4.34-4.34", key: "14j7rj" }],
   ["circle", { cx: "11", cy: "11", r: "8", key: "4ej97u" }]
 ];
-const Search = createLucideIcon("search", __iconNode$e);
-const __iconNode$d = [
+const Search = createLucideIcon("search", __iconNode$f);
+const __iconNode$e = [
   ["path", { d: "M14 17H5", key: "gfn3mx" }],
   ["path", { d: "M19 7h-9", key: "6i9tg" }],
   ["circle", { cx: "17", cy: "17", r: "3", key: "18b49y" }],
   ["circle", { cx: "7", cy: "7", r: "3", key: "dfmy0x" }]
 ];
-const Settings2 = createLucideIcon("settings-2", __iconNode$d);
-const __iconNode$c = [
+const Settings2 = createLucideIcon("settings-2", __iconNode$e);
+const __iconNode$d = [
   [
     "path",
     {
@@ -17714,8 +17721,8 @@ const __iconNode$c = [
   ],
   ["circle", { cx: "12", cy: "12", r: "3", key: "1v7zrd" }]
 ];
-const Settings = createLucideIcon("settings", __iconNode$c);
-const __iconNode$b = [
+const Settings = createLucideIcon("settings", __iconNode$d);
+const __iconNode$c = [
   [
     "path",
     {
@@ -17727,8 +17734,8 @@ const __iconNode$b = [
   ["path", { d: "M22 4h-4", key: "gwowj6" }],
   ["circle", { cx: "4", cy: "20", r: "2", key: "6kqj1y" }]
 ];
-const Sparkles = createLucideIcon("sparkles", __iconNode$b);
-const __iconNode$a = [
+const Sparkles = createLucideIcon("sparkles", __iconNode$c);
+const __iconNode$b = [
   [
     "path",
     {
@@ -17737,8 +17744,8 @@ const __iconNode$a = [
     }
   ]
 ];
-const Star = createLucideIcon("star", __iconNode$a);
-const __iconNode$9 = [
+const Star = createLucideIcon("star", __iconNode$b);
+const __iconNode$a = [
   ["circle", { cx: "12", cy: "12", r: "4", key: "4exip2" }],
   ["path", { d: "M12 2v2", key: "tus03m" }],
   ["path", { d: "M12 20v2", key: "1lh1kg" }],
@@ -17749,8 +17756,8 @@ const __iconNode$9 = [
   ["path", { d: "m6.34 17.66-1.41 1.41", key: "1m8zz5" }],
   ["path", { d: "m19.07 4.93-1.41 1.41", key: "1shlcs" }]
 ];
-const Sun = createLucideIcon("sun", __iconNode$9);
-const __iconNode$8 = [
+const Sun = createLucideIcon("sun", __iconNode$a);
+const __iconNode$9 = [
   ["path", { d: "M12 9a4 4 0 0 0-2 7.5", key: "1jvsq6" }],
   ["path", { d: "M12 3v2", key: "1w22ol" }],
   ["path", { d: "m6.6 18.4-1.4 1.4", key: "w2yidj" }],
@@ -17758,29 +17765,29 @@ const __iconNode$8 = [
   ["path", { d: "M4 13H2", key: "118le4" }],
   ["path", { d: "M6.34 7.34 4.93 5.93", key: "1brd51" }]
 ];
-const ThermometerSun = createLucideIcon("thermometer-sun", __iconNode$8);
-const __iconNode$7 = [
+const ThermometerSun = createLucideIcon("thermometer-sun", __iconNode$9);
+const __iconNode$8 = [
   ["path", { d: "M10 11v6", key: "nco0om" }],
   ["path", { d: "M14 11v6", key: "outv1u" }],
   ["path", { d: "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6", key: "miytrc" }],
   ["path", { d: "M3 6h18", key: "d0wm0j" }],
   ["path", { d: "M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2", key: "e791ji" }]
 ];
-const Trash2 = createLucideIcon("trash-2", __iconNode$7);
-const __iconNode$6 = [
+const Trash2 = createLucideIcon("trash-2", __iconNode$8);
+const __iconNode$7 = [
   ["path", { d: "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6", key: "miytrc" }],
   ["path", { d: "M3 6h18", key: "d0wm0j" }],
   ["path", { d: "M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2", key: "e791ji" }]
 ];
-const Trash = createLucideIcon("trash", __iconNode$6);
-const __iconNode$5 = [
+const Trash = createLucideIcon("trash", __iconNode$7);
+const __iconNode$6 = [
   [
     "path",
     { d: "M13.73 4a2 2 0 0 0-3.46 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z", key: "14u9p9" }
   ]
 ];
-const Triangle = createLucideIcon("triangle", __iconNode$5);
-const __iconNode$4 = [
+const Triangle = createLucideIcon("triangle", __iconNode$6);
+const __iconNode$5 = [
   ["path", { d: "M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978", key: "1n3hpd" }],
   ["path", { d: "M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978", key: "rfe1zi" }],
   ["path", { d: "M18 9h1.5a1 1 0 0 0 0-5H18", key: "7xy6bh" }],
@@ -17788,21 +17795,38 @@ const __iconNode$4 = [
   ["path", { d: "M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z", key: "1mhfuq" }],
   ["path", { d: "M6 9H4.5a1 1 0 0 1 0-5H6", key: "tex48p" }]
 ];
-const Trophy = createLucideIcon("trophy", __iconNode$4);
-const __iconNode$3 = [
+const Trophy = createLucideIcon("trophy", __iconNode$5);
+const __iconNode$4 = [
   ["path", { d: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2", key: "1yyitq" }],
   ["circle", { cx: "9", cy: "7", r: "4", key: "nufk8" }],
   ["line", { x1: "19", x2: "19", y1: "8", y2: "14", key: "1bvyxn" }],
   ["line", { x1: "22", x2: "16", y1: "11", y2: "11", key: "1shjgl" }]
 ];
-const UserPlus = createLucideIcon("user-plus", __iconNode$3);
-const __iconNode$2 = [
+const UserPlus = createLucideIcon("user-plus", __iconNode$4);
+const __iconNode$3 = [
   ["path", { d: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2", key: "1yyitq" }],
   ["path", { d: "M16 3.128a4 4 0 0 1 0 7.744", key: "16gr8j" }],
   ["path", { d: "M22 21v-2a4 4 0 0 0-3-3.87", key: "kshegd" }],
   ["circle", { cx: "9", cy: "7", r: "4", key: "nufk8" }]
 ];
-const Users = createLucideIcon("users", __iconNode$2);
+const Users = createLucideIcon("users", __iconNode$3);
+const __iconNode$2 = [
+  [
+    "path",
+    {
+      d: "m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72",
+      key: "ul74o6"
+    }
+  ],
+  ["path", { d: "m14 7 3 3", key: "1r5n42" }],
+  ["path", { d: "M5 6v4", key: "ilb8ba" }],
+  ["path", { d: "M19 14v4", key: "blhpug" }],
+  ["path", { d: "M10 2v2", key: "7u0qdc" }],
+  ["path", { d: "M7 8H3", key: "zfb6yr" }],
+  ["path", { d: "M21 16h-4", key: "1cnmox" }],
+  ["path", { d: "M11 3H9", key: "1obp7u" }]
+];
+const WandSparkles = createLucideIcon("wand-sparkles", __iconNode$2);
 const __iconNode$1 = [
   ["path", { d: "M18 6 6 18", key: "1bl5f8" }],
   ["path", { d: "m6 6 12 12", key: "d8bk6v" }]
@@ -21101,6 +21125,7 @@ const navItems = [
   { id: "general", label: "General", icon: Settings },
   { id: "training", label: "Training", icon: Dumbbell },
   { id: "grandlive", label: "Grand Concert", icon: Music },
+  { id: "parent-planner", label: "Parent Planner", icon: GitBranch },
   { id: "skills", label: "Skills", icon: Star },
   { id: "schedule", label: "Race Schedule", icon: Flag },
   { id: "events", label: "Events", icon: Calendar },
@@ -40942,6 +40967,315 @@ function GrandLiveSection({ config: config2, updateConfig }) {
     }) })
   ] });
 }
+const EMPTY_FAMILY = { p1: null, g11: null, g12: null, p2: null, g21: null, g22: null };
+const NONE = "none";
+const STYLE_LABEL$1 = { front: "Front Runner", pace: "Pace Chaser", late: "Late Surger", end: "End Closer" };
+function rating(total) {
+  if (total >= 151) return { symbol: "◎", next: null };
+  if (total >= 51) return { symbol: "○", next: 151 - total };
+  return { symbol: "△", next: 51 - total };
+}
+function ParentPlannerSection() {
+  const [data, setData] = reactExports.useState(null);
+  const [error, setError] = reactExports.useState(null);
+  const [traineeId, setTraineeId] = reactExports.useState("");
+  const [family, setFamily] = reactExports.useState(EMPTY_FAMILY);
+  reactExports.useEffect(() => {
+    fetch("/data/parent_planner.json").then((res) => res.ok ? res.json() : Promise.reject(res.status)).then((d) => setData(d)).catch(() => setError("Couldn't load data/parent_planner.json. Run devtools/generate_parent_planner.py to create it."));
+  }, []);
+  const trainees = reactExports.useMemo(
+    () => data ? Object.entries(data.trainees).sort((a, b) => a[1].name.localeCompare(b[1].name)) : [],
+    [data]
+  );
+  const trainee = data && traineeId ? data.trainees[traineeId] : null;
+  const groupsByChar = reactExports.useMemo(() => {
+    const map = /* @__PURE__ */ new Map();
+    data?.groups.forEach(([, members], i) => members.forEach((c) => {
+      if (!map.has(c)) map.set(c, /* @__PURE__ */ new Set());
+      map.get(c).add(i);
+    }));
+    return map;
+  }, [data]);
+  const affinity = reactExports.useMemo(() => {
+    const cache = /* @__PURE__ */ new Map();
+    return (...ids2) => {
+      const key = ids2.join(",");
+      const hit = cache.get(key);
+      if (hit !== void 0) return hit;
+      const sets = ids2.map((id) => groupsByChar.get(id) ?? /* @__PURE__ */ new Set());
+      let total = 0;
+      sets[0].forEach((g) => {
+        if (sets.every((s) => s.has(g))) total += data.groups[g][0];
+      });
+      cache.set(key, total);
+      return total;
+    };
+  }, [groupsByChar, data]);
+  const chars = data?.characters ?? [];
+  const charName = (id) => chars.find((c) => c.char_id === id)?.name ?? "";
+  const candidates = reactExports.useMemo(() => chars.filter((c) => c.char_id !== trainee?.char_id), [chars, trainee]);
+  const rankedParents = reactExports.useMemo(() => {
+    if (!trainee) return [];
+    return candidates.map((c) => ({ ...c, score: affinity(trainee.char_id, c.char_id) })).sort((a, b) => b.score - a.score);
+  }, [candidates, trainee, affinity]);
+  const breakdown = reactExports.useMemo(() => {
+    if (!trainee) return null;
+    const t = trainee.char_id;
+    const line = (p2, g) => p2 !== null && g !== null ? affinity(t, p2, g) : 0;
+    const parts = [
+      { label: "Trainee — Parent 1", value: family.p1 !== null ? affinity(t, family.p1) : 0 },
+      { label: "Grandparent 1-1 line", value: line(family.p1, family.g11) },
+      { label: "Grandparent 1-2 line", value: line(family.p1, family.g12) },
+      { label: "Trainee — Parent 2", value: family.p2 !== null ? affinity(t, family.p2) : 0 },
+      { label: "Grandparent 2-1 line", value: line(family.p2, family.g21) },
+      { label: "Grandparent 2-2 line", value: line(family.p2, family.g22) },
+      { label: "Parents with each other", value: family.p1 !== null && family.p2 !== null ? affinity(family.p1, family.p2) : 0 }
+    ];
+    return { parts, total: parts.reduce((s, p2) => s + p2.value, 0) };
+  }, [trainee, family, affinity]);
+  const suggestFamily = () => {
+    if (!trainee) return;
+    const t = trainee.char_id;
+    const bestGrandparents = (p2) => candidates.filter((c) => c.char_id !== p2).map((c) => ({ id: c.char_id, v: affinity(t, p2, c.char_id) })).sort((a, b) => b.v - a.v).slice(0, 2);
+    const lines = candidates.map((c) => {
+      const gps = bestGrandparents(c.char_id);
+      return { id: c.char_id, gps, v: affinity(t, c.char_id) + gps.reduce((s, g) => s + g.v, 0) };
+    }).sort((a, b) => b.v - a.v).slice(0, 25);
+    let best = null;
+    for (let i = 0; i < lines.length; i++) {
+      for (let j = i + 1; j < lines.length; j++) {
+        const v = lines[i].v + lines[j].v + affinity(lines[i].id, lines[j].id);
+        if (!best || v > best.v) best = { a: lines[i], b: lines[j], v };
+      }
+    }
+    if (!best) return;
+    setFamily({
+      p1: best.a.id,
+      g11: best.a.gps[0]?.id ?? null,
+      g12: best.a.gps[1]?.id ?? null,
+      p2: best.b.id,
+      g21: best.b.gps[0]?.id ?? null,
+      g22: best.b.gps[1]?.id ?? null
+    });
+  };
+  const pickTrainee = (id) => {
+    setTraineeId(id);
+    setFamily(EMPTY_FAMILY);
+  };
+  const slotSelect = (slot, label, parent) => {
+    const isParent = slot === "p1" || slot === "p2";
+    const disabled = !trainee || !isParent && parent === null;
+    const options = candidates.filter((c) => isParent ? true : c.char_id !== parent).map((c) => ({
+      ...c,
+      v: !trainee ? 0 : isParent ? affinity(trainee.char_id, c.char_id) : parent !== null ? affinity(trainee.char_id, parent, c.char_id) : 0
+    })).sort((a, b) => b.v - a.v || a.name.localeCompare(b.name));
+    return /* @__PURE__ */ jsxRuntimeExports.jsxs("label", { className: `flex flex-col gap-1 text-sm min-w-0 ${isParent ? "font-semibold" : "pl-4"}`, children: [
+      label,
+      /* @__PURE__ */ jsxRuntimeExports.jsxs(
+        Select,
+        {
+          disabled,
+          value: family[slot] !== null ? String(family[slot]) : NONE,
+          onValueChange: (v) => setFamily((f) => {
+            const next = { ...f, [slot]: v === NONE ? null : Number(v) };
+            if (slot === "p1") {
+              next.g11 = null;
+              next.g12 = null;
+            }
+            if (slot === "p2") {
+              next.g21 = null;
+              next.g22 = null;
+            }
+            return next;
+          }),
+          children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx(SelectTrigger, { className: "w-full font-normal", children: /* @__PURE__ */ jsxRuntimeExports.jsx(SelectValue, { placeholder: "None" }) }),
+            /* @__PURE__ */ jsxRuntimeExports.jsxs(SelectContent, { children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx(SelectItem, { value: NONE, children: "None" }),
+              options.map((c) => /* @__PURE__ */ jsxRuntimeExports.jsxs(SelectItem, { value: String(c.char_id), children: [
+                c.name,
+                " (+",
+                c.v,
+                ")"
+              ] }, c.char_id))
+            ] })
+          ]
+        }
+      )
+    ] });
+  };
+  const result = breakdown ? rating(breakdown.total) : null;
+  const topScore = rankedParents[0]?.score || 1;
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "section-card", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("h2", { className: "text-3xl font-semibold mb-2 flex items-center gap-3", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx(GitBranch, { className: "text-primary" }),
+      "Parent Planner"
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "text-sm text-muted-foreground mb-6", children: [
+      "Plan legacies for a trainee: which sparks to look for, and which characters give the best compatibility. Compatibility uses the game's Global relation tables",
+      data ? ` (data from ${data.generated})` : "",
+      "; bonus points for G1 races a parent and grandparent both won aren't counted. Any version of a character gives the same compatibility."
+    ] }),
+    error && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-destructive mb-4", children: error }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-col sm:flex-row sm:items-center gap-4 mb-6", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("label", { className: "flex flex-col gap-1 text-sm font-semibold w-full sm:w-96", children: [
+        "Trainee",
+        /* @__PURE__ */ jsxRuntimeExports.jsxs(Select, { value: traineeId || void 0, onValueChange: pickTrainee, disabled: !data, children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SelectTrigger, { className: "w-full font-normal", children: /* @__PURE__ */ jsxRuntimeExports.jsx(SelectValue, { placeholder: data ? "Choose the Uma you'll train..." : "Loading..." }) }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SelectContent, { children: trainees.map(([id, t]) => /* @__PURE__ */ jsxRuntimeExports.jsx(SelectItem, { value: id, children: t.name }, id)) })
+        ] })
+      ] }),
+      trainee && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-3", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: trainee.image_url, alt: "", className: "size-14 rounded-md object-cover bg-muted" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "text-sm text-muted-foreground", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "capitalize", children: trainee.archetype }),
+          " · ",
+          trainee.surface,
+          " · ",
+          STYLE_LABEL$1[trainee.style],
+          /* @__PURE__ */ jsxRuntimeExports.jsx("br", {}),
+          Object.entries(trainee.aptitude).map(([k2, v]) => `${k2.length > 4 ? k2.slice(0, 3) : k2} ${v}`).join(" · ")
+        ] })
+      ] })
+    ] }),
+    trainee && /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("h3", { className: "text-xl font-semibold mb-3 flex items-center gap-2", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx(Sparkles, { className: "size-5 text-primary" }),
+        "What she needs"
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid grid-cols-1 lg:grid-cols-2 gap-4 mb-8", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rounded-xl border border-border p-4", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "font-semibold mb-2", children: [
+            "Blue sparks (stats)",
+            /* @__PURE__ */ jsxRuntimeExports.jsx(Tooltips, { children: "Stat sparks add stats at the start and during inheritance events. In Grand Concert they also raise stat caps." })
+          ] }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex gap-2 mb-4", children: trainee.blue.map((b, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "rounded-md bg-primary/10 text-primary px-2 py-1 text-sm font-medium", children: [
+            i === 0 ? "Main: " : "Then: ",
+            b
+          ] }, b)) }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-semibold mb-2", children: "Pink sparks (aptitude)" }),
+          trainee.pink_needed.length === 0 && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-sm text-muted-foreground mb-2", children: "No aptitude needs fixing for her objectives." }),
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("ul", { className: "flex flex-col gap-1 mb-2", children: [
+            trainee.pink_needed.map((p2) => /* @__PURE__ */ jsxRuntimeExports.jsxs("li", { className: "text-sm", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-medium text-destructive", children: "Needed:" }),
+              " ",
+              p2.spark,
+              " ",
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "text-muted-foreground", children: [
+                "(",
+                p2.why,
+                ")"
+              ] })
+            ] }, p2.spark)),
+            trainee.pink_nice.map((p2) => /* @__PURE__ */ jsxRuntimeExports.jsxs("li", { className: "text-sm", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-medium", children: "Nice to have:" }),
+              " ",
+              p2.spark,
+              " ",
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "text-muted-foreground", children: [
+                "(",
+                p2.why,
+                ")"
+              ] })
+            ] }, p2.spark))
+          ] })
+        ] }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rounded-xl border border-border p-4", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "font-semibold mb-2", children: [
+            "White sparks (skills)",
+            /* @__PURE__ */ jsxRuntimeExports.jsx(Tooltips, { children: "Skill hints specific to her distance, running style or surface, ranked by effect size and duration." })
+          ] }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { className: "flex flex-col gap-1", children: trainee.white.map((w) => /* @__PURE__ */ jsxRuntimeExports.jsxs("li", { className: "text-sm flex justify-between gap-2", title: w.desc, children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "truncate", children: w.skill }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-muted-foreground shrink-0", children: w.effect })
+          ] }, w.skill)) })
+        ] }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rounded-xl border border-border p-4 lg:col-span-2", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "font-semibold mb-2", children: [
+            "Green sparks (inherited unique skills)",
+            /* @__PURE__ */ jsxRuntimeExports.jsx(Tooltips, { children: "Unique skills that can trigger for her distance, surface and running style, strongest first; ties are broken by that character's compatibility with her. The spark comes from that specific version of the character." })
+          ] }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { className: "grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-1", children: [...trainee.green].sort((a, b) => b.score - a.score || affinity(trainee.char_id, b.char_id) - affinity(trainee.char_id, a.char_id)).map((g) => /* @__PURE__ */ jsxRuntimeExports.jsxs("li", { className: "text-sm flex justify-between gap-2", title: g.desc, children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "truncate", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-medium", children: g.skill }),
+              " ",
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "text-muted-foreground", children: [
+                "— ",
+                g.card
+              ] })
+            ] }),
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "text-muted-foreground shrink-0", children: [
+              g.effect,
+              " · +",
+              affinity(trainee.char_id, g.char_id)
+            ] })
+          ] }, g.card + g.skill)) })
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid grid-cols-1 xl:grid-cols-2 gap-6", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { className: "text-xl font-semibold mb-3", children: "Best parents by compatibility" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { className: "flex flex-col gap-1 max-h-[34rem] overflow-y-auto pr-1", children: rankedParents.slice(0, 20).map((c, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs("li", { className: "flex items-center gap-3 rounded-lg border border-border px-2 py-1.5", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "w-5 text-right text-sm text-muted-foreground shrink-0", children: i + 1 }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: c.image_url, alt: "", loading: "lazy", className: "size-9 rounded object-cover bg-muted shrink-0" }),
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex-1 min-w-0", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-sm font-medium truncate", children: c.name }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "h-1.5 rounded bg-muted mt-1", children: /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "h-1.5 rounded bg-primary", style: { width: `${c.score / topScore * 100}%` } }) })
+            ] }),
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "text-sm font-semibold w-8 text-right shrink-0", children: [
+              "+",
+              c.score
+            ] }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx(Button, { size: "sm", variant: "outline", className: "h-7 px-2 shrink-0", onClick: () => setFamily((f) => ({ ...f, p1: c.char_id, g11: null, g12: null })), children: "P1" }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx(Button, { size: "sm", variant: "outline", className: "h-7 px-2 shrink-0", onClick: () => setFamily((f) => ({ ...f, p2: c.char_id, g21: null, g22: null })), children: "P2" })
+          ] }, c.char_id)) })
+        ] }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center justify-between gap-2 mb-3", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { className: "text-xl font-semibold", children: "Family builder" }),
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex gap-2", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsxs(Button, { size: "sm", onClick: suggestFamily, children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx(WandSparkles, { className: "size-4" }),
+                "Suggest best family"
+              ] }),
+              /* @__PURE__ */ jsxRuntimeExports.jsxs(Button, { size: "sm", variant: "outline", onClick: () => setFamily(EMPTY_FAMILY), children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx(X$1, { className: "size-4" }),
+                "Clear"
+              ] })
+            ] })
+          ] }),
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-col gap-2 rounded-xl border border-border p-3", children: [
+              slotSelect("p1", "Parent 1", null),
+              slotSelect("g11", "Grandparent 1-1", family.p1),
+              slotSelect("g12", "Grandparent 1-2", family.p1)
+            ] }),
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-col gap-2 rounded-xl border border-border p-3", children: [
+              slotSelect("p2", "Parent 2", null),
+              slotSelect("g21", "Grandparent 2-1", family.p2),
+              slotSelect("g22", "Grandparent 2-2", family.p2)
+            ] })
+          ] }),
+          breakdown && result && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rounded-xl border border-border p-4", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-baseline gap-3 mb-1", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-4xl font-bold text-primary", children: result.symbol }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-2xl font-semibold", children: breakdown.total }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-sm text-muted-foreground", children: "total compatibility" })
+            ] }),
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "text-sm text-muted-foreground mb-3", children: [
+              result.next !== null ? `${result.next} more points for ${result.symbol === "△" ? "○" : "◎"}.` : "Best rating.",
+              family.p1 || family.p2 ? ` Parents: ${[charName(family.p1), charName(family.p2)].filter(Boolean).join(" + ")}.` : ""
+            ] }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { className: "text-sm flex flex-col gap-0.5", children: breakdown.parts.map((p2) => /* @__PURE__ */ jsxRuntimeExports.jsxs("li", { className: "flex justify-between", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: p2.label }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-medium", children: p2.value })
+            ] }, p2.label)) })
+          ] })
+        ] })
+      ] })
+    ] })
+  ] });
+}
 const FILTERS = ["all", "sprint", "mile", "medium", "long", "dirt"];
 const STYLE_LABEL = { front: "Front", pace: "Pace", late: "Late", end: "End" };
 function BuiltinPresetsDialog({ open, onOpenChange, onUse }) {
@@ -41275,6 +41609,8 @@ function App() {
         ] });
       case "grandlive":
         return /* @__PURE__ */ jsxRuntimeExports.jsx(GrandLiveSection, { ...props });
+      case "parent-planner":
+        return /* @__PURE__ */ jsxRuntimeExports.jsx(ParentPlannerSection, {});
       case "skills":
         return /* @__PURE__ */ jsxRuntimeExports.jsx(SkillSection, { ...props });
       case "schedule":

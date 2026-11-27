@@ -9,7 +9,8 @@ import {
   Star,
   Flag,
   Calculator,
-  Music
+  Music,
+  GitBranch
 } from "lucide-react";
 import { Badge } from "./badge";
 
@@ -27,6 +28,7 @@ const navItems = [
   { id: "general", label: "General", icon: Settings },
   { id: "training", label: "Training", icon: Dumbbell },
   { id: "grandlive", label: "Grand Concert", icon: Music },
+  { id: "parent-planner", label: "Parent Planner", icon: GitBranch },
   { id: "skills", label: "Skills", icon: Star },
   { id: "schedule", label: "Race Schedule", icon: Flag },
   { id: "events", label: "Events", icon: Calendar },

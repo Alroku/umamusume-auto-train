@@ -80,6 +80,15 @@ python generate_presets.py
 
 These are data-driven starting points, adjust them to your deck and parents.
 
+### Parent Planner
+
+The web UI's **Parent Planner** tab helps plan legacies for a trainee: which blue, pink, green and white sparks to look for, the best parents by compatibility, and a family builder (parents + grandparents) that shows the total compatibility and ◎/○/△ result the same way the game calculates it. Its data is built from GameTora with:
+
+```
+cd devtools
+python generate_parent_planner.py
+```
+
 ### BEFORE YOU START
 
 Make sure these requirements are met.

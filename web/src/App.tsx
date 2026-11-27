@@ -27,6 +27,7 @@ import MoodSection from "./components/training/MoodSection";
 import TimelineSection from "./components/skeleton/TimelineSection";
 import FunctionModsSection from "./components/function-mods/FunctionModsSection";
 import GrandLiveSection from "./components/grandlive/GrandLiveSection";
+import ParentPlannerSection from "./components/parent-planner/ParentPlannerSection";
 import BuiltinPresetsDialog from "./components/builtin-presets/BuiltinPresetsDialog";
 import Tooltips from "@/components/_c/Tooltips";
 
@@ -328,6 +329,7 @@ function App() {
       case "general": return <><EventSection {...props} /><RaceScheduleSection {...props} /><SkillSection {...props} /></>;
       case "training": return <><EnergySection {...props} /><MoodSection {...props} /><TrainingSection {...props} /></>;
       case "grandlive": return <GrandLiveSection {...props} />;
+      case "parent-planner": return <ParentPlannerSection />;
       case "skills": return <SkillListSection {...props} />;
       case "schedule": return <RaceListSection {...props} />;
       case "events": return <EventListSection {...props} />;
