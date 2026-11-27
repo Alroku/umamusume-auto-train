@@ -14,6 +14,18 @@ Join our [discord server](https://discord.gg/vKKmYUNZuk)
 
 [Demo video](https://youtu.be/CXSYVD-iMJk)
 
+## About this fork
+
+This is a fork of [samsulpanjul/umamusume-auto-train](https://github.com/samsulpanjul/umamusume-auto-train), built on its `unity_cup_beta` branch. All credit for the bot itself goes to the original creator and maintainers above. This fork adds:
+
+- **Ultrawide and high resolution support (Steam):** 2560x1440, 3840x2160 and 21:9 screens such as 3440x1440 are scaled to the bot's 1080p coordinates.
+- **Up-to-date event data:** training events refreshed from GameTora on 2026-11-27 (116 characters, 267 support cards), and the event scraper in `devtools/` updated for GameTora's current page layout.
+- **Grand Concert (Grand Live) support (experimental):** buys lessons every turn and plays Promotional Lives, with a **Grand Concert** settings tab to set the song priority before each live.
+- **Built-in presets:** a starting preset for every Uma (stat priority and caps, running style, race schedule, Grand Concert songs) under **Manage → Built-in Presets** in the web UI.
+- **Parent Planner:** a web UI tab that recommends sparks for a trainee and ranks parents and grandparents by compatibility, matching the game's affinity calculation.
+
+Grand Concert support and the presets have not been fully tested in-game yet; please report problems with your `logs/log_debug.txt`.
+
 ![Screenshot](screenshot.png)
 
 # ⚠️ USE IT AT YOUR OWN RISK ⚠️
@@ -40,6 +52,10 @@ Use responsibly and at your own discretion.
 - Select events you want to select
 - Hunt for hints (per card type like speed power etc not per specific card)
 - Play claw machine
+- Ultrawide / high resolution screens on Steam (this fork)
+- Grand Concert lessons and lives, with per-live song priority (this fork, experimental)
+- Built-in preset for every Uma (this fork)
+- Parent Planner for sparks and compatibility (this fork)
 
 ## Getting Started
 
@@ -59,9 +75,11 @@ For a step by step guide go to [bot guide](./readmes/BOT_GUIDE.md)
 #### Clone repository
 
 ```
-git clone https://github.com/samsulpanjul/umamusume-auto-train.git
+git clone https://github.com/Alroku/umamusume-auto-train.git
 cd umamusume-auto-train
 ```
+
+The original project is at [samsulpanjul/umamusume-auto-train](https://github.com/samsulpanjul/umamusume-auto-train).
 
 #### Install dependencies
 
@@ -186,5 +204,6 @@ if you add the `--dry-run` option to the end it will say what it will do like th
 
 ### Contribute
 
-If you run into any issues or something doesn’t work as expected, feel free to open an issue or join the Discord to ask.
-Contributions are very welcome! If you want to contribute, please check out the [dev](https://github.com/samsulpanjul/umamusume-auto-train/tree/dev) branch, which is used for testing new features. We truly appreciate any support to help improve this project further.
+Problems with the features this fork adds (resolution scaling, Grand Concert, built-in presets, Parent Planner) belong in this fork's issues, not the original project's.
+
+For the bot in general, the original project welcomes issues and contributions: see its [dev](https://github.com/samsulpanjul/umamusume-auto-train/tree/dev) branch and the Discord linked above.
