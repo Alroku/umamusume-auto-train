@@ -1,4 +1,1406 @@
 {
+    "104301": {
+        "id": "104301",
+        "name": "Shinko Windy (Original)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1043_104301.png",
+        "implemented": "2026-11-21",
+        "I’ll Show You Evil!": [
+            "Power +20",
+            "Guts +20"
+        ],
+        "Windy's Show of Villainy!": [
+            "Speed +20",
+            "Stamina +20"
+        ],
+        "Hayahide, Surprise!": [
+            "Wit +20, (random) Get Fast Learner status",
+            "Power +20, (random) Get Fast Learner status"
+        ],
+        "Dirt Mile G1s: Conquered!": [
+            "Speed +20, Power +20, Skill points +30, Top Pick hint +2"
+        ],
+        "Could It Be?!": [
+            "Energy -10, Stamina +20",
+            "Energy -10, Speed +10, Guts +10"
+        ],
+        "Meet My Disciple!": [
+            "Guts +10",
+            "Power +10"
+        ],
+        "Brush Those Teeth!": [
+            "Energy +10, Mood +1",
+            "Latch On hint +1"
+        ],
+        "Let's Take over the Academy!": [
+            "Wit +10",
+            "Energy -10, Skill points +10",
+            "Energy +10"
+        ],
+        "Windy Devours All!": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "New Year's Resolutions": [
+            "Power +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "Wicked Windy Goes Where She Pleases": [
+            "Guts +10",
+            "Power +10"
+        ],
+        "Wicked Windy Learns a Lesson": [
+            "Stamina +10",
+            "Wit +10"
+        ],
+        "Wicked Windy on Top": [
+            "Power +10",
+            "Speed +10",
+            "Stamina +10"
+        ],
+        "It's Showtime!": [
+            "Speed +10",
+            "Power +10"
+        ],
+        "Big Bad Wolf": [
+            "Wit +10",
+            "Speed +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "102702": {
+        "id": "102702",
+        "name": "Mejiro Ryan (Valentine)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1027_102702.png",
+        "implemented": "2026-11-09",
+        "Cupid's Chocolate": [
+            "※ Mood is Great, Stamina +10, Guts +10, Skill points +10, ※ Mood is Good or Normal, Mood +2, Stamina +5, Guts +5, Skill points +10, ※ Mood is Bad or lower, Mood +3, Skill points +10"
+        ],
+        "White Day Tingles": [
+            "※ At least 60000 fans, Speed +20, Up-Tempo hint +2, ※ Less than 60000 fans, Speed +20"
+        ],
+        "Lovestruck Noble Competition": [
+            "Power +20, (random) Get Charming ○ status",
+            "All I've Got hint +2, (random) Get Charming ○ status"
+        ],
+        "A Fresh Wind": [
+            "Power +15, Slick Surge hint +2"
+        ],
+        "Muscle Jealousy": [
+            "Guts +10",
+            "Wit +10"
+        ],
+        "The Pony Girl and the Wolf Prince": [
+            "Energy +5, Stamina +5",
+            "Energy +5, Speed +5"
+        ],
+        "Real Gains": [
+            "Power +10, Skill points +15",
+            "Wet Conditions ○ hint +1"
+        ],
+        "Rest Day": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Power +10",
+            "Speed +10"
+        ],
+        "New Year's Resolutions": [
+            "Power +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "Nerve-Racking Rest Time": [
+            "Stamina +10",
+            "Power +10"
+        ],
+        "Flush with Feelings": [
+            "Wit +10",
+            "Speed +10"
+        ],
+        "With Relaxation and Trust Comes...": [
+            "Speed +10",
+            "Stamina +10",
+            "Power +10"
+        ],
+        "Ryan to the Rescue!": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "The Little Fans of the Umadol": [
+            "Power +10",
+            "Wit +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "103102": {
+        "id": "103102",
+        "name": "Ines Fujin (Valentine)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1031_103102.png",
+        "implemented": "2026-11-09",
+        "The Chocorizzler": [
+            "※ Mood is Great, Speed +20, Skill points +10, ※ Mood is Good or Normal, Mood +2, Speed +10, Skill points +10, ※ Mood is Bad or lower, Mood +3, Skill points +10"
+        ],
+        "Thanks for Dinner": [
+            "※ At least 60000 fans, Stamina +20, Firm Resolve hint +2, ※ Less than 60000 fans, Stamina +20"
+        ],
+        "Everyone's Big Sis!": [
+            "Triple 7s hint +2, (random) Get Fast Learner status",
+            "Guts +20, (random) Get Fast Learner status"
+        ],
+        "You Are the Wind": [
+            "※ 7+ wins, Speed +15, Guts +15, Skill points +20, Early Lead hint +2, Front Runner Straightaways ○ hint +2, ※ 5–6 wins, Speed +10, Guts +10, Front Runner Straightaways ○ hint +1, ※ 0–4 wins, Speed +10"
+        ],
+        "In Need of Ines!": [
+            "Stamina +10",
+            "Wit +10"
+        ],
+        "The Battle of the Big Sisters!": [
+            "Energy +10",
+            "Guts +5, Skill points +15"
+        ],
+        "It's Not Enough to Be Nice!": [
+            "Speed +10, Wit +5",
+            "Playtime's Over! hint +1"
+        ],
+        "One Too Many Toughness Bars!": [
+            "Randomly either Energy +30, Stamina +10, Skill points +10 or Energy +30, Speed -5, Stamina +5, Get Slow Metabolism status",
+            "Energy +10, Stamina +5, Skill points +5",
+            "Speed +10, Dodging Danger hint +2"
+        ],
+        "Taiyaki Party!": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Power +10",
+            "Wit +10"
+        ],
+        "New Year's Resolutions": [
+            "Speed +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "Part-Time Fair!": [
+            "Stamina +10",
+            "Wit +10"
+        ],
+        "Part-Time Practice!": [
+            "Power +10",
+            "Speed +10"
+        ],
+        "Full-Time Gratitude!": [
+            "Guts +10",
+            "Power +10",
+            "Speed +10"
+        ],
+        "Not Even Big Sisters Are Perfect": [
+            "Guts +10",
+            "Power +10"
+        ],
+        "Against the Norm": [
+            "Stamina +10",
+            "Speed +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "106501": {
+        "id": "106501",
+        "name": "Daitaku Helios (Original)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1065_106501.png",
+        "implemented": "2026-11-05",
+        "Officially Vibin'!": [
+            "Power +20",
+            "Guts +20"
+        ],
+        "T-Rain ☆ Endless Fever ☆": [
+            "Stamina +20",
+            "Speed +20"
+        ],
+        "Express Yourself!": [
+            "Guts +10, Skill points +15, (random) Get Fast Learner status",
+            "Power +10, Wit +10, (random) Get Fast Learner status"
+        ],
+        "Party-Loving Ruler of the Mile ☆": [
+            "Speed +30, Productive Plan hint +1, Unyielding Spirit hint +1"
+        ],
+        "Gotta Wait for Friends": [
+            "Speed +10",
+            "Wit +10"
+        ],
+        "Crash the Party, not the Vibes! ♪": [
+            "Stamina +10",
+            "Guts +10"
+        ],
+        "We're Bringin' the Heat!": [
+            "Speed +20, Wit -5",
+            "Speed Eater hint +1"
+        ],
+        "We're Goin' All In ☆": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Stamina +10",
+            "Guts +10"
+        ],
+        "New Year's Resolutions": [
+            "Power +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "All's Well That Ends Well!": [
+            "Stamina +10",
+            "Guts +10"
+        ],
+        "Bring the Party to the Forest, People!": [
+            "Speed +10",
+            "Power +10"
+        ],
+        "We're Literally The Best!": [
+            "Stamina +10",
+            "Power +10",
+            "Guts +10"
+        ],
+        "Mad Myths, My Star Watcher ☆": [
+            "Wit +10",
+            "Guts +10"
+        ],
+        "Teensy ★ Toothache!": [
+            "Power +10",
+            "Speed +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "109901": {
+        "id": "109901",
+        "name": "Hokko Tarumae (Original)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1099_109901.png",
+        "implemented": "2026-10-24",
+        "A Page Out of Tomakomai": [
+            "Power +20",
+            "Wit +20"
+        ],
+        "Priming Prank Reactions!": [
+            "Speed +10, Wit +10",
+            "Guts +10, Skill points +15"
+        ],
+        "Fashion Research": [
+            "Speed +20, (random) Get Charming ○ status",
+            "Stamina +20, (random) Get Charming ○ status"
+        ],
+        "The Days Past and the Days to Come": [
+            "All stats +10, Skill points +20, Forward, March! hint +2"
+        ],
+        "After the Tokyo Daishoten: Thank You, I Mean It": [
+            "All stats +3, Skill points +45, Scenario NPC bond +4, Sunny Sign hint +2"
+        ],
+        "A Legendary Local Idol(?)": [
+            "Stamina +10",
+            "Wit +10"
+        ],
+        "An All-Purpose Condiment!": [
+            "Guts +10",
+            "Speed +10"
+        ],
+        "The Sweet Sound of Home": [
+            "Mood +1, Power +10",
+            "Got the Spirit! hint +1"
+        ],
+        "Tarumae's Tour Rehearsal": [
+            "Stamina +10, Power +10",
+            "Energy +15, Heal a negative status effect",
+            "Highlander hint +2"
+        ],
+        "Dishes of Tomakomai!": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Stamina +10",
+            "Power +10"
+        ],
+        "New Year's Resolutions": [
+            "Speed +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "Hokko Tarumae, Crying Out of Love": [
+            "Stamina +10",
+            "Speed +10"
+        ],
+        "Hokko Tarumae, Racking Her Brains": [
+            "Wit +10",
+            "Power +10"
+        ],
+        "Hokko Tarumae, Off for Reconnaissance(?)": [
+            "Power +10",
+            "Guts +10",
+            "Speed +10"
+        ],
+        "The Secrets to Growth": [
+            "Wit +10",
+            "Guts +10"
+        ],
+        "Unwavering Stance": [
+            "Guts +10",
+            "Speed +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "106702": {
+        "id": "106702",
+        "name": "Satono Diamond (New Year)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1067_106702.png",
+        "implemented": "2026-10-20",
+        "Year-End Cleaning Detail": [
+            "Randomly either Stamina +10, Be Still hint +1 or Stamina +30, Be Still hint +3"
+        ],
+        "Modernizing Traditions": [
+            "Power +20",
+            "Spring Runner ○ hint +2"
+        ],
+        "Bridging the World": [
+            "Power +15, (random) Get Charming ○ status, Heal a negative status effect"
+        ],
+        "Join Those You Admire": [
+            "Speed +10, Stamina +10, Guts +10, Skill points +10, Fall Runner ○ hint +2"
+        ],
+        "The Warmth of My Parents": [
+            "Guts +5"
+        ],
+        "Those Who Support Me": [
+            "Mood +1"
+        ],
+        "Hiccup SOS": [
+            "Stamina +10",
+            "Power +10"
+        ],
+        "The Forbidden Blend": [
+            "Wit +10",
+            "Mood +1, Stamina +5"
+        ],
+        "A Dream Too Big": [
+            "Power +10, Guts +5",
+            "Straightaway Adept hint +1"
+        ],
+        "Follow Those You Admire": [
+            "Guts +15, Deep Breaths hint +1",
+            "Energy +10, Wit +10",
+            "Power +10, Get Practice Perfect ○ status"
+        ],
+        "An Appetite to Reach the Top": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Speed +10",
+            "Power +10"
+        ],
+        "New Year's Resolutions": [
+            "Stamina +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "Back-Alley Adventure": [
+            "Wit +10",
+            "Power +10"
+        ],
+        "Fresh and Tasty!": [
+            "Speed +10",
+            "Stamina +10"
+        ],
+        "Heart-Pounding Thrills": [
+            "Stamina +10",
+            "Guts +10",
+            "Wit +10"
+        ],
+        "Shopfront Showdown": [
+            "Stamina +10",
+            "Guts +10"
+        ],
+        "The Key to Color Coordination": [
+            "Speed +10",
+            "Guts +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "106802": {
+        "id": "106802",
+        "name": "Kitasan Black (New Year)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1068_106802.png",
+        "implemented": "2026-10-20",
+        "Our Differences Bring Us Closer": [
+            "Randomly either Guts +10, Leader's Pride hint +1 or Guts +30, Leader's Pride hint +3"
+        ],
+        "Praise the Clutch Maiden!": [
+            "Medium Straightaways ○ hint +2",
+            "Power +20"
+        ],
+        "The Clutch Captain Is Number One!": [
+            "Energy +15, (random) Get Fast Learner status, Heal a negative status effect"
+        ],
+        "Doing the Step with You!": [
+            "Spring Runner ○ hint +2, Soft Step hint +2"
+        ],
+        "After the Kikuka Sho: Three Cheers for the Triple Crown Festival!": [
+            "All stats +3, Skill points +45, Scenario NPC bond +4, All stats +10, Skill points +10, Mood +1, Keeping the Lead hint +2, Firm Resolve hint +1"
+        ],
+        "After the Arima Kinen: Surpassing One's Hero": [
+            "All stats +3, Skill points +45, Scenario NPC bond +4, Prudent Positioning hint +2"
+        ],
+        "Kitasan and the Witch": [
+            "Stamina +10",
+            "Mood +1, Speed +5"
+        ],
+        "My Dependable Upperclassman!": [
+            "Speed +10",
+            "Energy +10"
+        ],
+        "A Prime Time Cameo": [
+            "Speed +5, Guts +10",
+            "Corner Adept ○ hint +1"
+        ],
+        "Kitasan the Traveling Masseuse!": [
+            "Speed +20",
+            "Energy +10, Guts +10",
+            "Corner Recovery ○ hint +2"
+        ],
+        "Eat up the Festival!": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Guts +10",
+            "Wit +10"
+        ],
+        "New Year's Resolutions": [
+            "Speed +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "Come, One and All!": [
+            "Stamina +10",
+            "Wit +10"
+        ],
+        "I’m Not Afraid of Any Ghosts!": [
+            "Speed +5, Stamina +5",
+            "Guts +10"
+        ],
+        "The Star of the Show, the Heart of the Festival!": [
+            "Wit +10",
+            "Power +10",
+            "Speed +10"
+        ],
+        "Toffee-Tinted Memories": [
+            "Stamina +10",
+            "Guts +5, Wit +5"
+        ],
+        "A Voice Like None Other": [
+            "Wit +10",
+            "Power +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "101602": {
+        "id": "101602",
+        "name": "Narita Brian (BLAZE)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1016_101602.png",
+        "implemented": "2026-10-14",
+        "Mochi-vation": [
+            "Randomly either Stamina +20, Guts +10, Stamina to Spare hint +2 or Stamina +20"
+        ],
+        "Forever by Your Side": [
+            "Speed +20",
+            "Power +20"
+        ],
+        "Not-So-Lone Wolf": [
+            "Energy +15, (random) Get Fast Learner status",
+            "Feature Act hint +2, (random) Get Fast Learner status"
+        ],
+        "Public Appearance": [
+            "Increased difficulty and rewards of future training goals",
+            "Nothing happens"
+        ],
+        "Aspiration": [
+            "Power +10",
+            "Energy -10, Power +20"
+        ],
+        "Transcendence": [
+            "Power +10",
+            "Stamina +5, Guts +5"
+        ],
+        "Ability": [
+            "Speed +15",
+            "Passing Pro hint +1"
+        ],
+        "Starving Warriors": [
+            "Energy +5, Wit +10",
+            "Randomly either Energy -10, Mood +1, Speed +25 or Energy -10, Speed +10",
+            "Randomly either Energy -10, Mood +1, Stamina +25 or Energy -10, Stamina +10",
+            "Randomly either Energy -10, Mood +1, Power +25 or Energy -10, Power +10"
+        ],
+        "Carnivore": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Stamina +10",
+            "Wit +10"
+        ],
+        "New Year's Resolutions": [
+            "Power +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "A Lone Wolf's Diet": [
+            "Speed +5, Power +5",
+            "Stamina +10"
+        ],
+        "Caught by Brian!": [
+            "Stamina +10",
+            "Guts +10"
+        ],
+        "Digging In": [
+            "Speed +10",
+            "Stamina +10",
+            "Guts +10"
+        ],
+        "A Lone Wolf Hunts Alone": [
+            "Stamina +5, Guts +5",
+            "Power +5, Wit +5"
+        ],
+        "Breakthrough": [
+            "Stamina +10",
+            "Wit +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "104701": {
+        "id": "104701",
+        "name": "Zenno Rob Roy (Original)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1047_104701.png",
+        "implemented": "2026-10-07",
+        "Heroes Live Through Their Tales": [
+            "Speed +20",
+            "Guts +20"
+        ],
+        "If Struck by My Blade": [
+            "Power +20",
+            "Wit +20"
+        ],
+        "Hero Qualifications": [
+            "Power +10, Guts +10, (random) Get Practice Perfect ○ status",
+            "Stamina +10, Skill points +15, (random) Get Practice Perfect ○ status"
+        ],
+        "A Curtain Call and a New Beginning": [
+            "All stats +10, Skill points +20, Tail Held High hint +1, Medium Straightaways ○ hint +1, Long Corners ○ hint +1"
+        ],
+        "The Magic Glasses": [
+            "Speed +5, Stamina +5",
+            "Power +10"
+        ],
+        "Experiment at the Library": [
+            "Wit +10",
+            "Energy +5, Mood +1"
+        ],
+        "Teatime for Two": [
+            "Right-Handed ○ hint +1",
+            "Left-Handed ○ hint +1"
+        ],
+        "The Hero and the Overlord": [
+            "Energy +15, Skill points +15",
+            "Wit +15, (random) Get Fast Learner status",
+            "Aspire hint +1"
+        ],
+        "How Many Calories Are in a Page?": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Stamina +10",
+            "Guts +10"
+        ],
+        "New Year's Resolutions": [
+            "Wit +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "She Who Lurks Within Shadows": [
+            "Speed +10",
+            "Wit +10"
+        ],
+        "She Who Guides the Way": [
+            "Power +10",
+            "Stamina +10"
+        ],
+        "She Who Wields Flames of Courage": [
+            "Wit +10",
+            "Speed +10",
+            "Guts +10"
+        ],
+        "This! And This! And That Too!": [
+            "Speed +10",
+            "Power +10"
+        ],
+        "Outside My Comfort Zone": [
+            "Stamina +10",
+            "Wit +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "100802": {
+        "id": "100802",
+        "name": "Vodka (Christmas)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1008_100802.png",
+        "implemented": "2026-09-28",
+        "Too Soon for Vodka": [
+            "Power +20, ※ Will affect the outcome of the 2nd event",
+            "Speed +20, ※ Will affect the outcome of the 2nd event"
+        ],
+        "The Holidays Hit You Fast": [
+            "※ Chose the 1st option in the 1st event, Power +20, Guts +10, Corner Recovery ○ hint +2, or, Power +10, Guts +10, ※ Chose the 2nd option in the 1st event, Speed +20, Wit +10, Late Surger Corners ○ hint +2, or, Speed +10, Wit +10"
+        ],
+        "What Bein' Cool Means": [
+            "Stamina +20, (random) Get Hot Topic status",
+            "Winter Runner ○ hint +2, (random) Get Hot Topic status"
+        ],
+        "The Coolest and Number One": [
+            "Speed +25, Power +25, Stamina +25, Skill points +25, All I've Got hint +2, Slick Surge hint +2, Pedal to the Metal hint +2"
+        ],
+        "After the Yasuda Kinen: Consecutive Celebration": [
+            "All stats +3, Skill points +45, Scenario NPC bond +4, Power +20, Skill points +20, Nimble Navigator hint +1, Get Practice Perfect ○ status"
+        ],
+        "Like a Kid": [
+            "Speed +10",
+            "Power +10"
+        ],
+        "Challenging Fate": [
+            "Stamina +10",
+            "Speed +10"
+        ],
+        "Showdown by the River!": [
+            "Wit +10, Skill points +15",
+            "Shifting Gears hint +1"
+        ],
+        "The Ultimate Choice": [
+            "Randomly either Energy -10, Stamina +5, Guts +5 or Energy +10, Stamina +15, Guts +15",
+            "Energy +5, Mood +1"
+        ],
+        "Awkward Honesty": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Guts +10",
+            "Stamina +10"
+        ],
+        "New Year's Resolutions": [
+            "Speed +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "The Standards of Coolness": [
+            "Wit +10",
+            "Guts +10"
+        ],
+        "Ring Out, Passionate Sound!": [
+            "Speed +10",
+            "Stamina +10"
+        ],
+        "The Way of Cool": [
+            "Power +10",
+            "Speed +10",
+            "Stamina +5, Guts +5"
+        ],
+        "Let's Take a Little Detour": [
+            "Speed +10",
+            "Energy +5, Mood +1"
+        ],
+        "Sugar and Spice": [
+            "Energy +10",
+            "Power +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "100902": {
+        "id": "100902",
+        "name": "Daiwa Scarlet (Christmas)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1009_100902.png",
+        "implemented": "2026-09-28",
+        "Planning the Perfect Party": [
+            "Speed +20, ※ Will affect the outcome of the 2nd event",
+            "Wit +20, ※ Will affect the outcome of the 2nd event"
+        ],
+        "Jingle Bells for Two": [
+            "※ Chose the 1st option in the 1st event, Speed +20, Stamina +10, Corner Recovery ○ hint +2, or, Speed +10, Stamina +10, ※ Chose the 2nd option in the 1st event, Wit +20, Guts +10, Front Runner Corners ○ hint +2, or, Wit +10, Guts +10"
+        ],
+        "The Sun Keeps Rising": [
+            "Winter Runner ○ hint +2, (random) Get Charming ○ status",
+            "Power +10, Skill points +15, (random) Get Charming ○ status"
+        ],
+        "Number One and the Coolest": [
+            "All stats +15, Skill points +50, Unyielding Spirit hint +2, Head-On hint +2, Nimble Navigator hint +2"
+        ],
+        "Her": [
+            "Power +5, Objective 4 will be Japanese Oaks",
+            "Power +5, Objective 4 will be Tokyo Yushun (Japanese Derby)"
+        ],
+        "Recommended Restaurant": [
+            "Speed +5, Power +5",
+            "Guts +5, Mood +1"
+        ],
+        "Advice from an Older Student": [
+            "Speed +10",
+            "Power +10"
+        ],
+        "Enjoying Number One": [
+            "Stamina +10, Skill points +15",
+            "Unyielding Spirit hint +1"
+        ],
+        "Can't Lose Sight of Number One!": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Guts +10",
+            "Speed +10"
+        ],
+        "New Year's Resolutions": [
+            "Wit +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "As a Model Student...": [
+            "Wit +10",
+            "Skill points +30"
+        ],
+        "Just a Little More": [
+            "Skill points +30",
+            "Power +10"
+        ],
+        "Under the Evening Star": [
+            "Skill points +30",
+            "Speed +5, Stamina +5",
+            "Power +10"
+        ],
+        "Rained On": [
+            "Guts +10",
+            "Wit +10"
+        ],
+        "How to Spend a Day Off": [
+            "Energy +10",
+            "Mood +1, Wit +5"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "110001": {
+        "id": "110001",
+        "name": "Wonder Acute (Original)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1100_110001.png",
+        "implemented": "2026-09-24",
+        "One Such Answer": [
+            "Guts +20",
+            "Wit +10, Skill points +15"
+        ],
+        "Slow, Steady, Steadfast": [
+            "Stamina +20",
+            "Guts +20"
+        ],
+        "Built on Experience": [
+            "Speed +20, (random) Get Charming ○ status",
+            "Guts +20, (random) Get Charming ○ status"
+        ],
+        "I'm Still Chasing You": [
+            "Guts +30, Skill points +30"
+        ],
+        "Efficient Meets Easygoing": [
+            "Mood +1, Wit +5",
+            "Stamina +10"
+        ],
+        "Mellow and Comforting": [
+            "Energy +10",
+            "Guts +5, Skill points +15"
+        ],
+        "Adorable Little Fans": [
+            "Energy +5, Speed +10",
+            "Muddy ○ hint +1"
+        ],
+        "Standing My Ground": [
+            "Randomly either 1 random stat +30 or Energy -15, 1 random stat +25",
+            "Randomly either 1 random stat +10 or 1 random stat +5"
+        ],
+        "Table-ette Troubles!": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Wit +10",
+            "Guts +10"
+        ],
+        "New Year's Resolutions": [
+            "Guts +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "A Nostalgic Taste": [
+            "Power +10",
+            "Speed +10"
+        ],
+        "What a Good Li'l Phone!": [
+            "Guts +10",
+            "Wit +10"
+        ],
+        "The Warmth of Shared Food": [
+            "Power +10",
+            "Stamina +10",
+            "Guts +10"
+        ],
+        "Let It Have It!": [
+            "Wit +10",
+            "Power +10"
+        ],
+        "Wonderland Rush": [
+            "Stamina +10",
+            "Speed +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "104901": {
+        "id": "104901",
+        "name": "Nakayama Festa (Original)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1049_104901.png",
+        "implemented": "2026-09-15",
+        "Five-Minute Thrill": [
+            "Speed +10, Power +10",
+            "Wit +20"
+        ],
+        "From Storyland to Reality": [
+            "Guts +20",
+            "Power +20"
+        ],
+        "Rolling the Dice": [
+            "Speed +20, (random) Get Fast Learner status",
+            "Guts +20, (random) Get Fast Learner status"
+        ],
+        "The Gold Beyond the Ship": [
+            "Speed +30, Stamina +30, Skill points +35, Nimble Navigator hint +2, Be Still hint +2"
+        ],
+        "Surefire Victory Plan, Nakayama-Style": [
+            "Guts +10",
+            "Energy +5, Power +5"
+        ],
+        "Peers Beyond the Rail": [
+            "Power +10",
+            "Wit +5, Skill points +15"
+        ],
+        "My Dear Violet": [
+            "Speed +5, Guts +5, Wit +5",
+            "Long Shot ○ hint +1"
+        ],
+        "A Silly Game": [
+            "Randomly either Mood +1, Power +20, Guts +20 or Energy -10, Power +10, Guts +10",
+            "Energy +5, Wit +5"
+        ],
+        "One Serving Only! The Fleeting Dish": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Speed +10",
+            "Power +10"
+        ],
+        "New Year's Resolutions": [
+            "Wit +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "Dangerous Back Alley": [
+            "Wit +10",
+            "Power +10"
+        ],
+        "Shaking Catwalk": [
+            "Power +10",
+            "Stamina +10"
+        ],
+        "The Awakened Risk-Junkie": [
+            "Guts +10",
+            "Power +10",
+            "Stamina +10"
+        ],
+        "Too Young for the Thrill": [
+            "Guts +10",
+            "Speed +10"
+        ],
+        "Seeking Excitement": [
+            "Stamina +10",
+            "Wit +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "102102": {
+        "id": "102102",
+        "name": "Tamamo Cross (Festival)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1021_102102.png",
+        "implemented": "2026-09-07",
+        "A Mighty Mikoshi Procession": [
+            "Energy +20, Wit +20",
+            "Power +10, Skill points +10, Fall Runner ○ hint +2"
+        ],
+        "Mystery on the Mountain": [
+            "Speed +15",
+            "Straight Descent hint +2"
+        ],
+        "The Quick-Witted Pretty Priest": [
+            "Randomly either Stamina +10, Power +10, Guts +10, (random) Get Hot Topic status or Stamina +10, Power +10, (random) Get Hot Topic status or Stamina +5, Power +5, (random) Get Hot Topic status"
+        ],
+        "A Special Souvenir": [
+            "Speed +25, Guts +15, Tail Held High hint +2"
+        ],
+        "Trembling": [
+            "1 random stat +5"
+        ],
+        "Victory": [
+            "Standard race rewards, Energy -5",
+            "Standard race rewards, Energy -5"
+        ],
+        "Paralyzed": [
+            "Standard race rewards, Energy -10",
+            "Standard race rewards, Energy -10"
+        ],
+        "Real Naniwa Spirit!": [
+            "Speed +5, Power +5",
+            "Stamina +10"
+        ],
+        "Take a Guess!": [
+            "Power +10",
+            "Stamina +10"
+        ],
+        "How to Be an Adult": [
+            "Speed +5, Power +10",
+            "Hanshin Racecourse ○ hint +1"
+        ],
+        "The Lure of Grilled Squid": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Power +10",
+            "Wit +10"
+        ],
+        "New Year's Resolutions": [
+            "Stamina +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "Leave it to Tama!": [
+            "Power +10",
+            "Stamina +10"
+        ],
+        "Fun Times at the Farm!": [
+            "Energy +10",
+            "Stamina +10"
+        ],
+        "Be There for Each Other": [
+            "Guts +10",
+            "Wit +10",
+            "Speed +10"
+        ],
+        "Visit from a Vixen": [
+            "Speed +10",
+            "Guts +10"
+        ],
+        "A Sticky, Scary Situation": [
+            "Wit +10",
+            "Power +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "103402": {
+        "id": "103402",
+        "name": "Inari One (Festival)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1034_103402.png",
+        "implemented": "2026-09-07",
+        "Old Tales, Edo Style!": [
+            "Energy +20, Power +20",
+            "Speed +10, Stamina +10, Fall Runner ○ hint +2"
+        ],
+        "Sweat It Off at the Bathhouse!": [
+            "After-School Stroll hint +2, (random) Get Practice Perfect ○ status",
+            "Mood +1, Speed +10, (random) Get Practice Perfect ○ status"
+        ],
+        "Inari—God of Class!": [
+            "Randomly either Stamina +10, Power +20 or Stamina +5, Power +15 or Power +10"
+        ],
+        "Come See the Never-Ending Festival!": [
+            "Power +15, Guts +15, Skill points +15, Eager hint +1"
+        ],
+        "Behold the Thunder, Wind, and Light": [
+            "Speed +20, Power +20, Skill points +20, All I've Got hint +1, Fighting Spirit hint +1"
+        ],
+        "Pride of an Edo Girl": [
+            "Energy -10, Power +20",
+            "Speed +10"
+        ],
+        "Settlin' with Style": [
+            "Stamina +10",
+            "Mood +1, Speed +5"
+        ],
+        "Lying's Not My Style!": [
+            "Ramp Up hint +1",
+            "Forward, March! hint +1"
+        ],
+        "A Rush of Good Karma": [
+            "Randomly either Energy +30, Speed +10, Skill points +10 or Energy +30, Speed -10, Power +5, Skill points +10, Get Slow Metabolism status",
+            "Energy +10, Speed +5, Skill points +5",
+            "Energy -10, Guts +20, Tail Held High hint +2"
+        ],
+        "Irresistible Fried Tofu": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Guts +10",
+            "Power +10"
+        ],
+        "New Year's Resolutions": [
+            "Power +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "With Class in Your Heart": [
+            "Guts +10",
+            "Stamina +10"
+        ],
+        "Helpers Exit with Style": [
+            "Speed +10",
+            "Stamina +10"
+        ],
+        "A Good Partner": [
+            "Guts +10",
+            "Power +10",
+            "Stamina +10"
+        ],
+        "I Don't Mind Takin' Care of Others": [
+            "Speed +10",
+            "Power +10"
+        ],
+        "Waitin' in Line Isn't So Bad": [
+            "Power +10",
+            "Wit +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
+    "107801": {
+        "id": "107801",
+        "name": "Yamanin Zephyr (Original)",
+        "rarity": "SSR",
+        "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1078_107801.png",
+        "implemented": "2026-09-01",
+        "More than a Gentle Breeze": [
+            "Guts +20",
+            "Power +20"
+        ],
+        "Chasing the Ruby Wind": [
+            "Wit +20",
+            "Speed +20"
+        ],
+        "That's Nature": [
+            "Wit +20, (random) Get Charming ○ status",
+            "Guts +20, (random) Get Charming ○ status"
+        ],
+        "Innocent Breeze Alert": [
+            "Speed +5, Power +5",
+            "Guts +10"
+        ],
+        "Blossoming Winds": [
+            "Speed +10",
+            "Power +10"
+        ],
+        "The Secret of the Whirling Vortex": [
+            "Speed +10, Guts +5",
+            "Unyielding Spirit hint +1"
+        ],
+        "The Morning Breeze Beckons": [
+            "Energy +10, Skill points +5",
+            "Randomly either (~90%), Energy +30, Skill points +10, or (~10%), Energy +30, Skill points +10, Speed -5, Power +5, Get Slow Metabolism status"
+        ],
+        "Dance Lesson": [
+            "Stamina +10",
+            "Wit +10"
+        ],
+        "New Year's Resolutions": [
+            "Speed +25",
+            "Energy +20",
+            "Skill points +20"
+        ],
+        "A Gentle Gust": [
+            "Speed +10",
+            "Power +10"
+        ],
+        "A Breath of Fresh Air": [
+            "Stamina +10",
+            "Wit +10"
+        ],
+        "Wind in the Woods": [
+            "Guts +10",
+            "Wit +10",
+            "Power +10"
+        ],
+        "More Fantastical than Fiction": [
+            "Speed +10",
+            "Guts +10"
+        ],
+        "Playing in the Wind": [
+            "Power +10",
+            "Wit +10"
+        ],
+        "Bonus at start": [
+            "Skill points +120"
+        ],
+        "At Summer Camp (Year 2)": [
+            "Power +10",
+            "Guts +10"
+        ],
+        "Fan Letter": [
+            "Mood +1, Skill points +30, (random) Heal Slacker"
+        ],
+        "New Year's Shrine Visit": [
+            "Energy +30",
+            "All stats +8",
+            "Skill points +35"
+        ]
+    },
     "108701": {
         "id": "108701",
         "name": "Aston Machan (Original)",

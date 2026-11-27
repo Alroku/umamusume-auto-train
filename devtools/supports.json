@@ -1,4 +1,618 @@
 {
+    "30131": {
+        "id": "30131",
+        "name": "Marvelous Sunday (SSR) (SPD)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30131.png",
+        "rarity": "SSR",
+        "type": "SPD",
+        "implemented": "2026-11-09",
+        "A Marvelous Cultural Exchange": [
+            "Mood +1, Skill points +10, Marvelous Sunday bond +5"
+        ],
+        "Marvelously Limitless Energy! ☆": [
+            "Skill points +30, Straightaway Recovery hint +1, Marvelous Sunday bond +5",
+            "Mood +1, Energy +15, Heal a negative status effect, Marvelous Sunday bond +5",
+            "All stats +7, Get Practice Perfect ○ status, Marvelous Sunday bond +5"
+        ],
+        "Out of Marvelousness": [
+            "Randomly either Speed +10, Stamina +10, Power +10, Indomitable hint +3, Marvelous Sunday bond +5 or Speed +5, Stamina +5, Power +5, Indomitable hint +1, Marvelous Sunday bond +5"
+        ],
+        "Marvelous, No Question ☆": [
+            "Energy +10, Speed +5, Marvelous Sunday bond +5",
+            "Mood +1, Speed +5, Marvelous Sunday bond +5"
+        ],
+        "How To Be More Marvelous ☆": [
+            "Energy +10, Mood +1, Marvelous Sunday bond +5",
+            "Hanshin Racecourse ○ hint +1, Marvelous Sunday bond +5"
+        ]
+    },
+    "30132": {
+        "id": "30132",
+        "name": "Biko Pegasus (SSR) (POW)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30132.png",
+        "rarity": "SSR",
+        "type": "POW",
+        "implemented": "2026-11-09",
+        "Our Everlasting Bond! Becoming Heroes with Bono!": [
+            "Speed +10, Power +10, Frenzied Late Surgers hint +1, Biko Pegasus bond +5",
+            "Maximum Energy +4, Biko Pegasus bond +10"
+        ],
+        "A Recipe for Communication": [
+            "Maximum Energy +4, Skill points +10, Slick Surge hint +1, Biko Pegasus bond +5"
+        ],
+        "Nature Transforms Into... Princess Fighter?!": [
+            "Speed +7, Power +7, Guts +7, Sharp Arc hint +2, Biko Pegasus bond +5"
+        ],
+        "A Hero's Woes": [
+            "Energy +15, Biko Pegasus bond +5",
+            "Energy +5, Power +5, Biko Pegasus bond +5"
+        ],
+        "Preparing My Special Move!": [
+            "Sprint Straightaways ○ hint +1, Biko Pegasus bond +5",
+            "Energy +30, Biko Pegasus bond +5"
+        ]
+    },
+    "30133": {
+        "id": "30133",
+        "name": "Hishi Akebono (SSR) (WIT)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30133.png",
+        "rarity": "SSR",
+        "type": "WIT",
+        "implemented": "2026-11-09",
+        "Bono's Eatery: Everything's On the Menu!": [
+            "Power +5, Wit +10, Hishi Akebono bond +5"
+        ],
+        "Bono's Eatery: A Place to Relax": [
+            "Sunny Days ○ hint +2, Hishi Akebono bond +5",
+            "Energy +10, Wit +5, Hishi Akebono bond +5"
+        ],
+        "Bono's Eatery: Always with You": [
+            "Power +5, Wit +5, Skill points +10, Plan X hint +1, Hishi Akebono bond +5"
+        ],
+        "Eat Up ♪": [
+            "Energy +10, Hishi Akebono bond +5",
+            "Energy -5, Power +15, Hishi Akebono bond +5"
+        ],
+        "Leave It to Me ♪": [
+            "Stamina +10, Hishi Akebono bond +5",
+            "Energy -15, Sprinting Gear hint +2, Hishi Akebono bond +5"
+        ]
+    },
+    "10087": {
+        "id": "10087",
+        "name": "Aston Machan (R) (SPD)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_10087.png",
+        "rarity": "R",
+        "type": "SPD",
+        "implemented": "2026-11-05",
+        "At Your Side, Always Watching You": [
+            "Energy +15, Aston Machan bond +5",
+            "Energy -5, Speed +20, Aston Machan bond +5"
+        ],
+        "In Your Photos, Always Watching You": [
+            "Skill points +30, Aston Machan bond +5",
+            "Light as a Feather hint +2, Aston Machan bond +5"
+        ]
+    },
+    "20055": {
+        "id": "20055",
+        "name": "Aston Machan (SR) (SPD)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_20055.png",
+        "rarity": "SR",
+        "type": "SPD",
+        "implemented": "2026-11-05",
+        "I'll See You Off to the Sea": [
+            "Energy +10, Mood +1, Meticulous Measures hint +1, Aston Machan bond +10",
+            "Speed +10, Countermeasure hint +1, Aston Machan bond +10",
+            "Skill points +20, Maverick ○ hint +3, Aston Machan bond +5"
+        ],
+        "I'll Fight a Losing Battle": [
+            "Energy +10, Intimidate hint +3, Aston Machan bond +10",
+            "Speed +7, Power +7, Mad Dash hint +3, Aston Machan bond +5"
+        ],
+        "At Your Side, Always Watching You": [
+            "Energy +15, Aston Machan bond +5",
+            "Energy -5, Speed +20, Aston Machan bond +5"
+        ],
+        "In Your Photos, Always Watching You": [
+            "Skill points +30, Aston Machan bond +5",
+            "Light as a Feather hint +2, Aston Machan bond +5"
+        ]
+    },
+    "30130": {
+        "id": "30130",
+        "name": "K.S.Miracle (SSR) (GUTS)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30130.png",
+        "rarity": "SSR",
+        "type": "GUTS",
+        "implemented": "2026-11-05",
+        "What I Can Do": [
+            "Speed +10, Guts +10, K.S.Miracle bond +5"
+        ],
+        "What I Can Try": [
+            "Energy +15, Skill points +15, K.S.Miracle bond +5",
+            "Speed +7, Power +7, Guts +7, Corner Acceleration ○ hint +1, K.S.Miracle bond +5"
+        ],
+        "What I Want to Do": [
+            "Speed +7, Power +7, Guts +7, Neck and Neck hint +2, K.S.Miracle bond +5"
+        ],
+        "Spreading Kindness": [
+            "Speed +5, Power +5, Guts +5, K.S.Miracle bond +5",
+            "Mood +2, K.S.Miracle bond +5"
+        ],
+        "Come Rain or River": [
+            "Wit +20, K.S.Miracle bond +5",
+            "Light as a Feather hint +1, K.S.Miracle bond +5"
+        ]
+    },
+    "30127": {
+        "id": "30127",
+        "name": "Special Week (SSR) (STA)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30127.png",
+        "rarity": "SSR",
+        "type": "STA",
+        "implemented": "2026-10-20",
+        "Engrossed in Enjoyment": [
+            "Energy +15, Mood +1, Special Week bond +5"
+        ],
+        "Sharing in Sincerity": [
+            "Speed +7, Stamina +7, Guts +7, Free-Spirited hint +1, Special Week bond +5",
+            "Energy +25, Special Week bond +5"
+        ],
+        "Driven in Desire": [
+            "Randomly either Speed +4, Stamina +10, Guts +4, No Stopping Me! hint +1, Special Week bond +5 or Speed +8, Stamina +15, Guts +8, No Stopping Me! hint +3, Special Week bond +5"
+        ],
+        "Watch Where You're Going!": [
+            "Extra Tank hint +1, Special Week bond +5",
+            "Guts +15, Special Week bond +5"
+        ],
+        "So Many Options!": [
+            "Energy +10, Mood +1, Special Week bond +5",
+            "Energy -10, Stamina +15, Skill points +15, Special Week bond +5"
+        ]
+    },
+    "30128": {
+        "id": "30128",
+        "name": "Sweep Tosho (SSR) (WIT)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30128.png",
+        "rarity": "SSR",
+        "type": "WIT",
+        "implemented": "2026-10-20",
+        "Past: A Kimono Worn Long Ago": [
+            "Randomly either Wit +10, Intense Gaze hint +1, Sweep Tosho bond +5 or Wit +15, Intense Gaze hint +3, Restraint hint +1, Sweep Tosho bond +10",
+            "Energy +15, Sweep Tosho bond +5"
+        ],
+        "Present: Tying the Obi": [
+            "Skill points +25, Sweep Tosho bond +5"
+        ],
+        "Future: Taut Sandal Straps": [
+            "Randomly either Power +7, Wit +7, Razor-Sharp Steps hint +1, Sweep Tosho bond +5 or Power +15, Wit +15, Razor-Sharp Steps hint +3, Sweep Tosho bond +5"
+        ],
+        "Miracle ☆ Escape!": [
+            "Energy +10, Speed +5, Sweep Tosho bond +5",
+            "Energy -10, Speed +20, Sweep Tosho bond +5"
+        ],
+        "Wonderful ☆ Mistake!": [
+            "Randomly either Energy -15, Skill points +40 or Energy -20, Skill points +40, Sweep Tosho bond +5",
+            "Get Charming ○ status, Sweep Tosho bond +5"
+        ]
+    },
+    "30129": {
+        "id": "30129",
+        "name": "Grass Wonder (SSR) (POW)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30129.png",
+        "rarity": "SSR",
+        "type": "POW",
+        "implemented": "2026-10-20",
+        "Woe of a Guiding Hand": [
+            "Power +10, Pressure hint +1, Grass Wonder bond +5"
+        ],
+        "Sizing Up to the Past": [
+            "Energy +15, Grass Wonder bond +5",
+            "Power +15, Grass Wonder bond +5"
+        ],
+        "A Rivalry Renewed": [
+            "Stamina +5, Power +10, Cooldown hint +1, Grass Wonder bond +5"
+        ],
+        "Library Vexation": [
+            "Wit +10, Grass Wonder bond +5",
+            "Guts +5, Wit +5, Grass Wonder bond +5"
+        ],
+        "A Friendly Daytime Discussion": [
+            "Frenzied Pace Chasers hint +1, Grass Wonder bond +5",
+            "Target in Sight ○ hint +1, Grass Wonder bond +5"
+        ]
+    },
+    "10086": {
+        "id": "10086",
+        "name": "Yamanin Zephyr (R) (GUTS)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_10086.png",
+        "rarity": "R",
+        "type": "GUTS",
+        "implemented": "2026-10-14",
+        "Free and Unconstrained": [
+            "Speed +10, Guts +5, Yamanin Zephyr bond +5",
+            "Maximum Energy +4, Yamanin Zephyr bond +5"
+        ],
+        "A Gale that Blows Endlessly": [
+            "Speed +3, Power +3, Guts +3, Yamanin Zephyr bond +5",
+            "Aspire hint +1, Yamanin Zephyr bond +5"
+        ]
+    },
+    "20054": {
+        "id": "20054",
+        "name": "TM Opera O (SR) (STA)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_20054.png",
+        "rarity": "SR",
+        "type": "STA",
+        "implemented": "2026-10-14",
+        "The Ever-Prepared T.M. Opera O": [
+            "Stamina +10, Skill points +10, TM Opera O bond +5"
+        ],
+        "Everyone's T.M. Opera O": [
+            "Mood +1, TM Opera O bond +15",
+            "Stamina +15, Preferred Position hint +1, TM Opera O bond +5"
+        ],
+        "Etude to Victory": [
+            "Speed +5, Skill points +30, Mood -1, TM Opera O bond +5",
+            "Power +5, Skill points +15, TM Opera O bond +5"
+        ],
+        "Beyond Our Limited Time": [
+            "Energy +10, Skill points +15, TM Opera O bond +5",
+            "Non-Standard Distance ○ hint +1, TM Opera O bond +5"
+        ]
+    },
+    "30126": {
+        "id": "30126",
+        "name": "Yamanin Zephyr (SSR) (GUTS)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30126.png",
+        "rarity": "SSR",
+        "type": "GUTS",
+        "implemented": "2026-10-14",
+        "Where the Wind Calls": [
+            "Randomly either Guts +10, Yamanin Zephyr bond +5 or Speed +5, Guts +15, Yamanin Zephyr bond +10"
+        ],
+        "An Evocative Flavor": [
+            "Energy +20, Yamanin Zephyr bond +5",
+            "Speed +5, Guts +5, Slipstream hint +1, Yamanin Zephyr bond +5"
+        ],
+        "The Dream I Saw": [
+            "Randomly either Speed +3, Power +3, Guts +10, Ambitious Breeze hint +1, Yamanin Zephyr bond +5 or Speed +7, Power +7, Guts +15, Ambitious Breeze hint +3, Yamanin Zephyr bond +5"
+        ],
+        "Free and Unconstrained": [
+            "Speed +10, Guts +5, Yamanin Zephyr bond +5",
+            "Maximum Energy +4, Yamanin Zephyr bond +5"
+        ],
+        "A Gale that Blows Endlessly": [
+            "Speed +3, Power +3, Guts +3, Yamanin Zephyr bond +5",
+            "Aspire hint +1, Yamanin Zephyr bond +5"
+        ]
+    },
+    "10085": {
+        "id": "10085",
+        "name": "Sakura Laurel (R) (STA)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_10085.png",
+        "rarity": "R",
+        "type": "STA",
+        "implemented": "2026-09-28",
+        "Stay Positive at All Times!": [
+            "Stamina +15, Sakura Laurel bond +5",
+            "Mood +2, Sakura Laurel bond +5"
+        ],
+        "Stay Positive in All Situations!": [
+            "Energy +10, Sakura Laurel bond +5",
+            "Subdued Pace Chasers hint +1, Sakura Laurel bond +5"
+        ]
+    },
+    "30123": {
+        "id": "30123",
+        "name": "Narita Brian (SSR) (POW)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30123.png",
+        "rarity": "SSR",
+        "type": "POW",
+        "implemented": "2026-09-28",
+        "The Blazing Chaos of the Morning Star": [
+            "Stamina +10, Power +10, Narita Brian bond +5",
+            "Energy +15, Mood +1, Narita Brian bond +5"
+        ],
+        "A Yet Unnoticed Light": [
+            "Stamina +10, Power +10, My True Strength hint +1, Narita Brian bond +5"
+        ],
+        "Clumsy Pair": [
+            "Randomly either Stamina +15, Power +15, Hot Pursuit hint +3, Narita Brian bond +5 or Stamina +7, Power +7, Hot Pursuit hint +1, Narita Brian bond +5"
+        ],
+        "Student Council Member!": [
+            "Mood +1, Speed +5, Narita Brian bond +5",
+            "Maximum Energy +4, Narita Brian bond +5"
+        ],
+        "Lone Wolf": [
+            "Speed +3, Stamina +3, Power +3, Narita Brian bond +5",
+            "Lone Wolf hint +1, Narita Brian bond +5"
+        ]
+    },
+    "30124": {
+        "id": "30124",
+        "name": "Air Groove (SSR) (WIT)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30124.png",
+        "rarity": "SSR",
+        "type": "WIT",
+        "implemented": "2026-09-28",
+        "Great, Another Headache": [
+            "Randomly either Speed +7, Wit +7, Air Groove bond +5 or Speed +10, Wit +10, Air Groove bond +10"
+        ],
+        "A Use for the Blaze": [
+            "Skill points +20, Studious hint +1, Pace Strategy hint +1, Air Groove bond +5",
+            "Energy +20, Wit +10, Air Groove bond +5"
+        ],
+        "Twinkles of One Wintry Eve": [
+            "Speed +10, Wit +10, Fast & Furious hint +2, Air Groove bond +5"
+        ],
+        "Strict but Gracious": [
+            "Go with the Flow hint +1, Air Groove bond +5",
+            "Energy +10, Wit +10, Air Groove bond +5"
+        ],
+        "Agile but Strong": [
+            "Power +15, Air Groove bond +5",
+            "Speed +10, Stamina +5, Air Groove bond +5"
+        ]
+    },
+    "30125": {
+        "id": "30125",
+        "name": "Sakura Laurel (SSR) (STA)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30125.png",
+        "rarity": "SSR",
+        "type": "STA",
+        "implemented": "2026-09-28",
+        "Marvelously Grown-Up": [
+            "Stamina +5, Guts +5, Sakura Laurel bond +5"
+        ],
+        "The Secret to Staying Positive": [
+            "Stamina +10, Guts +5, Sakura Laurel bond +5",
+            "Be Still hint +2, Sakura Laurel bond +5"
+        ],
+        "Guess We're Trapped": [
+            "Stamina +10, Dauntless hint +1, Sakura Laurel bond +5"
+        ],
+        "Stay Positive at All Times!": [
+            "Stamina +15, Sakura Laurel bond +5",
+            "Mood +2, Sakura Laurel bond +5"
+        ],
+        "Stay Positive in All Situations!": [
+            "Energy +10, Sakura Laurel bond +5",
+            "Subdued Pace Chasers hint +1, Sakura Laurel bond +5"
+        ]
+    },
+    "20053": {
+        "id": "20053",
+        "name": "Narita Top Road (SR) (POW)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_20053.png",
+        "rarity": "SR",
+        "type": "POW",
+        "implemented": "2026-09-24",
+        "Don't Go Overboard!": [
+            "Energy -5, Stamina +10, Power +10, Inner Post Proficiency ○ hint +1, Narita Top Road bond +5",
+            "Energy +10, Skill points +15, Narita Top Road bond +5"
+        ],
+        "Going Overboard for You!": [
+            "Stamina +10, Power +10, Skill points +15, Narita Top Road bond +5"
+        ],
+        "A Thorough Inspection": [
+            "Energy +20, Narita Top Road bond +5",
+            "Energy -10, Speed +25, Narita Top Road bond +5"
+        ],
+        "A Diligent Effort": [
+            "Stamina +10, Narita Top Road bond +5",
+            "Up-Tempo hint +1, Narita Top Road bond +5"
+        ]
+    },
+    "30122": {
+        "id": "30122",
+        "name": "Eishin Flash (SSR) (SPD)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30122.png",
+        "rarity": "SSR",
+        "type": "SPD",
+        "implemented": "2026-09-24",
+        "One Should Give Gals Their Care": [
+            "Maximum Energy +4, Energy +10, Skill points +10, Eishin Flash bond +5"
+        ],
+        "One Should Show Umadols Their Utmost": [
+            "Speed +15, Wit +10, Position Pilfer hint +1, Eishin Flash bond +5",
+            "Randomly either Energy +30, Power +10, Eishin Flash bond +5 or Energy +10, Power +5, Eishin Flash bond +5"
+        ],
+        "One Should Share Friends' Hometown Love": [
+            "Randomly either Energy +10, Speed +5, Skill points +5, Sharp Streak hint +1, Eishin Flash bond +5 or Energy +20, Speed +10, Skill points +10, Sharp Streak hint +3, Eishin Flash bond +5"
+        ],
+        "Unforeseen Lunch": [
+            "Energy +15, Eishin Flash bond +5",
+            "Speed +5, Guts +5, Eishin Flash bond +5"
+        ],
+        "Responding to the Unforeseen": [
+            "Guts +10, Eishin Flash bond +5",
+            "Target in Sight ○ hint +1, Eishin Flash bond +5"
+        ]
+    },
+    "30119": {
+        "id": "30119",
+        "name": "Mejiro Ardan (SSR) (SPD)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30119.png",
+        "rarity": "SSR",
+        "type": "SPD",
+        "implemented": "2026-09-07",
+        "Let's Use Our Imaginations": [
+            "Energy +15",
+            "Speed +15"
+        ],
+        "Let's Read a Story": [
+            "Speed +10, Skill points +5, Mejiro Ardan bond +5"
+        ],
+        "Let's Learn Through Immersion": [
+            "Speed +10, Race Planner hint +1, Mejiro Ardan bond +5"
+        ],
+        "The Glass Girl Wants to Study": [
+            "Speed +10, Mejiro Ardan bond +5",
+            "Energy +10, Wit +5, Mejiro Ardan bond +5"
+        ],
+        "The Glass Girl Wants to Play": [
+            "Speed +10, Wit +10, Mejiro Ardan bond +5",
+            "Hesitant Pace Chasers hint +1, Mejiro Ardan bond +5"
+        ]
+    },
+    "30120": {
+        "id": "30120",
+        "name": "Yaeno Muteki (SSR) (GUTS)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30120.png",
+        "rarity": "SSR",
+        "type": "GUTS",
+        "implemented": "2026-09-07",
+        "First, Know Thyself": [
+            "Randomly either Speed +10, Power +10, Guts +10, Hydrate hint +1, Yaeno Muteki bond +5 or Speed +5, Power +5, Guts +5, Yaeno Muteki bond +5"
+        ],
+        "Second, Know Thy Duty": [
+            "Randomly either Skill points +40, Left-Handed ○ hint +3, Yaeno Muteki bond +5 or Skill points +15, Left-Handed ○ hint +1, Yaeno Muteki bond +5"
+        ],
+        "Third, Show Thy Spirit": [
+            "Randomly either Speed +7, Power +7, Guts +7, Skill points +15, Killer Tunes hint +3 or Speed +7, Skill points +15, Killer Tunes hint +2 or Skill points +15, Killer Tunes hint +1"
+        ],
+        "Firm and Plain, Yet Close to Virtue": [
+            "Speed +10, Yaeno Muteki bond +5",
+            "Power +5, Mood +1, Yaeno Muteki bond +5"
+        ],
+        "The Will to Protect!": [
+            "Stamina +10, Power +10, Yaeno Muteki bond +5",
+            "Medium Corners ○ hint +1, Yaeno Muteki bond +5"
+        ]
+    },
+    "30146": {
+        "id": "30146",
+        "name": "Oguri Cap (SSR) (WIT)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30146.png",
+        "rarity": "SSR",
+        "type": "WIT",
+        "implemented": "2026-09-07",
+        "Fostering Gratitude": [
+            "Skill points +30, Oguri Cap bond +5"
+        ],
+        "Creating Smiles": [
+            "Randomly either Energy +30, Speed +10, Triple 7s hint +1, Oguri Cap bond +5 or Energy +10, Oguri Cap bond +5",
+            "Speed +7, Wit +7, Skill points +20, Oguri Cap bond +5"
+        ],
+        "Sharing Happiness": [
+            "Randomly either Speed +10, Wit +10, Skill points +20, Solid Strike hint +3, Oguri Cap bond +5 or Speed +7, Wit +7, Skill points +15, Solid Strike hint +1, Oguri Cap bond +5"
+        ],
+        "How Should I Respond?": [
+            "Energy +5, Power +5, Oguri Cap bond +5",
+            "Energy -10, Guts +15, Oguri Cap bond +5"
+        ],
+        "Conquering the Crowds": [
+            "Power +5, Skill points +15, Oguri Cap bond +5",
+            "Nakayama Racecourse ○ hint +1, Oguri Cap bond +5"
+        ]
+    },
+    "10082": {
+        "id": "10082",
+        "name": "Symboli Kris S (R) (STA)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_10082.png",
+        "rarity": "R",
+        "type": "STA",
+        "implemented": "2026-09-01",
+        "A Professional's Feelings": [
+            "Guts +25, Symboli Kris S bond +5",
+            "Energy +15, Symboli Kris S bond +5"
+        ],
+        "A Professional's Creed": [
+            "Stamina +15, Symboli Kris S bond +5",
+            "Cloudy Days ○ hint +1, Symboli Kris S bond +5"
+        ]
+    },
+    "20052": {
+        "id": "20052",
+        "name": "Tsurumaru Tsuyoshi (SR) (GUTS)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_20052.png",
+        "rarity": "SR",
+        "type": "GUTS",
+        "implemented": "2026-09-01",
+        "An Optimistic Outlook!": [
+            "Energy -5, Speed +7, Guts +7, Skill points +7, Tsurumaru Tsuyoshi bond +5"
+        ],
+        "A Strength That's All My Own!": [
+            "Energy -5, Speed +10, Power +10, Guts +10, Late Surger Straightaways ○ hint +1, Tsurumaru Tsuyoshi bond +5"
+        ],
+        "Preparing to the MAX!": [
+            "Energy +10, Mood +1, Tsurumaru Tsuyoshi bond +5",
+            "Speed +15, Tsurumaru Tsuyoshi bond +5"
+        ],
+        "Helping Out to the MAX!": [
+            "Fighter hint +1, Tsurumaru Tsuyoshi bond +5",
+            "Guts +15, Tsurumaru Tsuyoshi bond +5"
+        ]
+    },
+    "30118": {
+        "id": "30118",
+        "name": "Symboli Kris S (SSR) (STA)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30118.png",
+        "rarity": "SSR",
+        "type": "STA",
+        "implemented": "2026-09-01",
+        "A Day off with Kris S": [
+            "Maximum Energy +4, Mood +1, Symboli Kris S bond +5",
+            "Stamina +7, Power +7, Guts +7, Symboli Kris S bond +5"
+        ],
+        "Proud and Polar Opposites": [
+            "Energy +15, Guts +10, Competitive Spirit ○ hint +2, Symboli Kris S bond +5"
+        ],
+        "Kris S the Coachinator": [
+            "Stamina +15, Guts +15, Skill points +10, Claw Forward hint +1, Symboli Kris S bond +5"
+        ],
+        "A Professional's Feelings": [
+            "Guts +25, Symboli Kris S bond +5",
+            "Energy +15, Symboli Kris S bond +5"
+        ],
+        "A Professional's Creed": [
+            "Stamina +15, Symboli Kris S bond +5",
+            "Cloudy Days ○ hint +1, Symboli Kris S bond +5"
+        ]
+    },
+    "10084": {
+        "id": "10084",
+        "name": "Tanino Gimlet (R) (POW)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_10084.png",
+        "rarity": "R",
+        "type": "POW",
+        "implemented": "2026-08-26",
+        "The Euphoria of Destruction!": [
+            "Energy +15, Tanino Gimlet bond +5",
+            "Skill points +30, Tanino Gimlet bond +5"
+        ],
+        "An Electrifying Present!": [
+            "Power +10, Skill points +5, Tanino Gimlet bond +5",
+            "End Closer Savvy ○ hint +1, Tanino Gimlet bond +5"
+        ]
+    },
+    "30145": {
+        "id": "30145",
+        "name": "Tanino Gimlet (SSR) (POW)",
+        "image_url": "https://gametora.com/images/umamusume/supports/support_card_s_30145.png",
+        "rarity": "SSR",
+        "type": "POW",
+        "implemented": "2026-08-26",
+        "As the Great Artists of Yore...": [
+            "Randomly either Power +15, Skill points +15, Tanino Gimlet bond +5 or Skill points +10, Tanino Gimlet bond +5"
+        ],
+        "As the Criminal from the North...": [
+            "Randomly either Stamina +15, Power +15, Tanino Gimlet bond +5 or Power +10, Tanino Gimlet bond +5"
+        ],
+        "As Bacchus, God of Wine...": [
+            "Stamina +10, Power +10, Sturm und Drang hint +1, Tanino Gimlet bond +5"
+        ],
+        "The Euphoria of Destruction!": [
+            "Energy +15, Tanino Gimlet bond +5",
+            "Skill points +30, Tanino Gimlet bond +5"
+        ],
+        "An Electrifying Present!": [
+            "Power +10, Skill points +5, Tanino Gimlet bond +5",
+            "End Closer Savvy ○ hint +1, Tanino Gimlet bond +5"
+        ]
+    },
     "30115": {
         "id": "30115",
         "name": "Mejiro Palmer (SSR) (STA)",
