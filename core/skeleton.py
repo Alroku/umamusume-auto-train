@@ -11,6 +11,7 @@ from PIL import ImageGrab
 from core.actions import Action
 import utils.constants as constants
 from scenarios.unity import unity_cup_function
+import scenarios.grandlive as grandlive
 from core.events import select_event
 from core.claw_machine import play_claw_machine
 from core.skill import buy_skill, init_skill_py
@@ -206,6 +207,10 @@ def career_lobby(dry_run_turn=False):
       device_action.flush_screenshot_cache()
       debug(f"Bot version: {VERSION}")
 
+      if constants.SCENARIO_NAME == "grandlive" and grandlive.handle_live_day():
+        non_match_count = 0
+        continue
+
       action = Action()
       state_obj = collect_main_state()
 
@@ -216,6 +221,13 @@ def career_lobby(dry_run_turn=False):
       on_progress(state_obj)
 
       check_configured_bot_stop(state_obj)
+
+      # Grand Live lessons don't use up the turn, buy them before deciding what to do.
+      if constants.SCENARIO_NAME == "grandlive" and state_obj["turn"] != "Race Day":
+        if grandlive.do_lessons(state_obj.get("energy_level")):
+          state_obj = collect_main_state()
+          if not validate_turn(state_obj):
+            continue
 
       action["scroll_to_top_wanted"] = False
       if state_obj["turn"] == "Race Day":
