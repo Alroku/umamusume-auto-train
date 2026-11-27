@@ -1,0 +1,4694 @@
+{
+  "generated": "2026-11-27",
+  "presets": [
+    {
+      "id": "103301",
+      "name": "Admire Vega (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1033_103301.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "end",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "C",
+        "front": "G",
+        "pace": "G",
+        "late": "B",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Japan Cup"
+      ],
+      "extra_g1s": [
+        "Osaka Hai"
+      ]
+    },
+    {
+      "id": "101902",
+      "name": "Agnes Digital (Halloween)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1019_101902.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "A",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "G",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "B"
+      },
+      "stat_bonus": {
+        "spd": 7,
+        "sta": 7,
+        "pwr": 8,
+        "guts": 8,
+        "wit": 0
+      },
+      "objective_races": [
+        "NHK Mile Cup",
+        "Japan Dirt Derby",
+        "Mile Championship",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "Mile Championship Nambu Hai",
+        "Kawasaki Kinen",
+        "Osaka Hai",
+        "Kashiwa Kinen",
+        "Takarazuka Kinen",
+        "Champions Cup"
+      ]
+    },
+    {
+      "id": "101901",
+      "name": "Agnes Digital (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1019_101901.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "A",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "G",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "B"
+      },
+      "stat_bonus": {
+        "spd": 8,
+        "sta": 8,
+        "pwr": 7,
+        "guts": 0,
+        "wit": 7
+      },
+      "objective_races": [
+        "NHK Mile Cup",
+        "Japan Dirt Derby",
+        "Mile Championship",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "Mile Championship Nambu Hai",
+        "Kawasaki Kinen",
+        "Osaka Hai",
+        "Kashiwa Kinen",
+        "Takarazuka Kinen",
+        "Champions Cup"
+      ]
+    },
+    {
+      "id": "103201",
+      "name": "Agnes Tachyon (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1032_103201.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "D",
+        "Medium": "A",
+        "Long": "B",
+        "front": "E",
+        "pace": "A",
+        "late": "B",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Yayoi Sho",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes"
+      ]
+    },
+    {
+      "id": "101801",
+      "name": "Air Groove (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1018_101801.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "C",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "E",
+        "front": "D",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Oka Sho",
+        "Japanese Oaks",
+        "Shuka Sho",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Sapporo Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "101802",
+      "name": "Air Groove (Wedding)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1018_101802.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "C",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "E",
+        "front": "D",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Oka Sho",
+        "Japanese Oaks",
+        "Shuka Sho",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Sapporo Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "103601",
+      "name": "Air Shakur (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1036_103601.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "E",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "C",
+        "late": "A",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 30
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Japan Cup",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "108701",
+      "name": "Aston Machan (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1087_108701.png",
+      "archetype": "sprint",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "A",
+        "Mile": "B",
+        "Medium": "G",
+        "Long": "G",
+        "front": "A",
+        "pace": "A",
+        "late": "G",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Fantasy Stakes",
+        "Hanshin Juvenile Fillies",
+        "Fillies' Revue",
+        "Oka Sho",
+        "Sprinters Stakes",
+        "Takamatsunomiya Kinen",
+        "Sprinters Stakes"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "105301",
+      "name": "Bamboo Memory (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1053_105301.png",
+      "archetype": "sprint",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "D",
+        "Sprint": "A",
+        "Mile": "A",
+        "Medium": "C",
+        "Long": "G",
+        "front": "G",
+        "pace": "E",
+        "late": "A",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Swan Stakes",
+        "Takamatsunomiya Kinen",
+        "Yasuda Kinen",
+        "Takarazuka Kinen",
+        "Sprinters Stakes",
+        "Mile Championship"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "Oka Sho",
+        "Yasuda Kinen"
+      ]
+    },
+    {
+      "id": "102302",
+      "name": "Biwa Hayahide (Christmas)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1023_102302.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "F",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "E",
+        "pace": "A",
+        "late": "B",
+        "end": "E"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 12,
+        "pwr": 12,
+        "guts": 0,
+        "wit": 6
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Arima Kinen"
+      ]
+    },
+    {
+      "id": "102301",
+      "name": "Biwa Hayahide (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1023_102301.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "F",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "E",
+        "pace": "A",
+        "late": "B",
+        "end": "E"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 20
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Arima Kinen"
+      ]
+    },
+    {
+      "id": "109801",
+      "name": "Copano Rickey (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1098_109801.png",
+      "archetype": "mile",
+      "surface": "Dirt",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "F",
+        "Dirt": "A",
+        "Sprint": "C",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "G",
+        "front": "A",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 20
+      },
+      "objective_races": [
+        "Marine Cup",
+        "Champions Cup",
+        "February Stakes",
+        "Kashiwa Kinen",
+        "Teio Sho",
+        "Ladies' Prelude",
+        "Tokyo Daishoten"
+      ],
+      "extra_g1s": [
+        "Zen-Nippon Junior Yushun",
+        "Japan Dirt Derby",
+        "Mile Championship Nambu Hai"
+      ]
+    },
+    {
+      "id": "103801",
+      "name": "Curren Chan (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1038_103801.png",
+      "archetype": "sprint",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "A",
+        "Mile": "D",
+        "Medium": "G",
+        "Long": "G",
+        "front": "B",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Fillies' Revue",
+        "Aoi Stakes",
+        "Hakodate Sprint Stakes",
+        "Sprinters Stakes",
+        "Ocean Stakes",
+        "Takamatsunomiya Kinen",
+        "Sprinters Stakes"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "103802",
+      "name": "Curren Chan (Wedding)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1038_103802.png",
+      "archetype": "sprint",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "A",
+        "Mile": "D",
+        "Medium": "G",
+        "Long": "G",
+        "front": "B",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Fillies' Revue",
+        "Aoi Stakes",
+        "Hakodate Sprint Stakes",
+        "Sprinters Stakes",
+        "Ocean Stakes",
+        "Takamatsunomiya Kinen",
+        "Sprinters Stakes"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "106501",
+      "name": "Daitaku Helios (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1065_106501.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "B",
+        "Mile": "A",
+        "Medium": "B",
+        "Long": "E",
+        "front": "A",
+        "pace": "A",
+        "late": "G",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 15,
+        "sta": 0,
+        "pwr": 15,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Aoi Stakes",
+        "Mile Championship",
+        "Takamatsunomiya Kinen",
+        "Milers Cup",
+        "Yasuda Kinen",
+        "Mile Championship",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Oka Sho"
+      ]
+    },
+    {
+      "id": "100902",
+      "name": "Daiwa Scarlet (Christmas)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1009_100902.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "A",
+        "front": "A",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Tulip Sho",
+        "Oka Sho",
+        "Japanese Oaks",
+        "Shuka Sho",
+        "Queen Elizabeth II Cup",
+        "Osaka Hai",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Arima Kinen",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "100901",
+      "name": "Daiwa Scarlet (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1009_100901.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "B",
+        "front": "A",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 20,
+        "wit": 0
+      },
+      "objective_races": [
+        "Tulip Sho",
+        "Oka Sho",
+        "Japanese Oaks",
+        "Shuka Sho",
+        "Queen Elizabeth II Cup",
+        "Osaka Hai",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "Victoria Mile",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "103701",
+      "name": "Eishin Flash (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1037_103701.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 20
+      },
+      "objective_races": [
+        "Keisei Hai",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Japan Cup",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Tenno Sho Spring",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "103702",
+      "name": "Eishin Flash (Valentine)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1037_103702.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 8,
+        "pwr": 8,
+        "guts": 0,
+        "wit": 14
+      },
+      "objective_races": [
+        "Keisei Hai",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Japan Cup",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Tenno Sho Spring",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "101402",
+      "name": "El Condor Pasa (Fantasy)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1014_101402.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "B",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "B",
+        "front": "E",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 15,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 15,
+        "wit": 0
+      },
+      "objective_races": [
+        "Kyodo News Hai",
+        "NHK Mile Cup",
+        "Tokyo Yushun Japanese Derby",
+        "Mainichi Okan",
+        "Takarazuka Kinen",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "Japan Cup",
+        "Osaka Hai",
+        "Victoria Mile"
+      ]
+    },
+    {
+      "id": "101401",
+      "name": "El Condor Pasa (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1014_101401.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "B",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "B",
+        "front": "E",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Kyodo News Hai",
+        "NHK Mile Cup",
+        "Tokyo Yushun Japanese Derby",
+        "Mainichi Okan",
+        "Takarazuka Kinen",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "Japan Cup",
+        "Osaka Hai",
+        "Victoria Mile"
+      ]
+    },
+    {
+      "id": "102201",
+      "name": "Fine Motion (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1022_102201.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "C",
+        "front": "D",
+        "pace": "A",
+        "late": "E",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 15,
+        "guts": 0,
+        "wit": 15
+      },
+      "objective_races": [
+        "Oka Sho",
+        "Japanese Oaks",
+        "Shuka Sho",
+        "Queen Elizabeth II Cup",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Sapporo Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "Victoria Mile"
+      ]
+    },
+    {
+      "id": "102202",
+      "name": "Fine Motion (Wedding)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1022_102202.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "C",
+        "front": "D",
+        "pace": "A",
+        "late": "E",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 20
+      },
+      "objective_races": [
+        "Oka Sho",
+        "Japanese Oaks",
+        "Shuka Sho",
+        "Queen Elizabeth II Cup",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Sapporo Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "Victoria Mile"
+      ]
+    },
+    {
+      "id": "100502",
+      "name": "Fuji Kiseki (Ballroom)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1005_100502.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "B",
+        "Mile": "A",
+        "Medium": "B",
+        "Long": "E",
+        "front": "C",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 8,
+        "sta": 0,
+        "pwr": 14,
+        "guts": 0,
+        "wit": 8
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Yayoi Sho",
+        "Satsuki Sho",
+        "NHK Mile Cup",
+        "Kikuka Sho",
+        "Takamatsunomiya Kinen",
+        "Yasuda Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "100501",
+      "name": "Fuji Kiseki (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1005_100501.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "B",
+        "Mile": "A",
+        "Medium": "B",
+        "Long": "E",
+        "front": "C",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Yayoi Sho",
+        "Satsuki Sho",
+        "NHK Mile Cup",
+        "Kikuka Sho",
+        "Takamatsunomiya Kinen",
+        "Yasuda Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "104002",
+      "name": "Gold City (Festival)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1040_104002.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "D",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "B",
+        "Long": "B",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 8,
+        "sta": 0,
+        "pwr": 8,
+        "guts": 0,
+        "wit": 14
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Japan Cup"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "104001",
+      "name": "Gold City (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1040_104001.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "D",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "B",
+        "Long": "B",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 20,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Japan Cup"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "100701",
+      "name": "Gold Ship (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1007_100701.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "end",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "B",
+        "late": "B",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 20,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Japanese Oaks"
+      ]
+    },
+    {
+      "id": "100702",
+      "name": "Gold Ship (Summer)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1007_100702.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "end",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "B",
+        "late": "B",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Japanese Oaks"
+      ]
+    },
+    {
+      "id": "101102",
+      "name": "Grass Wonder (Fantasy)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1011_101102.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "A",
+        "Medium": "B",
+        "Long": "A",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 15,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 15
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Tokyo Yushun Japanese Derby",
+        "Japan Cup",
+        "Arima Kinen",
+        "Takarazuka Kinen",
+        "Mainichi Okan",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Oka Sho",
+        "Tenno Sho Spring"
+      ]
+    },
+    {
+      "id": "101101",
+      "name": "Grass Wonder (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1011_101101.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "A",
+        "Medium": "B",
+        "Long": "A",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Tokyo Yushun Japanese Derby",
+        "Japan Cup",
+        "Arima Kinen",
+        "Takarazuka Kinen",
+        "Mainichi Okan",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Oka Sho",
+        "Tenno Sho Spring"
+      ]
+    },
+    {
+      "id": "105202",
+      "name": "Haru Urara (New Year)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1052_105202.png",
+      "archetype": "mile",
+      "surface": "Dirt",
+      "style": "late",
+      "aptitude": {
+        "Turf": "G",
+        "Dirt": "A",
+        "Sprint": "A",
+        "Mile": "A",
+        "Medium": "G",
+        "Long": "G",
+        "front": "G",
+        "pace": "G",
+        "late": "A",
+        "end": "B"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Negishi Stakes",
+        "February Stakes",
+        "Elm Stakes",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Zen-Nippon Junior Yushun",
+        "Mile Championship Nambu Hai",
+        "Champions Cup",
+        "Kashiwa Kinen",
+        "Mile Championship Nambu Hai"
+      ]
+    },
+    {
+      "id": "105201",
+      "name": "Haru Urara (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1052_105201.png",
+      "archetype": "sprint",
+      "surface": "Dirt",
+      "style": "late",
+      "aptitude": {
+        "Turf": "G",
+        "Dirt": "A",
+        "Sprint": "A",
+        "Mile": "B",
+        "Medium": "G",
+        "Long": "G",
+        "front": "G",
+        "pace": "G",
+        "late": "A",
+        "end": "B"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 20,
+        "wit": 0
+      },
+      "objective_races": [
+        "Negishi Stakes",
+        "February Stakes",
+        "Elm Stakes",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "JBC Sprint",
+        "JBC Sprint"
+      ]
+    },
+    {
+      "id": "102801",
+      "name": "Hishi Akebono (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1028_102801.png",
+      "archetype": "sprint",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "A",
+        "Mile": "B",
+        "Medium": "F",
+        "Long": "G",
+        "front": "B",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Sprinters Stakes",
+        "Swan Stakes",
+        "Mile Championship",
+        "Takamatsunomiya Kinen",
+        "Yasuda Kinen",
+        "Sprinters Stakes",
+        "Mile Championship"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "101201",
+      "name": "Hishi Amazon (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1012_101201.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "end",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "E",
+        "Sprint": "D",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "B",
+        "front": "G",
+        "pace": "B",
+        "late": "C",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Oka Sho",
+        "Japanese Oaks",
+        "Shuka Sho",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Yasuda Kinen",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "109901",
+      "name": "Hokko Tarumae (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1099_109901.png",
+      "archetype": "mile",
+      "surface": "Dirt",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "G",
+        "Dirt": "A",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "E",
+        "front": "B",
+        "pace": "A",
+        "late": "G",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Leopard Stakes",
+        "Champions Cup",
+        "Kawasaki Kinen",
+        "Kashiwa Kinen",
+        "Teio Sho",
+        "Champions Cup",
+        "Tokyo Daishoten"
+      ],
+      "extra_g1s": [
+        "Zen-Nippon Junior Yushun",
+        "Mile Championship Nambu Hai",
+        "Mile Championship Nambu Hai"
+      ]
+    },
+    {
+      "id": "103402",
+      "name": "Inari One (Festival)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1034_103402.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "end",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "A",
+        "Sprint": "F",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "B",
+        "late": "B",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 14,
+        "sta": 0,
+        "pwr": 8,
+        "guts": 0,
+        "wit": 8
+      },
+      "objective_races": [
+        "Japan Dirt Derby",
+        "Tokyo Daishoten",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Mainichi Okan",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Kikuka Sho",
+        "Kawasaki Kinen"
+      ]
+    },
+    {
+      "id": "103401",
+      "name": "Inari One (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1034_103401.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "end",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "A",
+        "Sprint": "F",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "B",
+        "late": "B",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 10,
+        "pwr": 20,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Japan Dirt Derby",
+        "Tokyo Daishoten",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Mainichi Okan",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Kikuka Sho",
+        "Kawasaki Kinen"
+      ]
+    },
+    {
+      "id": "103101",
+      "name": "Ines Fujin (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1031_103101.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "C",
+        "front": "A",
+        "pace": "C",
+        "late": "G",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 15,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 15,
+        "wit": 0
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Japan Cup"
+      ],
+      "extra_g1s": [
+        "Victoria Mile"
+      ]
+    },
+    {
+      "id": "103102",
+      "name": "Ines Fujin (Valentine)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1031_103102.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "C",
+        "front": "A",
+        "pace": "C",
+        "late": "G",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 14,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 8,
+        "wit": 8
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Japan Cup"
+      ],
+      "extra_g1s": [
+        "Victoria Mile"
+      ]
+    },
+    {
+      "id": "103901",
+      "name": "Kawakami Princess (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1039_103901.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "D",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "F",
+        "front": "G",
+        "pace": "C",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 20,
+        "wit": 0
+      },
+      "objective_races": [
+        "Japanese Oaks",
+        "Shuka Sho",
+        "Queen Elizabeth II Cup",
+        "Kinko Sho",
+        "Victoria Mile",
+        "Takarazuka Kinen",
+        "Queen Elizabeth II Cup"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho"
+      ]
+    },
+    {
+      "id": "106102",
+      "name": "King Halo (Cheerleader)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1061_106102.png",
+      "archetype": "sprint",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "A",
+        "Mile": "B",
+        "Medium": "B",
+        "Long": "C",
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Takamatsunomiya Kinen",
+        "Yasuda Kinen",
+        "Sprinters Stakes",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "106101",
+      "name": "King Halo (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1061_106101.png",
+      "archetype": "sprint",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "A",
+        "Mile": "B",
+        "Medium": "B",
+        "Long": "C",
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Takamatsunomiya Kinen",
+        "Yasuda Kinen",
+        "Sprinters Stakes",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "106802",
+      "name": "Kitasan Black (New Year)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1068_106802.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "A",
+        "pace": "B",
+        "late": "C",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "St Lite Kinen",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks"
+      ]
+    },
+    {
+      "id": "106801",
+      "name": "Kitasan Black (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1068_106801.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "A",
+        "pace": "B",
+        "late": "C",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "St Lite Kinen",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks"
+      ]
+    },
+    {
+      "id": "102501",
+      "name": "Manhattan Cafe (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1025_102501.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "B",
+        "Long": "A",
+        "front": "G",
+        "pace": "C",
+        "late": "A",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 30,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Yayoi Sho",
+        "St Lite Kinen",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "100401",
+      "name": "Maruzensky (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1004_100401.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "D",
+        "Sprint": "B",
+        "Mile": "A",
+        "Medium": "B",
+        "Long": "C",
+        "front": "A",
+        "pace": "E",
+        "late": "G",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 20
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Spring Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Yasuda Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "100402",
+      "name": "Maruzensky (Summer)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1004_100402.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "D",
+        "Sprint": "B",
+        "Mile": "A",
+        "Medium": "B",
+        "Long": "C",
+        "front": "A",
+        "pace": "E",
+        "late": "G",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 15,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 15
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Spring Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Yasuda Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "105602",
+      "name": "Matikanefukukitaru (Full Armor)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1056_105602.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "F",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 10
+      },
+      "objective_races": [
+        "Yayoi Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Kinko Sho",
+        "Takarazuka Kinen",
+        "Hakodate Kinen",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Tenno Sho Autumn"
+      ]
+    },
+    {
+      "id": "105601",
+      "name": "Matikanefukukitaru (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1056_105601.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "F",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 20,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Yayoi Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Kinko Sho",
+        "Takarazuka Kinen",
+        "Hakodate Kinen",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Tenno Sho Autumn"
+      ]
+    },
+    {
+      "id": "106201",
+      "name": "Matikanetannhauser (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1062_106201.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "D",
+        "Medium": "A",
+        "Long": "A",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "E"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 20,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Diamond Stakes",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Arima Kinen"
+      ]
+    },
+    {
+      "id": "102401",
+      "name": "Mayano Top Gun (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1024_102401.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "E",
+        "Sprint": "D",
+        "Mile": "D",
+        "Medium": "A",
+        "Long": "A",
+        "front": "A",
+        "pace": "A",
+        "late": "B",
+        "end": "B"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 20,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Hanshin Daishoten",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks"
+      ]
+    },
+    {
+      "id": "102402",
+      "name": "Mayano Top Gun (Wedding)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1024_102402.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "E",
+        "Sprint": "D",
+        "Mile": "D",
+        "Medium": "A",
+        "Long": "A",
+        "front": "A",
+        "pace": "A",
+        "late": "B",
+        "end": "B"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Hanshin Daishoten",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks"
+      ]
+    },
+    {
+      "id": "105802",
+      "name": "Meisho Doto (Halloween)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1058_105802.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "E",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "A",
+        "Long": "A",
+        "front": "F",
+        "pace": "A",
+        "late": "B",
+        "end": "E"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 15,
+        "guts": 0,
+        "wit": 15
+      },
+      "objective_races": [
+        "Nikkei Shinshun Hai",
+        "Kinko Sho",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Kikuka Sho",
+        "Tenno Sho Spring"
+      ]
+    },
+    {
+      "id": "105801",
+      "name": "Meisho Doto (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1058_105801.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "E",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "A",
+        "Long": "A",
+        "front": "F",
+        "pace": "A",
+        "late": "B",
+        "end": "E"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 20,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Nikkei Shinshun Hai",
+        "Kinko Sho",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Kikuka Sho",
+        "Tenno Sho Spring"
+      ]
+    },
+    {
+      "id": "107101",
+      "name": "Mejiro Ardan (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1071_107101.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "E",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "D",
+        "front": "C",
+        "pace": "A",
+        "late": "D",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 20
+      },
+      "objective_races": [
+        "Aoba Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Mainichi Okan",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes"
+      ]
+    },
+    {
+      "id": "107401",
+      "name": "Mejiro Bright (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1074_107401.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "D",
+        "late": "A",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 14,
+        "pwr": 0,
+        "guts": 8,
+        "wit": 8
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Stayers Stakes",
+        "Tenno Sho Spring",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "105902",
+      "name": "Mejiro Dober (Camping)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1059_105902.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "F",
+        "front": "C",
+        "pace": "B",
+        "late": "A",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Oka Sho",
+        "Japanese Oaks",
+        "Shuka Sho",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Fuchu Umamusume Stakes",
+        "Queen Elizabeth II Cup"
+      ],
+      "extra_g1s": [
+        "Victoria Mile"
+      ]
+    },
+    {
+      "id": "105901",
+      "name": "Mejiro Dober (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1059_105901.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "F",
+        "front": "C",
+        "pace": "B",
+        "late": "A",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 20
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Oka Sho",
+        "Japanese Oaks",
+        "Shuka Sho",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Fuchu Umamusume Stakes",
+        "Queen Elizabeth II Cup"
+      ],
+      "extra_g1s": [
+        "Victoria Mile"
+      ]
+    },
+    {
+      "id": "101302",
+      "name": "Mejiro McQueen (Anime Collab)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1013_101302.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "E",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "A",
+        "Long": "A",
+        "front": "B",
+        "pace": "A",
+        "late": "D",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 10,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Kobe Shimbun Hai",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Arima Kinen",
+        "Arima Kinen"
+      ]
+    },
+    {
+      "id": "101301",
+      "name": "Mejiro McQueen (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1013_101301.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "E",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "A",
+        "Long": "A",
+        "front": "B",
+        "pace": "A",
+        "late": "D",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 20,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Kobe Shimbun Hai",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Arima Kinen",
+        "Arima Kinen"
+      ]
+    },
+    {
+      "id": "101303",
+      "name": "Mejiro McQueen (Summer)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1013_101303.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "E",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "A",
+        "Long": "A",
+        "front": "B",
+        "pace": "A",
+        "late": "D",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 8,
+        "sta": 8,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 14
+      },
+      "objective_races": [
+        "Kobe Shimbun Hai",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Arima Kinen",
+        "Arima Kinen"
+      ]
+    },
+    {
+      "id": "106401",
+      "name": "Mejiro Palmer (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1064_106401.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "A",
+        "Long": "A",
+        "front": "A",
+        "pace": "E",
+        "late": "F",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hakodate Kinen",
+        "Nikkei Shinshun Hai",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Kikuka Sho"
+      ]
+    },
+    {
+      "id": "102701",
+      "name": "Mejiro Ryan (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1027_102701.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "B",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Fairy Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Tenno Sho Autumn"
+      ]
+    },
+    {
+      "id": "102702",
+      "name": "Mejiro Ryan (Valentine)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1027_102702.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "B",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Fairy Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Tenno Sho Autumn"
+      ]
+    },
+    {
+      "id": "102601",
+      "name": "Mihono Bourbon (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1026_102601.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "C",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "B",
+        "front": "A",
+        "pace": "E",
+        "late": "G",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 20,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Spring Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "102602",
+      "name": "Mihono Bourbon (Valentine)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1026_102602.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "C",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "B",
+        "front": "A",
+        "pace": "E",
+        "late": "G",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 10,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Spring Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "104901",
+      "name": "Nakayama Festa (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1049_104901.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "B",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 10,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Keisei Hai",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Chunichi Shimbun Hai",
+        "Takarazuka Kinen",
+        "Japan Cup"
+      ],
+      "extra_g1s": [
+        "Osaka Hai"
+      ]
+    },
+    {
+      "id": "101602",
+      "name": "Narita Brian (BLAZE)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1016_101602.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Hanshin Daishoten",
+        "Tenno Sho Spring",
+        "Tenno Sho Autumn",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "101601",
+      "name": "Narita Brian (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1016_101601.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 20,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Hanshin Daishoten",
+        "Tenno Sho Spring",
+        "Tenno Sho Autumn",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "105001",
+      "name": "Narita Taishin (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1050_105001.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "end",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "D",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "F",
+        "late": "B",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 20,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Nikkei Sho",
+        "Tenno Sho Spring",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Arima Kinen",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "105002",
+      "name": "Narita Taishin (Steampunk)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1050_105002.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "end",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "D",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "F",
+        "late": "B",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 8,
+        "pwr": 0,
+        "guts": 8,
+        "wit": 14
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Nikkei Sho",
+        "Tenno Sho Spring",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Arima Kinen",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "106002",
+      "name": "Nice Nature (Cheerleader)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1060_106002.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "F",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 10,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Kokura Kinen",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Chunichi Shimbun Hai",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Osaka Hai"
+      ]
+    },
+    {
+      "id": "106001",
+      "name": "Nice Nature (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1060_106001.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "F",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Kokura Kinen",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Chunichi Shimbun Hai",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Osaka Hai"
+      ]
+    },
+    {
+      "id": "105101",
+      "name": "Nishino Flower (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1051_105101.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "A",
+        "Mile": "A",
+        "Medium": "E",
+        "Long": "G",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 15,
+        "sta": 0,
+        "pwr": 15,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Oka Sho",
+        "Japanese Oaks",
+        "Sprinters Stakes",
+        "Takamatsunomiya Kinen",
+        "Milers Cup",
+        "Yasuda Kinen",
+        "Sprinters Stakes"
+      ],
+      "extra_g1s": [
+        "Mile Championship",
+        "Mile Championship"
+      ]
+    },
+    {
+      "id": "100602",
+      "name": "Oguri Cap (Christmas)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1006_100602.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "B",
+        "Sprint": "E",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "B",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 15,
+        "sta": 15,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "NHK Mile Cup",
+        "Mile Championship",
+        "Arima Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "Takarazuka Kinen",
+        "Osaka Hai",
+        "Victoria Mile",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "100601",
+      "name": "Oguri Cap (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1006_100601.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "B",
+        "Sprint": "E",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "B",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "NHK Mile Cup",
+        "Mile Championship",
+        "Arima Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "Takarazuka Kinen",
+        "Osaka Hai",
+        "Victoria Mile",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "103002",
+      "name": "Rice Shower (Halloween)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1030_103002.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "B",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 15,
+        "pwr": 15,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Spring Stakes",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Nikkei Sho",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Arima Kinen",
+        "Tenno Sho Autumn"
+      ]
+    },
+    {
+      "id": "103001",
+      "name": "Rice Shower (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1030_103001.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "B",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 20,
+        "wit": 0
+      },
+      "objective_races": [
+        "Spring Stakes",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Nikkei Sho",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Arima Kinen",
+        "Tenno Sho Autumn"
+      ]
+    },
+    {
+      "id": "104101",
+      "name": "Sakura Bakushin O (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1041_104101.png",
+      "archetype": "sprint",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "A",
+        "Mile": "B",
+        "Medium": "G",
+        "Long": "G",
+        "front": "A",
+        "pace": "A",
+        "late": "F",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Keio Hai Junior Stakes",
+        "Spring Stakes",
+        "Aoi Stakes",
+        "Sprinters Stakes",
+        "Takamatsunomiya Kinen",
+        "Hakodate Sprint Stakes",
+        "CBC Sho",
+        "Centaur Stakes",
+        "Sprinters Stakes",
+        "Mile Championship"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "106901",
+      "name": "Sakura Chiyono O (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1069_106901.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "E",
+        "front": "B",
+        "pace": "A",
+        "late": "F",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 10
+      },
+      "objective_races": [
+        "Asahi Hai Futurity Stakes",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Tenno Sho Autumn",
+        "Yasuda Kinen",
+        "Tenno Sho Autumn",
+        "Japan Cup"
+      ],
+      "extra_g1s": [
+        "Osaka Hai"
+      ]
+    },
+    {
+      "id": "106702",
+      "name": "Satono Diamond (New Year)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1067_106702.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 15,
+        "sta": 15,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Tenno Sho Spring",
+        "Kyoto Daishoten",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "106701",
+      "name": "Satono Diamond (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1067_106701.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 15,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 15
+      },
+      "objective_races": [
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Tenno Sho Spring",
+        "Kyoto Daishoten",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "104201",
+      "name": "Seeking the Pearl (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1042_104201.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "A",
+        "Mile": "A",
+        "Medium": "E",
+        "Long": "G",
+        "front": "C",
+        "pace": "A",
+        "late": "A",
+        "end": "B"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 20
+      },
+      "objective_races": [
+        "Daily Hai Junior Stakes",
+        "Hanshin Juvenile Fillies",
+        "Oka Sho",
+        "NHK Mile Cup",
+        "Rose Stakes",
+        "Mile Championship",
+        "Takamatsunomiya Kinen",
+        "Yasuda Kinen",
+        "Sprinters Stakes",
+        "Mile Championship"
+      ],
+      "extra_g1s": []
+    },
+    {
+      "id": "102002",
+      "name": "Seiun Sky (Ballroom)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1020_102002.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "A",
+        "pace": "B",
+        "late": "D",
+        "end": "E"
+      },
+      "stat_bonus": {
+        "spd": 8,
+        "sta": 0,
+        "pwr": 8,
+        "guts": 14,
+        "wit": 0
+      },
+      "objective_races": [
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes"
+      ]
+    },
+    {
+      "id": "102001",
+      "name": "Seiun Sky (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1020_102001.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "A",
+        "pace": "B",
+        "late": "D",
+        "end": "E"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 20
+      },
+      "objective_races": [
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes"
+      ]
+    },
+    {
+      "id": "104301",
+      "name": "Shinko Windy (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1043_104301.png",
+      "archetype": "mile",
+      "surface": "Dirt",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "F",
+        "Dirt": "A",
+        "Sprint": "C",
+        "Mile": "A",
+        "Medium": "B",
+        "Long": "G",
+        "front": "G",
+        "pace": "A",
+        "late": "B",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Unicorn Stakes",
+        "Japan Dirt Derby",
+        "Tokai Stakes",
+        "February Stakes",
+        "Teio Sho",
+        "Champions Cup"
+      ],
+      "extra_g1s": [
+        "Zen-Nippon Junior Yushun",
+        "Mile Championship Nambu Hai",
+        "Champions Cup",
+        "Kashiwa Kinen",
+        "Mile Championship Nambu Hai"
+      ]
+    },
+    {
+      "id": "100201",
+      "name": "Silence Suzuka (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1002_100201.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "front",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "D",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "E",
+        "front": "A",
+        "pace": "C",
+        "late": "E",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Yayoi Sho",
+        "Kobe Shimbun Hai",
+        "Kinko Sho",
+        "Takarazuka Kinen",
+        "Mainichi Okan",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "NHK Mile Cup",
+        "Takarazuka Kinen",
+        "Queen Elizabeth II Cup",
+        "Victoria Mile"
+      ]
+    },
+    {
+      "id": "104602",
+      "name": "Smart Falcon (Grand Live)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1046_104602.png",
+      "archetype": "medium",
+      "surface": "Dirt",
+      "style": "front",
+      "aptitude": {
+        "Turf": "E",
+        "Dirt": "A",
+        "Sprint": "B",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "E",
+        "front": "A",
+        "pace": "D",
+        "late": "G",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Satsuki Sho",
+        "Japan Dirt Derby",
+        "JBC Classic",
+        "Tokyo Daishoten",
+        "February Stakes",
+        "Teio Sho",
+        "JBC Classic",
+        "Champions Cup",
+        "Tokyo Daishoten"
+      ],
+      "extra_g1s": [
+        "Zen-Nippon Junior Yushun",
+        "Kashiwa Kinen"
+      ]
+    },
+    {
+      "id": "104601",
+      "name": "Smart Falcon (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1046_104601.png",
+      "archetype": "medium",
+      "surface": "Dirt",
+      "style": "front",
+      "aptitude": {
+        "Turf": "E",
+        "Dirt": "A",
+        "Sprint": "B",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "E",
+        "front": "A",
+        "pace": "D",
+        "late": "G",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Satsuki Sho",
+        "Japan Dirt Derby",
+        "JBC Classic",
+        "Tokyo Daishoten",
+        "February Stakes",
+        "Teio Sho",
+        "JBC Classic",
+        "Champions Cup",
+        "Tokyo Daishoten"
+      ],
+      "extra_g1s": [
+        "Zen-Nippon Junior Yushun",
+        "Kashiwa Kinen"
+      ]
+    },
+    {
+      "id": "100103",
+      "name": "Special Week (Commander)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1001_100103.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Kisaragi Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Arima Kinen",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "100101",
+      "name": "Special Week (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1001_100101.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 20,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Kisaragi Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Arima Kinen",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "100102",
+      "name": "Special Week (Summer)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1001_100102.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 10,
+        "pwr": 10,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Kisaragi Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Arima Kinen",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "104502",
+      "name": "Super Creek (Halloween)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1045_104502.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "G",
+        "Medium": "A",
+        "Long": "A",
+        "front": "D",
+        "pace": "A",
+        "late": "B",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 14,
+        "sta": 8,
+        "pwr": 0,
+        "guts": 8,
+        "wit": 0
+      },
+      "objective_races": [
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Tenno Sho Spring",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "104501",
+      "name": "Super Creek (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1045_104501.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "G",
+        "Medium": "A",
+        "Long": "A",
+        "front": "D",
+        "pace": "A",
+        "late": "B",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 20
+      },
+      "objective_races": [
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Tenno Sho Spring",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "104401",
+      "name": "Sweep Tosho (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1044_104401.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "D",
+        "front": "G",
+        "pace": "G",
+        "late": "A",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Oka Sho",
+        "Japanese Oaks",
+        "Shuka Sho",
+        "Queen Elizabeth II Cup",
+        "Yasuda Kinen",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Queen Elizabeth II Cup"
+      ],
+      "extra_g1s": [
+        "Osaka Hai"
+      ]
+    },
+    {
+      "id": "101702",
+      "name": "Symboli Rudolf (Festival)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1017_101702.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "B",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 8,
+        "sta": 14,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 8
+      },
+      "objective_races": [
+        "Saudi Arabia Royal Cup",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "101701",
+      "name": "Symboli Rudolf (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1017_101701.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "E",
+        "Mile": "C",
+        "Medium": "A",
+        "Long": "A",
+        "front": "B",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 20,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Saudi Arabia Royal Cup",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "101502",
+      "name": "TM Opera O (New Year)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1015_101502.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "E",
+        "Sprint": "G",
+        "Mile": "E",
+        "Medium": "A",
+        "Long": "A",
+        "front": "C",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 14,
+        "sta": 8,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 8
+      },
+      "objective_races": [
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Kikuka Sho"
+      ]
+    },
+    {
+      "id": "101501",
+      "name": "TM Opera O (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1015_101501.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "E",
+        "Sprint": "G",
+        "Mile": "E",
+        "Medium": "A",
+        "Long": "A",
+        "front": "C",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 20,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Kikuka Sho"
+      ]
+    },
+    {
+      "id": "101002",
+      "name": "Taiki Shuttle (Camping)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1010_101002.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "B",
+        "Sprint": "A",
+        "Mile": "A",
+        "Medium": "E",
+        "Long": "G",
+        "front": "C",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 30,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Shinzan Kinen",
+        "NHK Mile Cup",
+        "Unicorn Stakes",
+        "Mile Championship",
+        "Yasuda Kinen",
+        "Sprinters Stakes",
+        "Mile Championship"
+      ],
+      "extra_g1s": [
+        "Sprinters Stakes",
+        "Takamatsunomiya Kinen"
+      ]
+    },
+    {
+      "id": "101001",
+      "name": "Taiki Shuttle (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1010_101001.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "B",
+        "Sprint": "A",
+        "Mile": "A",
+        "Medium": "E",
+        "Long": "G",
+        "front": "C",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 10
+      },
+      "objective_races": [
+        "Shinzan Kinen",
+        "NHK Mile Cup",
+        "Unicorn Stakes",
+        "Mile Championship",
+        "Yasuda Kinen",
+        "Sprinters Stakes",
+        "Mile Championship"
+      ],
+      "extra_g1s": [
+        "Sprinters Stakes",
+        "Takamatsunomiya Kinen"
+      ]
+    },
+    {
+      "id": "102102",
+      "name": "Tamamo Cross (Festival)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1021_102102.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "G",
+        "Mile": "E",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 14,
+        "sta": 8,
+        "pwr": 0,
+        "guts": 8,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Daishoten",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Kikuka Sho",
+        "Arima Kinen"
+      ]
+    },
+    {
+      "id": "102101",
+      "name": "Tamamo Cross (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1021_102101.png",
+      "archetype": "long",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "F",
+        "Sprint": "G",
+        "Mile": "E",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "A"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 20,
+        "pwr": 10,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Daishoten",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Japanese Oaks",
+        "Kikuka Sho",
+        "Arima Kinen"
+      ]
+    },
+    {
+      "id": "100302",
+      "name": "Tokai Teio (Anime Collab)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1003_100302.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "E",
+        "Medium": "A",
+        "Long": "B",
+        "front": "D",
+        "pace": "A",
+        "late": "C",
+        "end": "E"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "100301",
+      "name": "Tokai Teio (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1003_100301.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "E",
+        "Medium": "A",
+        "Long": "B",
+        "front": "D",
+        "pace": "A",
+        "late": "C",
+        "end": "E"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Tenno Sho Spring",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes",
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "104801",
+      "name": "Tosen Jordan (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1048_104801.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "A",
+        "Long": "B",
+        "front": "C",
+        "pace": "A",
+        "late": "B",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 10,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Satsuki Sho",
+        "Copa Republica Argentina",
+        "Arima Kinen",
+        "Osaka Hai",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Japanese Oaks"
+      ]
+    },
+    {
+      "id": "100802",
+      "name": "Vodka (Christmas)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1008_100802.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "E",
+        "front": "C",
+        "pace": "B",
+        "late": "A",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 20,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Tulip Sho",
+        "Oka Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Shuka Sho",
+        "Arima Kinen",
+        "Victoria Mile",
+        "Yasuda Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Osaka Hai"
+      ]
+    },
+    {
+      "id": "100801",
+      "name": "Vodka (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1008_100801.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "F",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "F",
+        "front": "C",
+        "pace": "B",
+        "late": "A",
+        "end": "F"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Tulip Sho",
+        "Oka Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Shuka Sho",
+        "Arima Kinen",
+        "Victoria Mile",
+        "Yasuda Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Osaka Hai"
+      ]
+    },
+    {
+      "id": "103501",
+      "name": "Winning Ticket (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1035_103501.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "A",
+        "Long": "B",
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 10,
+        "pwr": 20,
+        "guts": 0,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Yayoi Sho",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Tenno Sho Autumn"
+      ]
+    },
+    {
+      "id": "103502",
+      "name": "Winning Ticket (Steampunk)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1035_103502.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "late",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "F",
+        "Medium": "A",
+        "Long": "B",
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 8,
+        "sta": 0,
+        "pwr": 14,
+        "guts": 8,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hopeful Stakes",
+        "Yayoi Sho",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Osaka Hai",
+        "Takarazuka Kinen",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Tenno Sho Autumn"
+      ]
+    },
+    {
+      "id": "110001",
+      "name": "Wonder Acute (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1100_110001.png",
+      "archetype": "medium",
+      "surface": "Dirt",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "G",
+        "Dirt": "A",
+        "Sprint": "D",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "E",
+        "front": "C",
+        "pace": "A",
+        "late": "C",
+        "end": "E"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 15,
+        "wit": 15
+      },
+      "objective_races": [
+        "Japan Dirt Derby",
+        "Sirius Stakes",
+        "Tokyo Daishoten",
+        "Kawasaki Kinen",
+        "Kashiwa Kinen",
+        "Teio Sho",
+        "Champions Cup",
+        "Tokyo Daishoten"
+      ],
+      "extra_g1s": [
+        "Zen-Nippon Junior Yushun",
+        "JBC Classic",
+        "Mile Championship Nambu Hai"
+      ]
+    },
+    {
+      "id": "107201",
+      "name": "Yaeno Muteki (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1072_107201.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "E",
+        "Sprint": "G",
+        "Mile": "B",
+        "Medium": "A",
+        "Long": "E",
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 0,
+        "pwr": 20,
+        "guts": 10,
+        "wit": 0
+      },
+      "objective_races": [
+        "Mainichi Hai",
+        "Satsuki Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Osaka Hai",
+        "Yasuda Kinen",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes"
+      ]
+    },
+    {
+      "id": "107801",
+      "name": "Yamanin Zephyr (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1078_107801.png",
+      "archetype": "mile",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "D",
+        "Sprint": "B",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "G",
+        "front": "E",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 10,
+        "wit": 10
+      },
+      "objective_races": [
+        "New Zealand Trophy",
+        "Aoi Stakes",
+        "Sprinters Stakes",
+        "Mile Championship",
+        "Yasuda Kinen",
+        "Sprinters Stakes",
+        "Tenno Sho Autumn"
+      ],
+      "extra_g1s": [
+        "Asahi Hai Futurity Stakes",
+        "Osaka Hai"
+      ]
+    },
+    {
+      "id": "102901",
+      "name": "Yukino Bijin (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1029_102901.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "B",
+        "Sprint": "D",
+        "Mile": "A",
+        "Medium": "A",
+        "Long": "E",
+        "front": "C",
+        "pace": "A",
+        "late": "F",
+        "end": "G"
+      },
+      "stat_bonus": {
+        "spd": 10,
+        "sta": 0,
+        "pwr": 0,
+        "guts": 20,
+        "wit": 0
+      },
+      "objective_races": [
+        "Hanshin Juvenile Fillies",
+        "Oka Sho",
+        "Japanese Oaks",
+        "Queen Stakes",
+        "Shuka Sho",
+        "Osaka Hai",
+        "Victoria Mile",
+        "Queen Elizabeth II Cup",
+        "Japan Cup"
+      ],
+      "extra_g1s": [
+        "Takarazuka Kinen"
+      ]
+    },
+    {
+      "id": "104701",
+      "name": "Zenno Rob Roy (Original)",
+      "image_url": "https://gametora.com/images/umamusume/characters/thumb/chara_stand_1047_104701.png",
+      "archetype": "medium",
+      "surface": "Turf",
+      "style": "pace",
+      "aptitude": {
+        "Turf": "A",
+        "Dirt": "G",
+        "Sprint": "G",
+        "Mile": "E",
+        "Medium": "A",
+        "Long": "A",
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "E"
+      },
+      "stat_bonus": {
+        "spd": 0,
+        "sta": 10,
+        "pwr": 0,
+        "guts": 0,
+        "wit": 20
+      },
+      "objective_races": [
+        "Aoba Sho",
+        "Tokyo Yushun Japanese Derby",
+        "Kikuka Sho",
+        "Arima Kinen",
+        "Tenno Sho Spring",
+        "Takarazuka Kinen",
+        "Tenno Sho Autumn",
+        "Japan Cup",
+        "Arima Kinen"
+      ],
+      "extra_g1s": [
+        "Hopeful Stakes"
+      ]
+    }
+  ]
+}

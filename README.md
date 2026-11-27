@@ -69,6 +69,17 @@ cd umamusume-auto-train
 pip install -r requirements.txt
 ```
 
+### Built-in presets
+
+The web UI's **Manage → Built-in Presets** has a starting preset for every Uma (stat priority and caps, running style, race schedule with the Uma's objectives and fitting G1s, and Grand Concert song order). They are generated from GameTora data with:
+
+```
+cd devtools
+python generate_presets.py
+```
+
+These are data-driven starting points, adjust them to your deck and parents.
+
 ### BEFORE YOU START
 
 Make sure these requirements are met.

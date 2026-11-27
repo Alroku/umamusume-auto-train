@@ -268,6 +268,37 @@ def duplicate_named_config(name: str):
       return {"status": "success", "config": config_dict}
   return {"status": "fail"}
 
+BUILTIN_PRESETS_DIR = "presets/builtin"
+
+@app.get("/builtin-presets")
+def get_builtin_presets():
+  index_path = f"{BUILTIN_PRESETS_DIR}/index.json"
+  if not os.path.isfile(index_path):
+    return {"generated": None, "presets": []}
+  with open(index_path, "r", encoding="utf-8") as f:
+    return json.load(f)
+
+@app.post("/builtin-presets/{preset_id}/use")
+def use_builtin_preset(preset_id: str):
+  """Copies a built-in preset into the user's presets so it can be edited without touching the original."""
+  if not re.fullmatch(r"\d+", preset_id):
+    raise HTTPException(status_code=400, detail="Invalid preset id")
+  source = f"{BUILTIN_PRESETS_DIR}/{preset_id}.json"
+  if not os.path.isfile(source):
+    raise HTTPException(status_code=404, detail="Built-in preset not found")
+  with open(source, "r", encoding="utf-8") as f:
+    preset = json.load(f)
+  next_config_id = get_next_config_id()
+  preset["config_name"] = f"Built-in: {preset.get('config_name', preset_id)}"
+  target = f"{CONFIG_DIR}/config_{next_config_id}.json"
+  with open(target, "w", encoding="utf-8") as f:
+    json.dump(preset, f, indent=2, ensure_ascii=False)
+  # fill in any keys added to the template after the preset was generated
+  _update_config(target)
+  config_dict = {"id": f"config_{next_config_id}", "name": preset["config_name"]}
+  add_config_to_global_list(config_dict)
+  return {"status": "success", "config": config_dict}
+
 @app.get("/configs/{name}")
 def get_named_config(name: str):
   path = f"{CONFIG_DIR}/{name}.json"

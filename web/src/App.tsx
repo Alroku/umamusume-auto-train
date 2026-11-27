@@ -4,7 +4,7 @@ import rawConfig from "../../config.template.json";
 import { useConfigPreset } from "./hooks/useConfigPreset";
 import { useConfig } from "./hooks/useConfig";
 import { useImportConfig } from "./hooks/useImportConfig";
-import { Pencil, CheckCircle2, AlertCircle, Sun, Moon, Plus, Copy, Trash2, ChevronDown, FolderUp, FolderDown, Settings2 } from "lucide-react";
+import { Pencil, CheckCircle2, AlertCircle, Sun, Moon, Plus, Copy, Trash2, ChevronDown, FolderUp, FolderDown, Settings2, Library } from "lucide-react";
 
 import type { Config } from "./types";
 
@@ -27,6 +27,7 @@ import MoodSection from "./components/training/MoodSection";
 import TimelineSection from "./components/skeleton/TimelineSection";
 import FunctionModsSection from "./components/function-mods/FunctionModsSection";
 import GrandLiveSection from "./components/grandlive/GrandLiveSection";
+import BuiltinPresetsDialog from "./components/builtin-presets/BuiltinPresetsDialog";
 import Tooltips from "@/components/_c/Tooltips";
 
 interface Theme {
@@ -116,6 +117,7 @@ function App() {
   const [activeTab, setActiveTab] = useState<string>("general");
   const [isEditing, setIsEditing] = useState(false);
   const [isPresetActionsOpen, setIsPresetActionsOpen] = useState(false);
+  const [isBuiltinPresetsOpen, setIsBuiltinPresetsOpen] = useState(false);
   const [isDiscardDialogOpen, setIsDiscardDialogOpen] = useState(false);
   const [pendingConfigSwitchId, setPendingConfigSwitchId] = useState<string | null>(null);
   const presetActionsRef = useRef<HTMLDivElement>(null);
@@ -161,6 +163,7 @@ function App() {
     savePresetById,
     savePreset,
     createPreset,
+    installBuiltinPreset,
     duplicatePreset,
     deletePreset,
     appliedPresetId,
@@ -420,7 +423,7 @@ function App() {
                       <div className="absolute translate-y-1 w-64 rounded-lg border border-border bg-popover text-foreground shadow-2xl p-2 z-100">
                         <div className="px-2 pt-1 pb-2">
                           <p className="text-sm font-medium">Manage Preset Files</p>
-                          <p className="text-xs text-muted-foreground">Create, duplicate, delete, import, or export presets.</p>
+                          <p className="text-xs text-muted-foreground">Create, use a built-in, duplicate, delete, import, or export presets.</p>
                         </div>
                         <Button
                           variant="ghost"
@@ -432,6 +435,17 @@ function App() {
                         >
                           <Plus size={14} />
                           Create Preset
+                        </Button>
+                        <Button
+                          variant="ghost"
+                          className="w-full justify-start h-9 font-normal"
+                          onClick={() => {
+                            setIsPresetActionsOpen(false);
+                            setIsBuiltinPresetsOpen(true);
+                          }}
+                        >
+                          <Library size={14} />
+                          Built-in Presets
                         </Button>
                         <Button
                           variant="ghost"
@@ -500,6 +514,11 @@ function App() {
                   </div>
                 </div>
                 <input type="file" ref={fileInputRef} onChange={handleImport} className="hidden" />
+                <BuiltinPresetsDialog
+                  open={isBuiltinPresetsOpen}
+                  onOpenChange={setIsBuiltinPresetsOpen}
+                  onUse={installBuiltinPreset}
+                />
               </div>
 
               {/* Transitioning Fields */}

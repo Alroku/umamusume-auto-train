@@ -134,6 +134,22 @@ export function useConfigPreset() {
     }
   }, []);
 
+  const installBuiltinPreset = useCallback(async (builtinId: string): Promise<ConfigEntry | null> => {
+    try {
+      const res = await fetch(`/builtin-presets/${builtinId}/use`, { method: "POST" });
+      if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`);
+      const data = await res.json();
+      const created = data?.config;
+      if (!created) return null;
+      setConfigs((prev) => [...prev, created]);
+      setActiveConfigId(created.id);
+      return created;
+    } catch (error) {
+      console.error("Failed to install built-in preset:", error);
+      return null;
+    }
+  }, []);
+
   const duplicatePreset = useCallback(async () => {
     if (!activeConfigId) return;
     try {
@@ -199,6 +215,7 @@ export function useConfigPreset() {
     savePresetById,
     savePreset,
     createPreset,
+    installBuiltinPreset,
     duplicatePreset,
     deletePreset,
     setAppliedPresetId,

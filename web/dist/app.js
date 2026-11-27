@@ -12708,6 +12708,21 @@ function useConfigPreset() {
       return null;
     }
   }, []);
+  const installBuiltinPreset = reactExports.useCallback(async (builtinId) => {
+    try {
+      const res = await fetch(`/builtin-presets/${builtinId}/use`, { method: "POST" });
+      if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`);
+      const data = await res.json();
+      const created = data?.config;
+      if (!created) return null;
+      setConfigs((prev) => [...prev, created]);
+      setActiveConfigId(created.id);
+      return created;
+    } catch (error) {
+      console.error("Failed to install built-in preset:", error);
+      return null;
+    }
+  }, []);
   const duplicatePreset = reactExports.useCallback(async () => {
     if (!activeConfigId) return;
     try {
@@ -12768,6 +12783,7 @@ function useConfigPreset() {
     savePresetById,
     savePreset,
     createPreset,
+    installBuiltinPreset,
     duplicatePreset,
     deletePreset,
     setAppliedPresetId
@@ -17383,17 +17399,17 @@ const createLucideIcon = (iconName, iconNode) => {
   Component.displayName = toPascalCase(iconName);
   return Component;
 };
-const __iconNode$M = [
+const __iconNode$N = [
   ["path", { d: "M12 5v14", key: "s699le" }],
   ["path", { d: "m19 12-7 7-7-7", key: "1idqje" }]
 ];
-const ArrowDown = createLucideIcon("arrow-down", __iconNode$M);
-const __iconNode$L = [
+const ArrowDown = createLucideIcon("arrow-down", __iconNode$N);
+const __iconNode$M = [
   ["path", { d: "m5 12 7-7 7 7", key: "hav0vg" }],
   ["path", { d: "M12 19V5", key: "x0mq9r" }]
 ];
-const ArrowUp = createLucideIcon("arrow-up", __iconNode$L);
-const __iconNode$K = [
+const ArrowUp = createLucideIcon("arrow-up", __iconNode$M);
+const __iconNode$L = [
   [
     "path",
     {
@@ -17414,8 +17430,8 @@ const __iconNode$K = [
   ["circle", { cx: "20", cy: "21", r: ".5", key: "yhc1fs" }],
   ["circle", { cx: "20", cy: "8", r: ".5", key: "1e43v0" }]
 ];
-const BrainCircuit = createLucideIcon("brain-circuit", __iconNode$K);
-const __iconNode$J = [
+const BrainCircuit = createLucideIcon("brain-circuit", __iconNode$L);
+const __iconNode$K = [
   ["rect", { width: "16", height: "20", x: "4", y: "2", rx: "2", key: "1nb95v" }],
   ["line", { x1: "8", x2: "16", y1: "6", y2: "6", key: "x4nwl0" }],
   ["line", { x1: "16", x2: "16", y1: "14", y2: "18", key: "wjye3r" }],
@@ -17427,8 +17443,8 @@ const __iconNode$J = [
   ["path", { d: "M12 18h.01", key: "mhygvu" }],
   ["path", { d: "M8 18h.01", key: "lrp35t" }]
 ];
-const Calculator = createLucideIcon("calculator", __iconNode$J);
-const __iconNode$I = [
+const Calculator = createLucideIcon("calculator", __iconNode$K);
+const __iconNode$J = [
   ["rect", { width: "18", height: "18", x: "3", y: "4", rx: "2", key: "1hopcy" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["path", { d: "M3 10h18", key: "8toen8" }],
@@ -17438,40 +17454,40 @@ const __iconNode$I = [
   ["path", { d: "M7 14h.01", key: "1qa3f1" }],
   ["path", { d: "M17 18h.01", key: "1bdyru" }]
 ];
-const CalendarRange = createLucideIcon("calendar-range", __iconNode$I);
-const __iconNode$H = [
+const CalendarRange = createLucideIcon("calendar-range", __iconNode$J);
+const __iconNode$I = [
   ["path", { d: "M8 2v4", key: "1cmpym" }],
   ["path", { d: "M16 2v4", key: "4m81vk" }],
   ["rect", { width: "18", height: "18", x: "3", y: "4", rx: "2", key: "1hopcy" }],
   ["path", { d: "M3 10h18", key: "8toen8" }]
 ];
-const Calendar = createLucideIcon("calendar", __iconNode$H);
-const __iconNode$G = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
-const Check = createLucideIcon("check", __iconNode$G);
-const __iconNode$F = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
-const ChevronDown = createLucideIcon("chevron-down", __iconNode$F);
-const __iconNode$E = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
-const ChevronUp = createLucideIcon("chevron-up", __iconNode$E);
-const __iconNode$D = [
+const Calendar = createLucideIcon("calendar", __iconNode$I);
+const __iconNode$H = [["path", { d: "M20 6 9 17l-5-5", key: "1gmf2c" }]];
+const Check = createLucideIcon("check", __iconNode$H);
+const __iconNode$G = [["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]];
+const ChevronDown = createLucideIcon("chevron-down", __iconNode$G);
+const __iconNode$F = [["path", { d: "m18 15-6-6-6 6", key: "153udz" }]];
+const ChevronUp = createLucideIcon("chevron-up", __iconNode$F);
+const __iconNode$E = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["line", { x1: "12", x2: "12", y1: "8", y2: "12", key: "1pkeuh" }],
   ["line", { x1: "12", x2: "12.01", y1: "16", y2: "16", key: "4dfq90" }]
 ];
-const CircleAlert = createLucideIcon("circle-alert", __iconNode$D);
-const __iconNode$C = [
+const CircleAlert = createLucideIcon("circle-alert", __iconNode$E);
+const __iconNode$D = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
 ];
-const CircleCheck = createLucideIcon("circle-check", __iconNode$C);
-const __iconNode$B = [
+const CircleCheck = createLucideIcon("circle-check", __iconNode$D);
+const __iconNode$C = [
   ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
   ["path", { d: "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3", key: "1u773s" }],
   ["path", { d: "M12 17h.01", key: "p32p05" }]
 ];
-const CircleQuestionMark = createLucideIcon("circle-question-mark", __iconNode$B);
-const __iconNode$A = [["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]];
-const Circle = createLucideIcon("circle", __iconNode$A);
-const __iconNode$z = [
+const CircleQuestionMark = createLucideIcon("circle-question-mark", __iconNode$C);
+const __iconNode$B = [["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }]];
+const Circle = createLucideIcon("circle", __iconNode$B);
+const __iconNode$A = [
   ["path", { d: "M11 10.27 7 3.34", key: "16pf9h" }],
   ["path", { d: "m11 13.73-4 6.93", key: "794ttg" }],
   ["path", { d: "M12 22v-2", key: "1osdcq" }],
@@ -17487,13 +17503,13 @@ const __iconNode$z = [
   ["circle", { cx: "12", cy: "12", r: "2", key: "1c9p78" }],
   ["circle", { cx: "12", cy: "12", r: "8", key: "46899m" }]
 ];
-const Cog = createLucideIcon("cog", __iconNode$z);
-const __iconNode$y = [
+const Cog = createLucideIcon("cog", __iconNode$A);
+const __iconNode$z = [
   ["rect", { width: "14", height: "14", x: "8", y: "8", rx: "2", ry: "2", key: "17jyea" }],
   ["path", { d: "M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2", key: "zix9uf" }]
 ];
-const Copy = createLucideIcon("copy", __iconNode$y);
-const __iconNode$x = [
+const Copy = createLucideIcon("copy", __iconNode$z);
+const __iconNode$y = [
   [
     "path",
     {
@@ -17512,8 +17528,8 @@ const __iconNode$x = [
   ],
   ["path", { d: "m9.6 14.4 4.8-4.8", key: "6umqxw" }]
 ];
-const Dumbbell = createLucideIcon("dumbbell", __iconNode$x);
-const __iconNode$w = [
+const Dumbbell = createLucideIcon("dumbbell", __iconNode$y);
+const __iconNode$x = [
   [
     "path",
     {
@@ -17522,8 +17538,8 @@ const __iconNode$w = [
     }
   ]
 ];
-const Flag = createLucideIcon("flag", __iconNode$w);
-const __iconNode$v = [
+const Flag = createLucideIcon("flag", __iconNode$x);
+const __iconNode$w = [
   [
     "path",
     {
@@ -17534,8 +17550,8 @@ const __iconNode$v = [
   ["path", { d: "M12 10v6", key: "1bos4e" }],
   ["path", { d: "m15 13-3 3-3-3", key: "6j2sf0" }]
 ];
-const FolderDown = createLucideIcon("folder-down", __iconNode$v);
-const __iconNode$u = [
+const FolderDown = createLucideIcon("folder-down", __iconNode$w);
+const __iconNode$v = [
   [
     "path",
     {
@@ -17546,8 +17562,8 @@ const __iconNode$u = [
   ["path", { d: "M12 10v6", key: "1bos4e" }],
   ["path", { d: "m9 13 3-3 3 3", key: "1pxg3c" }]
 ];
-const FolderUp = createLucideIcon("folder-up", __iconNode$u);
-const __iconNode$t = [
+const FolderUp = createLucideIcon("folder-up", __iconNode$v);
+const __iconNode$u = [
   [
     "path",
     {
@@ -17556,8 +17572,8 @@ const __iconNode$t = [
     }
   ]
 ];
-const Funnel = createLucideIcon("funnel", __iconNode$t);
-const __iconNode$s = [
+const Funnel = createLucideIcon("funnel", __iconNode$u);
+const __iconNode$t = [
   ["circle", { cx: "12", cy: "5", r: "1", key: "gxeob9" }],
   ["circle", { cx: "19", cy: "5", r: "1", key: "w8mnmm" }],
   ["circle", { cx: "5", cy: "5", r: "1", key: "lttvr7" }],
@@ -17568,8 +17584,8 @@ const __iconNode$s = [
   ["circle", { cx: "19", cy: "19", r: "1", key: "shf9b7" }],
   ["circle", { cx: "5", cy: "19", r: "1", key: "bfqh0e" }]
 ];
-const Grip = createLucideIcon("grip", __iconNode$s);
-const __iconNode$r = [
+const Grip = createLucideIcon("grip", __iconNode$t);
+const __iconNode$s = [
   ["circle", { cx: "9", cy: "12", r: "1", key: "1vctgf" }],
   ["circle", { cx: "9", cy: "5", r: "1", key: "hp0tcf" }],
   ["circle", { cx: "9", cy: "19", r: "1", key: "fkjjf6" }],
@@ -17577,8 +17593,8 @@ const __iconNode$r = [
   ["circle", { cx: "15", cy: "5", r: "1", key: "19l28e" }],
   ["circle", { cx: "15", cy: "19", r: "1", key: "f4zoj3" }]
 ];
-const GripVertical = createLucideIcon("grip-vertical", __iconNode$r);
-const __iconNode$q = [
+const GripVertical = createLucideIcon("grip-vertical", __iconNode$s);
+const __iconNode$r = [
   [
     "path",
     {
@@ -17587,7 +17603,14 @@ const __iconNode$q = [
     }
   ]
 ];
-const Heart = createLucideIcon("heart", __iconNode$q);
+const Heart = createLucideIcon("heart", __iconNode$r);
+const __iconNode$q = [
+  ["path", { d: "m16 6 4 14", key: "ji33uf" }],
+  ["path", { d: "M12 6v14", key: "1n7gus" }],
+  ["path", { d: "M8 8v12", key: "1gg7y9" }],
+  ["path", { d: "M4 4v16", key: "6qkkli" }]
+];
+const Library = createLucideIcon("library", __iconNode$q);
 const __iconNode$p = [
   ["rect", { x: "3", y: "5", width: "6", height: "6", rx: "1", key: "1defrl" }],
   ["path", { d: "m3 17 2 2 4-4", key: "1jhpwq" }],
@@ -40919,6 +40942,81 @@ function GrandLiveSection({ config: config2, updateConfig }) {
     }) })
   ] });
 }
+const FILTERS = ["all", "sprint", "mile", "medium", "long", "dirt"];
+const STYLE_LABEL = { front: "Front", pace: "Pace", late: "Late", end: "End" };
+function BuiltinPresetsDialog({ open, onOpenChange, onUse }) {
+  const [presets, setPresets] = reactExports.useState([]);
+  const [generated, setGenerated] = reactExports.useState(null);
+  const [query, setQuery] = reactExports.useState("");
+  const [filter, setFilter] = reactExports.useState("all");
+  const [busyId, setBusyId] = reactExports.useState(null);
+  const [error, setError] = reactExports.useState(null);
+  reactExports.useEffect(() => {
+    if (!open || presets.length > 0) return;
+    fetch("/builtin-presets").then((res) => res.ok ? res.json() : Promise.reject(res.status)).then((data) => {
+      setPresets(data.presets ?? []);
+      setGenerated(data.generated ?? null);
+    }).catch(() => setError("Couldn't load the built-in presets."));
+  }, [open, presets.length]);
+  const shown = reactExports.useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return presets.filter((p2) => {
+      if (q && !p2.name.toLowerCase().includes(q)) return false;
+      if (filter === "dirt") return p2.surface === "Dirt";
+      if (filter !== "all") return p2.archetype === filter;
+      return true;
+    });
+  }, [presets, query, filter]);
+  const use2 = async (id) => {
+    setBusyId(id);
+    setError(null);
+    const result = await onUse(id);
+    setBusyId(null);
+    if (result) onOpenChange(false);
+    else setError("Couldn't create the preset, check the bot's console.");
+  };
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Dialog, { open, onOpenChange, children: /* @__PURE__ */ jsxRuntimeExports.jsxs(DialogContent, { className: "sm:max-w-3xl max-h-[85vh] flex flex-col", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs(DialogHeader, { children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx(DialogTitle, { children: "Built-in Presets" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs(DialogDescription, { children: [
+        "One starting preset per Uma, generated from their aptitudes and career objectives",
+        generated ? ` (data from ${generated})` : "",
+        ". Using one adds a copy to your presets that you can edit."
+      ] })
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-col sm:flex-row gap-2", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "relative flex-1", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx(Search, { className: "absolute left-2.5 top-1/2 -translate-y-1/2 size-4 text-muted-foreground" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(Input, { className: "pl-8", placeholder: "Search Uma...", value: query, onChange: (e) => setQuery(e.target.value) })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex flex-wrap gap-1", children: FILTERS.map((f) => /* @__PURE__ */ jsxRuntimeExports.jsx(Button, { size: "sm", variant: filter === f ? "default" : "outline", onClick: () => setFilter(f), className: "capitalize", children: f }, f)) })
+    ] }),
+    error && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-sm text-destructive", children: error }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("ul", { className: "flex-1 overflow-y-auto flex flex-col gap-1.5 pr-1 min-h-40", children: [
+      shown.length === 0 && !error && /* @__PURE__ */ jsxRuntimeExports.jsx("li", { className: "text-sm text-muted-foreground p-4 text-center", children: presets.length ? "No Uma matches." : "Loading..." }),
+      shown.map((p2) => /* @__PURE__ */ jsxRuntimeExports.jsxs("li", { className: "flex items-center gap-3 rounded-lg border border-border p-2", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: p2.image_url, alt: "", loading: "lazy", className: "size-12 rounded-md object-cover shrink-0 bg-muted" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex-1 min-w-0", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-medium truncate", children: p2.name }),
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "text-xs text-muted-foreground", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "capitalize", children: p2.archetype }),
+            " · ",
+            p2.surface,
+            " · ",
+            STYLE_LABEL[p2.style] ?? p2.style,
+            " ·",
+            " ",
+            p2.objective_races.length,
+            " objective + ",
+            p2.extra_g1s.length,
+            " G1 races"
+          ] })
+        ] }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(Button, { size: "sm", disabled: busyId !== null, onClick: () => void use2(p2.id), children: busyId === p2.id ? "Adding..." : "Use" })
+      ] }, p2.id))
+    ] })
+  ] }) });
+}
 const SETUP_KEYS = [
   "sleep_time_multiplier",
   "use_adb",
@@ -40985,6 +41083,7 @@ function App() {
   const [activeTab, setActiveTab] = reactExports.useState("general");
   const [isEditing, setIsEditing] = reactExports.useState(false);
   const [isPresetActionsOpen, setIsPresetActionsOpen] = reactExports.useState(false);
+  const [isBuiltinPresetsOpen, setIsBuiltinPresetsOpen] = reactExports.useState(false);
   const [isDiscardDialogOpen, setIsDiscardDialogOpen] = reactExports.useState(false);
   const [pendingConfigSwitchId, setPendingConfigSwitchId] = reactExports.useState(null);
   const presetActionsRef = reactExports.useRef(null);
@@ -41022,6 +41121,7 @@ function App() {
     savePresetById,
     savePreset,
     createPreset,
+    installBuiltinPreset,
     duplicatePreset,
     deletePreset,
     appliedPresetId,
@@ -41260,7 +41360,7 @@ function App() {
                   isPresetActionsOpen && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "absolute translate-y-1 w-64 rounded-lg border border-border bg-popover text-foreground shadow-2xl p-2 z-100", children: [
                     /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "px-2 pt-1 pb-2", children: [
                       /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-sm font-medium", children: "Manage Preset Files" }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-xs text-muted-foreground", children: "Create, duplicate, delete, import, or export presets." })
+                      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-xs text-muted-foreground", children: "Create, use a built-in, duplicate, delete, import, or export presets." })
                     ] }),
                     /* @__PURE__ */ jsxRuntimeExports.jsxs(
                       Button,
@@ -41274,6 +41374,21 @@ function App() {
                         children: [
                           /* @__PURE__ */ jsxRuntimeExports.jsx(Plus, { size: 14 }),
                           "Create Preset"
+                        ]
+                      }
+                    ),
+                    /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                      Button,
+                      {
+                        variant: "ghost",
+                        className: "w-full justify-start h-9 font-normal",
+                        onClick: () => {
+                          setIsPresetActionsOpen(false);
+                          setIsBuiltinPresetsOpen(true);
+                        },
+                        children: [
+                          /* @__PURE__ */ jsxRuntimeExports.jsx(Library, { size: 14 }),
+                          "Built-in Presets"
                         ]
                       }
                     ),
@@ -41362,7 +41477,15 @@ function App() {
                   ] })
                 ] })
               ] }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("input", { type: "file", ref: fileInputRef, onChange: handleImport, className: "hidden" })
+              /* @__PURE__ */ jsxRuntimeExports.jsx("input", { type: "file", ref: fileInputRef, onChange: handleImport, className: "hidden" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                BuiltinPresetsDialog,
+                {
+                  open: isBuiltinPresetsOpen,
+                  onOpenChange: setIsBuiltinPresetsOpen,
+                  onUse: installBuiltinPreset
+                }
+              )
             ] }),
             /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: `flex w-fit gap-4 transition-all duration-300 ease-out overflow-x-hidden pb-2 -mb-2 items-end ${isEditing ? "max-w-200 opacity-100 translate-x-0" : "max-w-0 opacity-0 -translate-x-4 pointer-events-none"}`, children: [
               /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "h-8 w-px bg-border mb-1" }),
