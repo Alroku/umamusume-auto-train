@@ -26,18 +26,6 @@ from utils.notifications import on_progress, reset_progress_tracking, StopReason
 from core.strategies import Strategy
 from utils.adb_actions import init_adb
 
-def cache_templates(templates):
-  cache={}
-  image_read_color = cv2.IMREAD_COLOR
-  for name, path in templates.items():
-    img = cv2.imread(path, image_read_color)
-    img = cv2.cvtColor(img, cv2.COLOR_RGB2BGR)
-    if img is None:
-      warning(f"Image doesn't exist: {img}")
-      continue
-    cache[name] = img
-  return cache
-
 templates = {
   "next": "assets/buttons/next_btn.png",
   "next2": "assets/buttons/next2_btn.png",
@@ -52,7 +40,7 @@ templates = {
   "ok_2_btn": "assets/buttons/ok_2_btn.png"
 }
 
-cached_templates = cache_templates(templates)
+cached_templates = device_action.cache_templates(templates)
 
 unity_templates = {
   "close_btn": "assets/buttons/close_btn.png",
@@ -60,7 +48,7 @@ unity_templates = {
   "unity_banner_mid_screen": "assets/unity/unity_banner_mid_screen.png"
 }
 
-cached_unity_templates = cache_templates(unity_templates)
+cached_unity_templates = device_action.cache_templates(unity_templates)
 
 def detect_scenario():
   screenshot = device_action.screenshot()
@@ -235,7 +223,7 @@ def career_lobby(dry_run_turn=False):
         action["is_race_day"] = True
         action["year"] = state_obj["year"]
         info(f"Race Day")
-        if action.run():
+        if action.run(dry_run_turn):
           record_and_finalize_turn(state_obj, action)
           continue
         else:
@@ -250,7 +238,7 @@ def career_lobby(dry_run_turn=False):
         action["race_image_path"] = "assets/ui/match_track.png"
         action["race_mission_available"] = True
         buy_skill(state_obj, action_count, race_check=True)
-        if action.run():
+        if action.run(dry_run_turn):
           record_and_finalize_turn(state_obj, action)
           continue
         else:
@@ -265,7 +253,7 @@ def career_lobby(dry_run_turn=False):
         action.func = "do_race"
         debug(f"Taking action: {action.func}")
         buy_skill(state_obj, action_count, race_check=True)
-        if action.run():
+        if action.run(dry_run_turn):
           record_and_finalize_turn(state_obj, action)
           continue
         else:
@@ -281,7 +269,7 @@ def career_lobby(dry_run_turn=False):
         action["prioritize_missions_over_g1"] = config.PRIORITIZE_MISSIONS_OVER_G1
         action["race_mission_available"] = True
         buy_skill(state_obj, action_count, race_check=True)
-        if action.run():
+        if action.run(dry_run_turn):
           record_and_finalize_turn(state_obj, action)
           continue
         else:
@@ -296,7 +284,7 @@ def career_lobby(dry_run_turn=False):
         if action.func == "do_race":
           debug(f"Taking action: {action.func}")
           buy_skill(state_obj, action_count, race_check=True)
-          if action.run():
+          if action.run(dry_run_turn):
             record_and_finalize_turn(state_obj, action)
             continue
           else:
@@ -328,7 +316,7 @@ def career_lobby(dry_run_turn=False):
         warning("##############################################################################")
         warning("No more actions remaining in available_actions. Skipping turn by training wit.")
         warning("##############################################################################")
-        action.run()
+        action.run(dry_run_turn)
         record_and_finalize_turn(state_obj, action)
         continue
       else:
@@ -337,12 +325,8 @@ def career_lobby(dry_run_turn=False):
         # go to skill buy function if we come across a do_race function, conditions are handled in buy_skill
         if action.func == "do_race":
           buy_skill(state_obj, action_count, race_check=True)
-        if dry_run_turn:
-          info("Dry run turn, quitting.")
-          record_and_finalize_turn(state_obj, action)
-          device_action.stop_bot(StopReason.FINISHED, f"assets/notifications/{config.SUCCESS_NOTIFICATION}", volume = config.NOTIFICATION_VOLUME)
 
-        elif not action.run():
+        if not action.run(dry_run_turn):
           if action.available_actions:  # Check if the list is not empty
             action.available_actions.pop(0)
           else:
@@ -350,7 +334,7 @@ def career_lobby(dry_run_turn=False):
             warning("No more actions remaining in available_actions. Skipping turn by training wit.")
             warning("##############################################################################")
             action.func="skip_turn"
-            action.run()
+            action.run(dry_run_turn)
             record_and_finalize_turn(state_obj, action)
             continue
 
@@ -367,7 +351,7 @@ def career_lobby(dry_run_turn=False):
             # go to skill buy function if we come across a do_race function, conditions are handled in buy_skill
             if action.func == "do_race":
               buy_skill(state_obj, action_count, race_check=True)
-            if action.run():
+            if action.run(dry_run_turn):
               break
             debug(f"Action {function_name} failed, trying other actions.")
 
@@ -375,7 +359,7 @@ def career_lobby(dry_run_turn=False):
           warning("No more actions remaining in available_actions. Skipping turn by training wit.")
           warning("##############################################################################")
           action.func="skip_turn"
-          action.run()
+          action.run(dry_run_turn)
 
         record_and_finalize_turn(state_obj, action)
         continue

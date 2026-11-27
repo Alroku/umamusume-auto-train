@@ -30,7 +30,7 @@ export default function EventSection({ config, updateConfig }: Props) {
   const { data } = useQuery<EventData>({
     queryKey: ["events"],
     queryFn: getEventData,
-    refetchInterval: 30 * 1000,
+    staleTime: 1,
   });
 
   const handleAddEventList = (val: EventChoicesType) => {

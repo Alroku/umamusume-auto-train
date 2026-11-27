@@ -164,9 +164,13 @@ cm_templates = {
   "cm_special_missions": "assets/buttons/cm_special_missions.png",
   "cm_entry": "assets/buttons/cm_entry.png",
   "cm_register": "assets/buttons/cm_register.png",
+  "cm_matching": "assets/buttons/cm_matching.png",
   "cm_event": "assets/buttons/cm_event.png",
   "cm_race": "assets/buttons/cm_race_btn.png",
+  "cm_race_2": "assets/buttons/cm_race_btn_2.png",
   "cm_claim": "assets/buttons/cm_claim_btn.png",
+  "cm_view_results": "assets/buttons/view_results.png",
+  "cm_view_results_2": "assets/buttons/view_results_2.png",
 }
 
 lr_templates = {
@@ -185,8 +189,7 @@ tt_templates = {
   "tt_team_race": "assets/buttons/tt_team_race.png",
   "tt_race": "assets/buttons/tt_race.png",
   "tt_gift": "assets/buttons/tt_gift.png",
-  "tt_select_opponent": "assets/buttons/tt_select_opponent.png",
-  "tt_select_opponent_2": "assets/buttons/tt_select_opponent_2.png",
+  "tt_refresh_btn": "assets/buttons/tt_refresh_btn.png",
   "tt_see_all": "assets/buttons/tt_see_all.png",
 }
 
@@ -253,13 +256,6 @@ while True:
     non_match_count = 0
     continue
 
-  if args.cm and (click_match(matches.get("race")) or click_match(matches.get("race_2"))):
-    info("Pressed race.")
-    sleep(2)
-    do_race()
-    non_match_count = 0
-    continue
-
   if args.cm or args.tt or args.lr:
     if click_match(matches.get("main_menu_races"), "main_menu_races"):
       non_match_count=0
@@ -273,15 +269,38 @@ while True:
   if args.cm:
     device_action.flush_screenshot_cache()
     cm_matches = device_action.multi_match_templates(cm_templates, screenshot=screenshot)
+    if click_match(cm_matches.get("cm_event"), "cm_event"):
+      non_match_count = 0
+      continue
+
+    if not cm_entered and (click_match(cm_matches.get("cm_entry"), "cm_entry") or click_match(cm_matches.get("cm_register"), "cm_register")):
+      non_match_count = 0
+      cm_entered = True
+      continue
+
     if not cm_missions_collected and click_match(cm_matches.get("cm_special_missions"), "cm_special_missions"):
       non_match_count=0
       continue
+
+    if click_match(cm_matches.get("cm_view_results"), "cm_view_results") or click_match(cm_matches.get("cm_view_results_2"), "cm_view_results_2"):
+      device_action.click(target=constants.SAFE_SPACE_MOUSE_POS, clicks=5, interval=0.25)
+      non_match_count=0
+      continue
+
+    if click_match(matches.get("race")) or click_match(matches.get("race_2")):
+      info("Pressed race.")
+      sleep(2)
+      do_race()
+      non_match_count = 0
+      continue
+
     if (
         click_match(cm_matches.get("cm_entry"), "cm_entry") or
         click_match(cm_matches.get("cm_register"), "cm_register") or
         click_match(cm_matches.get("cm_race"), "cm_race") or
+        click_match(cm_matches.get("cm_race_2"), "cm_race_2") or
         click_match(cm_matches.get("cm_claim"), "cm_claim") or
-        click_match(cm_matches.get("cm_event"), "cm_event")
+        click_match(cm_matches.get("cm_matching"), "cm_matching")
       ):
       non_match_count = 0
       cm_entered = True
@@ -302,21 +321,18 @@ while True:
       ):
       non_match_count=0
       continue
-    opponent_matches = device_action.deduplicate_boxes(tt_matches.get("tt_select_opponent") + tt_matches.get("tt_select_opponent_2"), min_dist=10)
-    opponent_matches.sort(key=lambda x: x[1])
-    info(f"Matched buttons: {opponent_matches}")
-    if len(opponent_matches) == 3:
+    if len(tt_matches.get("tt_refresh_btn")) > 0:
+      info(f"Refresh button found.")
+
       # Map difficulty to button index (hard=0, medium=1, easy=2)
       difficulty_indices = {"hard": 0, "medium": 1, "easy": 2}
-
+      positions = [(139, 246, 23, 61), (139, 474, 23, 61), (139, 702, 23, 61)]
       if args.tt in difficulty_indices:
         target_index = difficulty_indices[args.tt]
         # Check if we have enough buttons for the selected difficulty
         info(f"Selecting opponent button {target_index} (for {args.tt} difficulty)")
-        click_match_array = []
-        click_match_array.append(opponent_matches[target_index])
-        debug(f"click_match_array: {click_match_array}")
-        click_match(click_match_array, "opponent_btn")
+        debug(f"Click position: {[positions[target_index]]}")
+        click_match([positions[target_index]], "opponent_btn")
       else:
         info(f"Invalid difficulty level: {args.tt}.")
       continue
